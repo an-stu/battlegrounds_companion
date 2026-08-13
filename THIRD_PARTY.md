@@ -2,13 +2,19 @@
 
 This is an independent implementation inspired by
 [HearthSim/HSTracker](https://github.com/HearthSim/HSTracker), which is
-distributed under the MIT License. No HSTracker source file or BobsBuddy binary
-is included in this repository.
+distributed under the MIT License. Release builds include HSTracker's
+`HearthMirror.framework` for read-only discovery of the five Battlegrounds
+minion types in the current game. No BobsBuddy binary is included.
 
 The bundled card-pool index is mechanically derived from the public
 [`HearthSim/hsdata`](https://github.com/HearthSim/hsdata) `CardDefs.xml`
-snapshot identified in `data/source.json`. It contains only textual facts and
-numeric game metadata required by the tracker. It contains no card art.
+snapshot identified in `data/source.json`, plus the public HSReplay
+Battlegrounds tag-overrides endpoint for live card-pool hotfixes.
+
+Release builds bundle the current solo-pool card tiles and Battlegrounds card
+renders from `art.hearthstonejson.com`; missing images after a game update are
+cached on first use. HearthstoneJSON asks clients to cache or re-host images
+instead of treating it as a high-traffic CDN.
 
 Hearthstone and all card names, text, and game data are copyright Blizzard
 Entertainment. This project is unofficial and is not affiliated with or

@@ -1,0 +1,17 @@
+D 10:00:00 PowerTaskList.DebugPrintPower() -     CREATE_GAME
+D 10:00:00 PowerTaskList.DebugPrintPower() -         Player EntityID=11 PlayerID=4 GameAccountId=[hi=123 lo=456]
+D 10:00:00 PowerTaskList.DebugPrintPower() -     FULL_ENTITY - Updating [entityName=苔丝·格雷迈恩 id=237 zone=SETASIDE zonePos=0 cardId=TB_BaconShop_HERO_50 player=12] CardID=TB_BaconShop_HERO_50
+D 10:00:00 PowerTaskList.DebugPrintPower() -         tag=CONTROLLER value=12
+D 10:00:00 PowerTaskList.DebugPrintPower() -         tag=ZONE value=SETASIDE
+D 10:00:00 PowerTaskList.DebugPrintPower() -         tag=PLAYER_LEADERBOARD_PLACE value=1
+D 10:00:00 PowerTaskList.DebugPrintPower() -     FULL_ENTITY - Updating [entityName=苔丝·格雷迈恩 id=623 zone=PLAY zonePos=0 cardId=TB_BaconShop_HERO_50 player=12] CardID=TB_BaconShop_HERO_50
+D 10:00:00 PowerTaskList.DebugPrintPower() -         tag=CONTROLLER value=12
+D 10:00:00 PowerTaskList.DebugPrintPower() -         tag=ZONE value=PLAY
+D 10:00:00 PowerTaskList.DebugPrintPower() -         tag=ZONE_POSITION value=0
+D 10:00:00 PowerTaskList.DebugPrintPower() -         tag=PLAYER_TECH_LEVEL value=2
+D 10:00:00 PowerTaskList.DebugPrintPower() -     FULL_ENTITY - Updating [entityName=好斗的斥候 id=700 zone=PLAY zonePos=1 cardId=BG36_127 player=12] CardID=BG36_127
+D 10:00:00 PowerTaskList.DebugPrintPower() -         tag=CONTROLLER value=12
+D 10:00:00 PowerTaskList.DebugPrintPower() -         tag=ZONE value=PLAY
+D 10:00:00 PowerTaskList.DebugPrintPower() -         tag=ZONE_POSITION value=1
+D 10:00:00 PowerTaskList.DebugPrintPower() -         tag=ATK value=5
+D 10:00:00 PowerTaskList.DebugPrintPower() -         tag=HEALTH value=4

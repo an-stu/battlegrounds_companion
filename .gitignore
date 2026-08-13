@@ -3,6 +3,7 @@ __pycache__/
 .venv/
 dist/
 build/
+build-macos/
 *.egg-info/
 .DS_Store
 runtime/

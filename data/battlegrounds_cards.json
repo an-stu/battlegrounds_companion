@@ -11,6 +11,8 @@
       "attack": 2,
       "health": 2,
       "tier": 1,
+      "golden_card_id": "BG26_146_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -28,6 +30,8 @@
       "attack": 2,
       "health": 1,
       "tier": 1,
+      "golden_card_id": "BG20_100_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -45,6 +49,8 @@
       "attack": 3,
       "health": 1,
       "tier": 1,
+      "golden_card_id": "BG26_135_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -62,6 +68,8 @@
       "attack": 2,
       "health": 1,
       "tier": 1,
+      "golden_card_id": "BG31_330_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -80,6 +88,8 @@
       "attack": 3,
       "health": 3,
       "tier": 1,
+      "golden_card_id": "BG36_345_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -97,6 +107,8 @@
       "attack": 1,
       "health": 1,
       "tier": 1,
+      "golden_card_id": "BG31_803_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 20,
       "races": [
@@ -117,6 +129,8 @@
       "attack": 2,
       "health": 1,
       "tier": 1,
+      "golden_card_id": "BG25_001_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -137,6 +151,8 @@
       "attack": 2,
       "health": 2,
       "tier": 1,
+      "golden_card_id": "BG32_236_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -156,6 +172,8 @@
       "attack": 3,
       "health": 3,
       "tier": 1,
+      "golden_card_id": "BG32_330_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -173,6 +191,8 @@
       "attack": 1,
       "health": 4,
       "tier": 1,
+      "golden_card_id": "BG29_888_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -190,6 +210,8 @@
       "attack": 1,
       "health": 3,
       "tier": 1,
+      "golden_card_id": "TB_BaconUps_079",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -207,6 +229,8 @@
       "attack": 1,
       "health": 1,
       "tier": 1,
+      "golden_card_id": "BG29_611_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -227,6 +251,8 @@
       "attack": 1,
       "health": 1,
       "tier": 1,
+      "golden_card_id": "BG28_300_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -246,6 +272,8 @@
       "attack": 1,
       "health": 1,
       "tier": 1,
+      "golden_card_id": "BG33_140_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -263,6 +291,8 @@
       "attack": 3,
       "health": 3,
       "tier": 1,
+      "golden_card_id": "TB_Baconups_202",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -280,6 +310,8 @@
       "attack": 2,
       "health": 1,
       "tier": 1,
+      "golden_card_id": "TB_BaconUps_159",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -300,6 +332,8 @@
       "attack": 2,
       "health": 3,
       "tier": 1,
+      "golden_card_id": "BG33_886_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -317,6 +351,8 @@
       "attack": 1,
       "health": 3,
       "tier": 1,
+      "golden_card_id": "BG36_200_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 20,
       "races": [
@@ -334,6 +370,8 @@
       "attack": 3,
       "health": 3,
       "tier": 1,
+      "golden_card_id": "BG35_814_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -351,6 +389,8 @@
       "attack": 2,
       "health": 2,
       "tier": 1,
+      "golden_card_id": "BGDUO_114_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -368,6 +408,8 @@
       "attack": 1,
       "health": 4,
       "tier": 1,
+      "golden_card_id": "BG23_000_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -385,6 +427,8 @@
       "attack": 3,
       "health": 2,
       "tier": 1,
+      "golden_card_id": "BG36_921_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -402,6 +446,8 @@
       "attack": 3,
       "health": 4,
       "tier": 2,
+      "golden_card_id": "BG31_818_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -419,6 +465,8 @@
       "attack": 1,
       "health": 2,
       "tier": 2,
+      "golden_card_id": "BG32_235_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -436,6 +484,8 @@
       "attack": 2,
       "health": 3,
       "tier": 2,
+      "golden_card_id": "BG29_810_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -453,6 +503,8 @@
       "attack": 1,
       "health": 4,
       "tier": 2,
+      "golden_card_id": "BG26_805_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 20,
       "races": [
@@ -470,6 +522,8 @@
       "attack": 3,
       "health": 3,
       "tier": 2,
+      "golden_card_id": "TB_BaconUps_156",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -487,6 +541,8 @@
       "attack": 2,
       "health": 2,
       "tier": 2,
+      "golden_card_id": "BG31_320_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -504,6 +560,8 @@
       "attack": 1,
       "health": 1,
       "tier": 2,
+      "golden_card_id": "BGDUO_111_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -523,6 +581,8 @@
       "attack": 3,
       "health": 4,
       "tier": 2,
+      "golden_card_id": "BG35_150_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -540,6 +600,8 @@
       "attack": 2,
       "health": 5,
       "tier": 2,
+      "golden_card_id": "BG29_300_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -559,6 +621,8 @@
       "attack": 3,
       "health": 2,
       "tier": 2,
+      "golden_card_id": "BG23_357_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -576,6 +640,8 @@
       "attack": 1,
       "health": 3,
       "tier": 2,
+      "golden_card_id": "BG33_430_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -593,6 +659,8 @@
       "attack": 3,
       "health": 4,
       "tier": 2,
+      "golden_card_id": "BG32_237_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -610,6 +678,8 @@
       "attack": 3,
       "health": 4,
       "tier": 2,
+      "golden_card_id": "BG_TTN_401_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -627,6 +697,8 @@
       "attack": 2,
       "health": 3,
       "tier": 2,
+      "golden_card_id": "BG36_342_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -644,6 +716,8 @@
       "attack": 3,
       "health": 1,
       "tier": 2,
+      "golden_card_id": "BG31_177_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -661,6 +735,8 @@
       "attack": 2,
       "health": 2,
       "tier": 2,
+      "golden_card_id": "BG31_924_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -678,6 +754,8 @@
       "attack": 1,
       "health": 1,
       "tier": 2,
+      "golden_card_id": "BG31_801_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 20,
       "races": [
@@ -697,6 +775,8 @@
       "attack": 1,
       "health": 4,
       "tier": 2,
+      "golden_card_id": "BG25_011_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -714,6 +794,8 @@
       "attack": 4,
       "health": 2,
       "tier": 2,
+      "golden_card_id": "BG25_008_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -731,6 +813,8 @@
       "attack": 4,
       "health": 4,
       "tier": 2,
+      "golden_card_id": "BG21_015_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -748,6 +832,8 @@
       "attack": 3,
       "health": 4,
       "tier": 2,
+      "golden_card_id": "BG36_201_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 20,
       "races": [
@@ -765,6 +851,8 @@
       "attack": 4,
       "health": 3,
       "tier": 2,
+      "golden_card_id": "BG31_816_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -782,6 +870,8 @@
       "attack": 4,
       "health": 1,
       "tier": 2,
+      "golden_card_id": "BG26_174_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -799,6 +889,8 @@
       "attack": 3,
       "health": 4,
       "tier": 2,
+      "golden_card_id": "BGDUO_104_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -816,6 +908,8 @@
       "attack": 2,
       "health": 5,
       "tier": 2,
+      "golden_card_id": "BG23_009_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -833,6 +927,8 @@
       "attack": 3,
       "health": 4,
       "tier": 2,
+      "golden_card_id": "BG26_963_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -850,6 +946,8 @@
       "attack": 1,
       "health": 1,
       "tier": 2,
+      "golden_card_id": "BG24_715_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -867,6 +965,8 @@
       "attack": 5,
       "health": 1,
       "tier": 2,
+      "golden_card_id": "BGDUO31_201_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -884,6 +984,8 @@
       "attack": 2,
       "health": 1,
       "tier": 2,
+      "golden_card_id": "BG25_022_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -904,6 +1006,8 @@
       "attack": 4,
       "health": 3,
       "tier": 2,
+      "golden_card_id": "BG23_002_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -921,6 +1025,8 @@
       "attack": 2,
       "health": 4,
       "tier": 2,
+      "golden_card_id": "BG20_101_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -938,6 +1044,8 @@
       "attack": 2,
       "health": 2,
       "tier": 2,
+      "golden_card_id": "BG27_002_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -955,6 +1063,8 @@
       "attack": 4,
       "health": 3,
       "tier": 2,
+      "golden_card_id": "BGDUO_100_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -972,6 +1082,8 @@
       "attack": 3,
       "health": 4,
       "tier": 2,
+      "golden_card_id": "BG36_354_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -989,6 +1101,8 @@
       "attack": 4,
       "health": 2,
       "tier": 2,
+      "golden_card_id": "BG32_170_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -1008,6 +1122,8 @@
       "attack": 3,
       "health": 2,
       "tier": 2,
+      "golden_card_id": "BG36_520_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -1025,6 +1141,8 @@
       "attack": 3,
       "health": 4,
       "tier": 2,
+      "golden_card_id": "BG34_140_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -1042,6 +1160,8 @@
       "attack": 3,
       "health": 1,
       "tier": 3,
+      "golden_card_id": "BG_DEEP_015_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -1062,6 +1182,8 @@
       "attack": 2,
       "health": 6,
       "tier": 3,
+      "golden_card_id": "BG23_007_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -1079,6 +1201,8 @@
       "attack": 3,
       "health": 2,
       "tier": 3,
+      "golden_card_id": "TB_BaconUps_123",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -1098,6 +1222,8 @@
       "attack": 4,
       "health": 4,
       "tier": 3,
+      "golden_card_id": "BG31_326_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -1115,6 +1241,8 @@
       "attack": 4,
       "health": 4,
       "tier": 3,
+      "golden_card_id": "BGDUO_119_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -1132,6 +1260,8 @@
       "attack": 4,
       "health": 5,
       "tier": 3,
+      "golden_card_id": "BG27_556_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -1149,6 +1279,8 @@
       "attack": 2,
       "health": 2,
       "tier": 3,
+      "golden_card_id": "BG36_730_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -1168,6 +1300,8 @@
       "attack": 3,
       "health": 5,
       "tier": 3,
+      "golden_card_id": "BG36_240_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -1185,6 +1319,8 @@
       "attack": 4,
       "health": 4,
       "tier": 3,
+      "golden_card_id": "BG28_303_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -1202,6 +1338,8 @@
       "attack": 2,
       "health": 4,
       "tier": 3,
+      "golden_card_id": "TB_BaconUps_099",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -1222,6 +1360,8 @@
       "attack": 2,
       "health": 8,
       "tier": 3,
+      "golden_card_id": "BG29_816_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -1239,6 +1379,8 @@
       "attack": 4,
       "health": 3,
       "tier": 3,
+      "golden_card_id": "BG26_360_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -1258,6 +1400,8 @@
       "attack": 1,
       "health": 6,
       "tier": 3,
+      "golden_card_id": "BG33_323_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -1275,6 +1419,8 @@
       "attack": 6,
       "health": 1,
       "tier": 3,
+      "golden_card_id": "BG34_856_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -1294,6 +1440,8 @@
       "attack": 3,
       "health": 4,
       "tier": 3,
+      "golden_card_id": "BGDUO33_140_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -1311,6 +1459,8 @@
       "attack": 3,
       "health": 3,
       "tier": 3,
+      "golden_card_id": "BG26_147_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -1328,6 +1478,8 @@
       "attack": 2,
       "health": 2,
       "tier": 3,
+      "golden_card_id": "BGDUO_118_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -1345,6 +1497,8 @@
       "attack": 4,
       "health": 3,
       "tier": 3,
+      "golden_card_id": "BGDUO_107_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -1362,6 +1516,8 @@
       "attack": 6,
       "health": 3,
       "tier": 3,
+      "golden_card_id": "BGDUO31_207_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -1381,6 +1537,8 @@
       "attack": 5,
       "health": 1,
       "tier": 3,
+      "golden_card_id": "BG36_854_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -1401,6 +1559,8 @@
       "attack": 2,
       "health": 1,
       "tier": 3,
+      "golden_card_id": "BG25_010_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -1420,6 +1580,8 @@
       "attack": 1,
       "health": 4,
       "tier": 3,
+      "golden_card_id": "BG27_005_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -1438,6 +1600,8 @@
       "attack": 5,
       "health": 2,
       "tier": 3,
+      "golden_card_id": "BG28_309_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -1457,6 +1621,8 @@
       "attack": 3,
       "health": 1,
       "tier": 3,
+      "golden_card_id": "BG27_084_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 20,
       "races": [
@@ -1474,6 +1640,8 @@
       "attack": 6,
       "health": 4,
       "tier": 3,
+      "golden_card_id": "BG36_508_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -1491,6 +1659,8 @@
       "attack": 5,
       "health": 3,
       "tier": 3,
+      "golden_card_id": "BG34_683_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -1508,6 +1678,8 @@
       "attack": 3,
       "health": 6,
       "tier": 3,
+      "golden_card_id": "BG36_346_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -1525,6 +1697,8 @@
       "attack": 4,
       "health": 3,
       "tier": 3,
+      "golden_card_id": "BG32_841_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -1542,6 +1716,8 @@
       "attack": 2,
       "health": 3,
       "tier": 3,
+      "golden_card_id": "BG23_004_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -1559,6 +1735,8 @@
       "attack": 4,
       "health": 4,
       "tier": 3,
+      "golden_card_id": "BGDUO_117_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -1576,6 +1754,8 @@
       "attack": 4,
       "health": 5,
       "tier": 3,
+      "golden_card_id": "BG36_330_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -1593,6 +1773,8 @@
       "attack": 1,
       "health": 3,
       "tier": 3,
+      "golden_card_id": "BG25_806_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 20,
       "races": [
@@ -1612,6 +1794,8 @@
       "attack": 3,
       "health": 5,
       "tier": 3,
+      "golden_card_id": "BG36_207_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 20,
       "races": [
@@ -1629,6 +1813,8 @@
       "attack": 3,
       "health": 2,
       "tier": 3,
+      "golden_card_id": "BG24_500_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -1648,6 +1834,8 @@
       "attack": 5,
       "health": 6,
       "tier": 3,
+      "golden_card_id": "BG36_509_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -1665,6 +1853,8 @@
       "attack": 1,
       "health": 1,
       "tier": 3,
+      "golden_card_id": "BG36_202_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 20,
       "races": [
@@ -1685,6 +1875,8 @@
       "attack": 1,
       "health": 1,
       "tier": 3,
+      "golden_card_id": "TB_BaconUps_251",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -1704,6 +1896,8 @@
       "attack": 2,
       "health": 1,
       "tier": 3,
+      "golden_card_id": "BG26_524_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -1721,6 +1915,8 @@
       "attack": 6,
       "health": 4,
       "tier": 3,
+      "golden_card_id": "BG33_830_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -1738,6 +1934,8 @@
       "attack": 5,
       "health": 3,
       "tier": 3,
+      "golden_card_id": "BG35_140_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -1755,6 +1953,8 @@
       "attack": 3,
       "health": 5,
       "tier": 3,
+      "golden_card_id": "BG35_141_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -1772,6 +1972,8 @@
       "attack": 1,
       "health": 5,
       "tier": 3,
+      "golden_card_id": "BG33_924_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -1789,6 +1991,8 @@
       "attack": 2,
       "health": 2,
       "tier": 3,
+      "golden_card_id": "BG33_155_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -1806,6 +2010,8 @@
       "attack": 2,
       "health": 4,
       "tier": 3,
+      "golden_card_id": "BG31_843_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -1823,6 +2029,8 @@
       "attack": 5,
       "health": 5,
       "tier": 3,
+      "golden_card_id": "BG36_763_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -1841,6 +2049,8 @@
       "attack": 2,
       "health": 5,
       "tier": 3,
+      "golden_card_id": "BG36_507_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -1858,6 +2068,8 @@
       "attack": 3,
       "health": 4,
       "tier": 3,
+      "golden_card_id": "BGDUO_115_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 26,
       "races": [
@@ -1875,6 +2087,8 @@
       "attack": 3,
       "health": 3,
       "tier": 3,
+      "golden_card_id": "BG30_125_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -1894,6 +2108,8 @@
       "attack": 6,
       "health": 3,
       "tier": 3,
+      "golden_card_id": "TB_BaconUps_166",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -1911,6 +2127,8 @@
       "attack": 6,
       "health": 3,
       "tier": 3,
+      "golden_card_id": "BG36_521_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -1930,6 +2148,8 @@
       "attack": 5,
       "health": 3,
       "tier": 4,
+      "golden_card_id": "BG36_760_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -1950,6 +2170,8 @@
       "attack": 6,
       "health": 6,
       "tier": 4,
+      "golden_card_id": "BG36_523_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -1967,6 +2189,8 @@
       "attack": 3,
       "health": 6,
       "tier": 4,
+      "golden_card_id": "BG36_511_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -1984,6 +2208,8 @@
       "attack": 3,
       "health": 2,
       "tier": 4,
+      "golden_card_id": "BG26_817_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -2001,6 +2227,8 @@
       "attack": 4,
       "health": 5,
       "tier": 4,
+      "golden_card_id": "TB_BaconUps_167",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -2018,6 +2246,8 @@
       "attack": 4,
       "health": 5,
       "tier": 4,
+      "golden_card_id": "BG31_327_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -2035,6 +2265,8 @@
       "attack": 6,
       "health": 2,
       "tier": 4,
+      "golden_card_id": "BG34_682_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -2054,6 +2286,8 @@
       "attack": 6,
       "health": 3,
       "tier": 4,
+      "golden_card_id": "BG32_880_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -2073,6 +2307,8 @@
       "attack": 2,
       "health": 7,
       "tier": 4,
+      "golden_card_id": "BG36_211_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 20,
       "races": [
@@ -2090,6 +2326,8 @@
       "attack": 4,
       "health": 5,
       "tier": 4,
+      "golden_card_id": "BG32_340_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -2107,6 +2345,8 @@
       "attack": 4,
       "health": 4,
       "tier": 4,
+      "golden_card_id": "BG36_332_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -2124,6 +2364,8 @@
       "attack": 6,
       "health": 6,
       "tier": 4,
+      "golden_card_id": "BG34_684_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -2141,6 +2383,8 @@
       "attack": 2,
       "health": 7,
       "tier": 4,
+      "golden_card_id": "BGDUO_112_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -2158,6 +2402,8 @@
       "attack": 4,
       "health": 4,
       "tier": 4,
+      "golden_card_id": "BG36_506_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -2175,6 +2421,8 @@
       "attack": 4,
       "health": 7,
       "tier": 4,
+      "golden_card_id": "BG36_243_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -2192,6 +2440,8 @@
       "attack": 4,
       "health": 4,
       "tier": 4,
+      "golden_card_id": "BG26_525_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -2209,6 +2459,8 @@
       "attack": 4,
       "health": 5,
       "tier": 4,
+      "golden_card_id": "BG36_206_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 20,
       "races": [
@@ -2226,6 +2478,8 @@
       "attack": 3,
       "health": 4,
       "tier": 4,
+      "golden_card_id": "BG29_503_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -2243,6 +2497,8 @@
       "attack": 3,
       "health": 6,
       "tier": 4,
+      "golden_card_id": "BG36_762_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -2260,6 +2516,8 @@
       "attack": 2,
       "health": 3,
       "tier": 4,
+      "golden_card_id": "BG29_813_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -2279,6 +2537,8 @@
       "attack": 2,
       "health": 4,
       "tier": 4,
+      "golden_card_id": "BG30_123_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -2296,6 +2556,8 @@
       "attack": 3,
       "health": 6,
       "tier": 4,
+      "golden_card_id": "BG36_703_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -2313,6 +2575,8 @@
       "attack": 6,
       "health": 5,
       "tier": 4,
+      "golden_card_id": "BG36_764_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -2331,6 +2595,8 @@
       "attack": 3,
       "health": 6,
       "tier": 4,
+      "golden_card_id": "BG36_331_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -2348,6 +2614,8 @@
       "attack": 4,
       "health": 5,
       "tier": 4,
+      "golden_card_id": "BG36_180_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -2365,6 +2633,8 @@
       "attack": 6,
       "health": 4,
       "tier": 4,
+      "golden_card_id": "BGDUO_110_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -2384,6 +2654,8 @@
       "attack": 8,
       "health": 8,
       "tier": 4,
+      "golden_card_id": "BG36_524_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -2401,6 +2673,8 @@
       "attack": 3,
       "health": 5,
       "tier": 4,
+      "golden_card_id": "BG34_925_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -2418,6 +2692,8 @@
       "attack": 5,
       "health": 5,
       "tier": 4,
+      "golden_card_id": "BG36_701_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -2435,6 +2711,8 @@
       "attack": 3,
       "health": 2,
       "tier": 4,
+      "golden_card_id": "BG35_143_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -2454,6 +2732,8 @@
       "attack": 2,
       "health": 2,
       "tier": 4,
+      "golden_card_id": "BG27_080_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 26,
       "races": [
@@ -2465,23 +2745,6 @@
       ]
     },
     {
-      "card_id": "BG36_851",
-      "dbf_id": 132676,
-      "name": "火花破坏机",
-      "name_en": "Spark Snapper",
-      "text": "每当你使用一张机械牌，对其<b>磁力吸附</b>一个{1}/{1}的卫星并提升此效果。",
-      "text_en": "[x]Whenever you play a Mech, <b>Magnetize</b> a {1}/{1} Satellite to it and improve this.",
-      "attack": 3,
-      "health": 3,
-      "tier": 4,
-      "card_type": 4,
-      "race_id": 17,
-      "races": [
-        "Mech"
-      ],
-      "keywords": []
-    },
-    {
       "card_id": "BG26_810",
       "dbf_id": 98889,
       "name": "火药运输工",
@@ -2491,6 +2754,8 @@
       "attack": 2,
       "health": 6,
       "tier": 4,
+      "golden_card_id": "BG26_810_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -2508,6 +2773,8 @@
       "attack": 6,
       "health": 7,
       "tier": 4,
+      "golden_card_id": "BG26_505_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -2525,6 +2792,8 @@
       "attack": 4,
       "health": 4,
       "tier": 4,
+      "golden_card_id": "BG34_865_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -2542,6 +2811,8 @@
       "attack": 2,
       "health": 7,
       "tier": 4,
+      "golden_card_id": "BG20_104_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -2561,6 +2832,8 @@
       "attack": 6,
       "health": 1,
       "tier": 4,
+      "golden_card_id": "BGDUO31_203_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 20,
       "races": [
@@ -2580,6 +2853,8 @@
       "attack": 3,
       "health": 5,
       "tier": 4,
+      "golden_card_id": "BG36_204_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 20,
       "races": [
@@ -2597,6 +2872,8 @@
       "attack": 4,
       "health": 2,
       "tier": 4,
+      "golden_card_id": "BG34_690_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -2616,6 +2893,8 @@
       "attack": 5,
       "health": 10,
       "tier": 4,
+      "golden_card_id": "BG36_620_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -2635,6 +2914,8 @@
       "attack": 5,
       "health": 4,
       "tier": 4,
+      "golden_card_id": "BGDUO31_209_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -2652,6 +2933,8 @@
       "attack": 3,
       "health": 5,
       "tier": 4,
+      "golden_card_id": "BG36_245_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -2669,6 +2952,8 @@
       "attack": 3,
       "health": 5,
       "tier": 4,
+      "golden_card_id": "BG36_503_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -2686,6 +2971,8 @@
       "attack": 5,
       "health": 5,
       "tier": 4,
+      "golden_card_id": "BG32_341_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -2705,6 +2992,8 @@
       "attack": 2,
       "health": 2,
       "tier": 4,
+      "golden_card_id": "BG32_172_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -2724,6 +3013,8 @@
       "attack": 3,
       "health": 2,
       "tier": 4,
+      "golden_card_id": "BG26_814_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -2741,6 +3032,8 @@
       "attack": 1,
       "health": 10,
       "tier": 4,
+      "golden_card_id": "BG34_604_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -2758,6 +3051,8 @@
       "attack": 4,
       "health": 4,
       "tier": 4,
+      "golden_card_id": "BGDUO31_208_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -2775,6 +3070,8 @@
       "attack": 3,
       "health": 6,
       "tier": 4,
+      "golden_card_id": "BG24_018_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -2792,6 +3089,8 @@
       "attack": 3,
       "health": 3,
       "tier": 4,
+      "golden_card_id": "BGDUO31_212_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -2809,6 +3108,8 @@
       "attack": 6,
       "health": 6,
       "tier": 4,
+      "golden_card_id": "BG26_137_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -2826,6 +3127,8 @@
       "attack": 4,
       "health": 1,
       "tier": 4,
+      "golden_card_id": "BG32_842_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -2845,6 +3148,8 @@
       "attack": 3,
       "health": 4,
       "tier": 4,
+      "golden_card_id": "BG25_016_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -2865,6 +3170,8 @@
       "attack": 2,
       "health": 2,
       "tier": 4,
+      "golden_card_id": "TB_BaconUps_162",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -2882,6 +3189,8 @@
       "attack": 4,
       "health": 4,
       "tier": 4,
+      "golden_card_id": "BGDUO_108_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 26,
       "races": [
@@ -2899,6 +3208,8 @@
       "attack": 3,
       "health": 5,
       "tier": 4,
+      "golden_card_id": "BG35_341_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -2916,6 +3227,8 @@
       "attack": 3,
       "health": 3,
       "tier": 4,
+      "golden_card_id": "BG33_319_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -2933,6 +3246,8 @@
       "attack": 2,
       "health": 9,
       "tier": 4,
+      "golden_card_id": "BG36_242_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -2950,6 +3265,8 @@
       "attack": 4,
       "health": 6,
       "tier": 4,
+      "golden_card_id": "BG33_822_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -2967,6 +3284,8 @@
       "attack": 3,
       "health": 6,
       "tier": 4,
+      "golden_card_id": "BG26_802_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 20,
       "races": [
@@ -2984,6 +3303,8 @@
       "attack": 4,
       "health": 5,
       "tier": 4,
+      "golden_card_id": "BG34_500_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -3002,6 +3323,8 @@
       "attack": 6,
       "health": 6,
       "tier": 5,
+      "golden_card_id": "TB_BaconUps_201",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -3019,6 +3342,8 @@
       "attack": 4,
       "health": 6,
       "tier": 5,
+      "golden_card_id": "BG35_604_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 20,
       "races": [
@@ -3038,6 +3363,8 @@
       "attack": 6,
       "health": 6,
       "tier": 5,
+      "golden_card_id": "BGDUO_120_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -3055,6 +3382,8 @@
       "attack": 4,
       "health": 4,
       "tier": 5,
+      "golden_card_id": "BG26_162_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -3074,6 +3403,8 @@
       "attack": 5,
       "health": 5,
       "tier": 5,
+      "golden_card_id": "BG33_883_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -3091,6 +3422,8 @@
       "attack": 5,
       "health": 5,
       "tier": 5,
+      "golden_card_id": "BG35_142_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -3108,6 +3441,8 @@
       "attack": 4,
       "health": 5,
       "tier": 5,
+      "golden_card_id": "BG31_824_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -3125,27 +3460,12 @@
       "attack": 2,
       "health": 7,
       "tier": 5,
+      "golden_card_id": "BG36_333_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
         "Quillboar"
-      ],
-      "keywords": []
-    },
-    {
-      "card_id": "BG36_210",
-      "dbf_id": 133039,
-      "name": "囤食土狼",
-      "name_en": "Hoarding Hyena",
-      "text": "<b>进击：</b>召唤一只美味龙虾。",
-      "text_en": "<b>Rally:</b> Summon a Tasty Lobster.",
-      "attack": 5,
-      "health": 6,
-      "tier": 5,
-      "card_type": 4,
-      "race_id": 20,
-      "races": [
-        "Beast"
       ],
       "keywords": []
     },
@@ -3159,6 +3479,8 @@
       "attack": 3,
       "health": 6,
       "tier": 5,
+      "golden_card_id": "TB_BaconUps_087",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -3178,6 +3500,8 @@
       "attack": 9,
       "health": 6,
       "tier": 5,
+      "golden_card_id": "BGDUO_121_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -3195,6 +3519,8 @@
       "attack": 4,
       "health": 5,
       "tier": 5,
+      "golden_card_id": "BGDUO_109_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -3212,6 +3538,8 @@
       "attack": 4,
       "health": 12,
       "tier": 5,
+      "golden_card_id": "TB_BaconUps_109",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -3229,6 +3557,8 @@
       "attack": 3,
       "health": 8,
       "tier": 5,
+      "golden_card_id": "BG32_835_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -3246,6 +3576,8 @@
       "attack": 2,
       "health": 4,
       "tier": 5,
+      "golden_card_id": "TB_BaconUps_045",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -3263,6 +3595,8 @@
       "attack": 2,
       "health": 7,
       "tier": 5,
+      "golden_card_id": "BG32_324_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -3280,6 +3614,8 @@
       "attack": 1,
       "health": 10,
       "tier": 5,
+      "golden_card_id": "BG33_318_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -3299,6 +3635,8 @@
       "attack": 6,
       "health": 5,
       "tier": 5,
+      "golden_card_id": "BG26_148_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -3318,6 +3656,8 @@
       "attack": 3,
       "health": 6,
       "tier": 5,
+      "golden_card_id": "BG26_523_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -3335,6 +3675,8 @@
       "attack": 1,
       "health": 7,
       "tier": 5,
+      "golden_card_id": "BG25_354_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -3352,6 +3694,8 @@
       "attack": 6,
       "health": 2,
       "tier": 5,
+      "golden_card_id": "BGDUO31_205_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -3369,6 +3713,8 @@
       "attack": 4,
       "health": 3,
       "tier": 5,
+      "golden_card_id": "BG31_925_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -3388,6 +3734,8 @@
       "attack": 4,
       "health": 5,
       "tier": 5,
+      "golden_card_id": "BG31_920_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -3405,6 +3753,8 @@
       "attack": 3,
       "health": 3,
       "tier": 5,
+      "golden_card_id": "BG32_111_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 26,
       "races": [
@@ -3424,6 +3774,8 @@
       "attack": 2,
       "health": 1,
       "tier": 5,
+      "golden_card_id": "BG35_921_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -3443,10 +3795,31 @@
       "attack": 3,
       "health": 8,
       "tier": 5,
+      "golden_card_id": "BG35_602_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 20,
       "races": [
         "Beast"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_851",
+      "dbf_id": 132676,
+      "name": "火花破坏机",
+      "name_en": "Spark Snapper",
+      "text": "每当你使用一张机械牌，对其<b>磁力吸附</b>一个{1}/{1}的卫星并提升此效果。",
+      "text_en": "[x]Whenever you play a Mech, <b>Magnetize</b> a {1}/{1} Satellite to it and improve this.",
+      "attack": 3,
+      "health": 3,
+      "tier": 5,
+      "golden_card_id": "BG36_851_G",
+      "duos_exclusive": 0,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
       ],
       "keywords": []
     },
@@ -3460,6 +3833,8 @@
       "attack": 5,
       "health": 5,
       "tier": 5,
+      "golden_card_id": "BG32_820_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -3480,6 +3855,8 @@
       "attack": 6,
       "health": 6,
       "tier": 5,
+      "golden_card_id": "BG32_873_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -3497,6 +3874,8 @@
       "attack": 8,
       "health": 8,
       "tier": 5,
+      "golden_card_id": "BG36_621_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -3514,6 +3893,8 @@
       "attack": 6,
       "health": 10,
       "tier": 5,
+      "golden_card_id": "BG35_123_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -3531,6 +3912,8 @@
       "attack": 6,
       "health": 6,
       "tier": 5,
+      "golden_card_id": "BG36_853_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -3548,6 +3931,8 @@
       "attack": 4,
       "health": 5,
       "tier": 5,
+      "golden_card_id": "BG34_142_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -3567,6 +3952,8 @@
       "attack": 3,
       "health": 6,
       "tier": 5,
+      "golden_card_id": "BG34_858_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -3584,6 +3971,8 @@
       "attack": 7,
       "health": 7,
       "tier": 5,
+      "golden_card_id": "BG36_181_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -3601,6 +3990,8 @@
       "attack": 3,
       "health": 4,
       "tier": 5,
+      "golden_card_id": "BG28_550_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -3618,6 +4009,8 @@
       "attack": 5,
       "health": 5,
       "tier": 5,
+      "golden_card_id": "BG31_809_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 20,
       "races": [
@@ -3637,6 +4030,8 @@
       "attack": 2,
       "health": 1,
       "tier": 5,
+      "golden_card_id": "BG26_537_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -3654,6 +4049,8 @@
       "attack": 5,
       "health": 4,
       "tier": 5,
+      "golden_card_id": "BG33_821_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -3673,6 +4070,8 @@
       "attack": 6,
       "health": 2,
       "tier": 5,
+      "golden_card_id": "BG23_318_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -3692,6 +4091,8 @@
       "attack": 5,
       "health": 7,
       "tier": 5,
+      "golden_card_id": "BG36_704_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -3709,6 +4110,8 @@
       "attack": 4,
       "health": 1,
       "tier": 5,
+      "golden_card_id": "BG28_741_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -3728,6 +4131,8 @@
       "attack": 7,
       "health": 7,
       "tier": 5,
+      "golden_card_id": "BG35_152_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -3745,6 +4150,8 @@
       "attack": 3,
       "health": 2,
       "tier": 5,
+      "golden_card_id": "TB_BaconUps_089",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -3762,6 +4169,8 @@
       "attack": 3,
       "health": 5,
       "tier": 5,
+      "golden_card_id": "BG36_510_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -3779,6 +4188,8 @@
       "attack": 4,
       "health": 6,
       "tier": 5,
+      "golden_card_id": "BG21_004_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -3798,6 +4209,8 @@
       "attack": 1,
       "health": 5,
       "tier": 5,
+      "golden_card_id": "BG26_ICC_901_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -3815,6 +4228,8 @@
       "attack": 2,
       "health": 6,
       "tier": 5,
+      "golden_card_id": "BG28_633_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -3833,6 +4248,8 @@
       "attack": 4,
       "health": 6,
       "tier": 5,
+      "golden_card_id": "BG23_008_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -3852,6 +4269,8 @@
       "attack": 7,
       "health": 7,
       "tier": 5,
+      "golden_card_id": "BG36_514_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -3869,6 +4288,8 @@
       "attack": 5,
       "health": 5,
       "tier": 5,
+      "golden_card_id": "BGDUO_122_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -3886,6 +4307,8 @@
       "attack": 8,
       "health": 8,
       "tier": 5,
+      "golden_card_id": "BG33_825_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -3903,6 +4326,8 @@
       "attack": 6,
       "health": 3,
       "tier": 5,
+      "golden_card_id": "BG36_731_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -3922,6 +4347,8 @@
       "attack": 7,
       "health": 4,
       "tier": 5,
+      "golden_card_id": "BG34_633_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -3941,6 +4368,8 @@
       "attack": 4,
       "health": 9,
       "tier": 6,
+      "golden_card_id": "BG32_837_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -3958,6 +4387,8 @@
       "attack": 2,
       "health": 7,
       "tier": 6,
+      "golden_card_id": "BG33_893_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -3975,6 +4406,8 @@
       "attack": 6,
       "health": 6,
       "tier": 6,
+      "golden_card_id": "BG26_354_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -3992,6 +4425,8 @@
       "attack": 4,
       "health": 2,
       "tier": 6,
+      "golden_card_id": "BG35_342_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -4011,6 +4446,8 @@
       "attack": 4,
       "health": 6,
       "tier": 6,
+      "golden_card_id": "BG26_152_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -4028,6 +4465,8 @@
       "attack": 6,
       "health": 6,
       "tier": 6,
+      "golden_card_id": "BG36_640_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 26,
       "races": [
@@ -4045,6 +4484,8 @@
       "attack": 7,
       "health": 7,
       "tier": 6,
+      "golden_card_id": "BG36_343_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -4062,6 +4503,8 @@
       "attack": 8,
       "health": 8,
       "tier": 6,
+      "golden_card_id": "TB_BaconUps_085",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 20,
       "races": [
@@ -4081,6 +4524,8 @@
       "attack": 6,
       "health": 6,
       "tier": 6,
+      "golden_card_id": "BG35_883_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -4098,6 +4543,8 @@
       "attack": 6,
       "health": 5,
       "tier": 6,
+      "golden_card_id": "BGDUO31_202_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -4115,6 +4562,8 @@
       "attack": 8,
       "health": 8,
       "tier": 6,
+      "golden_card_id": "BG26_175_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -4134,6 +4583,8 @@
       "attack": 8,
       "health": 8,
       "tier": 6,
+      "golden_card_id": "BG35_155_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -4151,6 +4602,8 @@
       "attack": 12,
       "health": 4,
       "tier": 6,
+      "golden_card_id": "BG24_004_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -4168,6 +4621,8 @@
       "attack": 4,
       "health": 4,
       "tier": 6,
+      "golden_card_id": "BG36_344_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -4185,6 +4640,8 @@
       "attack": 3,
       "health": 12,
       "tier": 6,
+      "golden_card_id": "BG36_352_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -4202,6 +4659,8 @@
       "attack": 6,
       "health": 8,
       "tier": 6,
+      "golden_card_id": "BG36_515_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -4219,6 +4678,8 @@
       "attack": 7,
       "health": 8,
       "tier": 6,
+      "golden_card_id": "BG36_209_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 20,
       "races": [
@@ -4238,6 +4699,8 @@
       "attack": 5,
       "health": 7,
       "tier": 6,
+      "golden_card_id": "BG31_323_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -4255,6 +4718,8 @@
       "attack": 8,
       "health": 1,
       "tier": 6,
+      "golden_card_id": "BG25_009_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -4275,6 +4740,8 @@
       "attack": 4,
       "health": 10,
       "tier": 6,
+      "golden_card_id": "BG36_351_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -4292,6 +4759,8 @@
       "attack": 8,
       "health": 8,
       "tier": 6,
+      "golden_card_id": "BG36_356_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -4309,6 +4778,8 @@
       "attack": 3,
       "health": 3,
       "tier": 6,
+      "golden_card_id": "BG36_622_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -4326,6 +4797,8 @@
       "attack": 8,
       "health": 5,
       "tier": 6,
+      "golden_card_id": "BG32_822_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -4343,6 +4816,8 @@
       "attack": 6,
       "health": 5,
       "tier": 6,
+      "golden_card_id": "BG32_846_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -4360,6 +4835,8 @@
       "attack": 8,
       "health": 8,
       "tier": 6,
+      "golden_card_id": "BG28_595_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -4377,6 +4854,8 @@
       "attack": 5,
       "health": 4,
       "tier": 6,
+      "golden_card_id": "BG31_035_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -4394,6 +4873,8 @@
       "attack": 4,
       "health": 5,
       "tier": 6,
+      "golden_card_id": "BG33_823_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -4411,6 +4892,8 @@
       "attack": 8,
       "health": 8,
       "tier": 6,
+      "golden_card_id": "BG36_341_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -4428,6 +4911,8 @@
       "attack": 8,
       "health": 8,
       "tier": 6,
+      "golden_card_id": "BG31_835_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -4447,6 +4932,8 @@
       "attack": 5,
       "health": 5,
       "tier": 6,
+      "golden_card_id": "BG36_733_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -4464,6 +4951,8 @@
       "attack": 3,
       "health": 10,
       "tier": 6,
+      "golden_card_id": "BG34_692_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -4481,6 +4970,8 @@
       "attack": 8,
       "health": 9,
       "tier": 6,
+      "golden_card_id": "BG36_241_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 24,
       "races": [
@@ -4500,6 +4991,8 @@
       "attack": 1,
       "health": 1,
       "tier": 6,
+      "golden_card_id": "BGDUO31_211_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -4517,6 +5010,8 @@
       "attack": 10,
       "health": 11,
       "tier": 6,
+      "golden_card_id": "BG36_208_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 20,
       "races": [
@@ -4534,6 +5029,8 @@
       "attack": 4,
       "health": 8,
       "tier": 6,
+      "golden_card_id": "BG33_891_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -4551,6 +5048,8 @@
       "attack": 3,
       "health": 10,
       "tier": 6,
+      "golden_card_id": "BG33_885_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -4568,6 +5067,8 @@
       "attack": 4,
       "health": 7,
       "tier": 6,
+      "golden_card_id": "BGDUO33_150_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -4585,6 +5086,8 @@
       "attack": 16,
       "health": 32,
       "tier": 7,
+      "golden_card_id": "BG34_322_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 20,
       "races": [
@@ -4602,6 +5105,8 @@
       "attack": 12,
       "health": 12,
       "tier": 7,
+      "golden_card_id": "BG34_320_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 26,
       "races": [
@@ -4619,6 +5124,8 @@
       "attack": 7,
       "health": 13,
       "tier": 7,
+      "golden_card_id": "BG34_145_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 14,
       "races": [
@@ -4636,6 +5143,8 @@
       "attack": 9,
       "health": 9,
       "tier": 7,
+      "golden_card_id": "BG25_034_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 23,
       "races": [
@@ -4653,6 +5162,8 @@
       "attack": 5,
       "health": 10,
       "tier": 7,
+      "golden_card_id": "BG26_149_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 17,
       "races": [
@@ -4670,6 +5181,8 @@
       "attack": 1,
       "health": 1,
       "tier": 7,
+      "golden_card_id": "BGDUO_125_G",
+      "duos_exclusive": 1,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -4687,6 +5200,8 @@
       "attack": 4,
       "health": 5,
       "tier": 7,
+      "golden_card_id": "BG27_514_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 92,
       "races": [
@@ -4704,6 +5219,8 @@
       "attack": 5,
       "health": 10,
       "tier": 7,
+      "golden_card_id": "BG34_950_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 18,
       "races": [
@@ -4721,6 +5238,8 @@
       "attack": 16,
       "health": 4,
       "tier": 7,
+      "golden_card_id": "BG31_999_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 11,
       "races": [
@@ -4740,6 +5259,8 @@
       "attack": 6,
       "health": 6,
       "tier": 7,
+      "golden_card_id": "BG34_319_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 0,
       "races": [
@@ -4759,6 +5280,8 @@
       "attack": 10,
       "health": 10,
       "tier": 7,
+      "golden_card_id": "BG27_016_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 15,
       "races": [
@@ -4778,6 +5301,8 @@
       "attack": 18,
       "health": 3,
       "tier": 7,
+      "golden_card_id": "BG23_017_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 43,
       "races": [
@@ -4797,6 +5322,8 @@
       "attack": 7,
       "health": 7,
       "tier": 7,
+      "golden_card_id": "BG27_017_G",
+      "duos_exclusive": 0,
       "card_type": 4,
       "race_id": 24,
       "races": [

@@ -7,9 +7,16 @@
     "build": "248348",
     "generated_by": "tools/build_card_pool.py"
   },
+  "tag_overrides": {
+    "url": "https://hsreplay.net/api/v1/battlegrounds/tag_overrides/",
+    "retrieved": "2026-08-13",
+    "sha256": "16f0ba2b6a0c6af1e6f438f1acb194ac8e8ffe1c6752306ed4ddabc83a6dd09b"
+  },
   "inspiration": {
     "repository": "https://github.com/HearthSim/HSTracker",
     "reviewed_commit": "ecf64cff193736b3e2f760269ce4f746dae18eb4",
+    "release": "3.6.4",
+    "hearthmirror_sha": "bc35c63161312337b904db34830d9cb224d6d9b6",
     "license": "MIT"
   },
   "optional_future_sources": [

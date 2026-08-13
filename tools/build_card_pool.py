@@ -37,7 +37,17 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("xml", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--overrides", type=Path, help="HSReplay Battlegrounds tag_overrides JSON")
     args = parser.parse_args()
+    overrides: dict[int, dict[int, int]] = {}
+    if args.overrides:
+        for item in json.loads(args.overrides.read_text(encoding="utf-8")):
+            overrides.setdefault(int(item["dbf_id"]), {})[int(item["tag"])] = int(item["value"])
+    dbf_to_card_id: dict[int, str] = {}
+    for _event, entity in ET.iterparse(args.xml, events=("end",)):
+        if entity.tag == "Entity":
+            dbf_to_card_id[int(entity.get("ID", "0"))] = entity.get("CardID", "")
+            entity.clear()
     cards = []
     context = ET.iterparse(args.xml, events=("end",))
     build = "unknown"
@@ -46,6 +56,11 @@ def main() -> None:
             continue
         tags = {tag.get("name", ""): tag for tag in entity.findall("Tag")}
         values = {name: int(tag.get("value", "0")) for name, tag in tags.items() if tag.get("value", "").lstrip("-").isdigit()}
+        entity_overrides = overrides.get(int(entity.get("ID", "0")), {})
+        if 1440 in entity_overrides:
+            values["TECH_LEVEL"] = entity_overrides[1440]
+        if 1456 in entity_overrides:
+            values["IS_BACON_POOL_MINION"] = entity_overrides[1456]
         if values.get("IS_BACON_POOL_MINION") != 1 or values.get("TECH_LEVEL", 0) <= 0:
             entity.clear()
             continue
@@ -61,6 +76,8 @@ def main() -> None:
                 "attack": values.get("ATK", 0),
                 "health": values.get("HEALTH", 0),
                 "tier": values.get("TECH_LEVEL", 0),
+                "golden_card_id": dbf_to_card_id.get(values.get("BACON_TRIPLE_UPGRADE_MINION_ID", 0), ""),
+                "duos_exclusive": values.get("IS_BACON_DUOS_EXCLUSIVE", 0),
                 "card_type": values.get("CARDTYPE", 4),
                 "race_id": values.get("CARDRACE", 0),
                 "races": subsets or ([str(values["CARDRACE"])] if values.get("CARDRACE") else ["无种族"]),

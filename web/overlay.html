@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>酒馆战棋助手覆盖层</title>
+  <link rel="stylesheet" href="/overlay.css">
+</head>
+<body>
+  <main id="top-panel" class="top-panel glass">
+    <div id="combat-odds" class="odds waiting"><span>等待当前对手场面…</span></div>
+    <div id="opponent-board" class="opponent-board hidden"></div>
+  </main>
+
+  <section id="card-tooltip" class="card-tooltip hidden">
+    <figure><figcaption>普通</figcaption><img id="normal-card" alt="普通卡牌"></figure>
+    <figure class="golden"><figcaption>金色效果</figcaption><img id="golden-card" alt="金色卡牌"></figure>
+  </section>
+
+  <aside class="rail pool-rail">
+    <section class="glass">
+      <header><span>随从池 <em id="pool-source">全局</em></span><b id="pool-build">—</b></header>
+      <div id="tier-tabs" class="tier-tabs"></div>
+      <div id="pool-list" class="rows pool-list"><p class="empty">正在加载卡池…</p></div>
+    </section>
+  </aside>
+
+  <div id="sync" class="sync waiting"><i></i><span>正在连接日志</span></div>
+  <script src="/overlay.js"></script>
+</body>
+</html>
