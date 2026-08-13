@@ -1,0 +1,27 @@
+{
+  "card_data": {
+    "repository": "https://github.com/HearthSim/hsdata",
+    "ref": "248348",
+    "commit": "51a0fc969353e1deae96aff363a8c9a4eb9eb388",
+    "file": "CardDefs.xml",
+    "build": "248348",
+    "generated_by": "tools/build_card_pool.py"
+  },
+  "inspiration": {
+    "repository": "https://github.com/HearthSim/HSTracker",
+    "reviewed_commit": "ecf64cff193736b3e2f760269ce4f746dae18eb4",
+    "license": "MIT"
+  },
+  "optional_future_sources": [
+    {
+      "name": "GamerHub Battlegrounds",
+      "url": "https://battlegrounds.gamerhub.cn/cards",
+      "status": "not accessed; requires explicit network approval and terms review"
+    },
+    {
+      "name": "HSReplay Battlegrounds",
+      "url": "https://hsreplay.net/zh-hans/battlegrounds/",
+      "status": "not accessed; public/paid statistics must remain separate from local simulation"
+    }
+  ]
+}

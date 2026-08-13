@@ -1,0 +1,12 @@
+D 10:00:00.0000000 PowerTaskList.DebugPrintPower() -     CREATE_GAME
+D 10:00:00.0000000 PowerTaskList.DebugPrintPower() -         Player EntityID=11 PlayerID=4 GameAccountId=[hi=123 lo=456]
+D 10:00:00.0000000 PowerTaskList.DebugPrintPower() -     FULL_ENTITY - Updating [entityName=Old id=100 zone=PLAY zonePos=1 cardId=BG20_100 player=4] CardID=BG20_100
+D 10:00:00.0000000 PowerTaskList.DebugPrintPower() -         tag=CONTROLLER value=4
+D 10:00:00.0000000 PowerTaskList.DebugPrintPower() -         tag=ZONE value=PLAY
+D 10:00:00.0000000 PowerTaskList.DebugPrintPower() -         tag=ZONE_POSITION value=1
+D 10:00:00.0000000 PowerTaskList.DebugPrintPower() -     CREATE_GAME
+D 10:00:00.0000000 PowerTaskList.DebugPrintPower() -         Player EntityID=211 PlayerID=4 GameAccountId=[hi=123 lo=456]
+D 10:00:00.0000000 PowerTaskList.DebugPrintPower() -     FULL_ENTITY - Updating [entityName=New id=300 zone=PLAY zonePos=1 cardId=BGS_119 player=4] CardID=BGS_119
+D 10:00:00.0000000 PowerTaskList.DebugPrintPower() -         tag=CONTROLLER value=4
+D 10:00:00.0000000 PowerTaskList.DebugPrintPower() -         tag=ZONE value=PLAY
+D 10:00:00.0000000 PowerTaskList.DebugPrintPower() -         tag=ZONE_POSITION value=1

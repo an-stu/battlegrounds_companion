@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Battlegrounds Companion</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <p class="eyebrow">LOCAL · PRIVATE · EXPLAINABLE</p>
+      <h1>酒馆战棋助手</h1>
+      <p class="sub">本地日志追踪、版本卡池与透明的近似胜率模拟</p>
+    </div>
+    <div id="connection" class="status waiting">正在连接本地服务…</div>
+  </header>
+
+  <nav>
+    <button class="tab active" data-view="live">实时战局</button>
+    <button class="tab" data-view="cards">版本卡池</button>
+    <button class="tab" data-view="simulator">胜率模拟</button>
+  </nav>
+
+  <main>
+    <section id="live" class="view active">
+      <div class="metrics">
+        <article><span>数据版本</span><strong id="build">—</strong></article>
+        <article><span>本地玩家</span><strong id="player">—</strong></article>
+        <article><span>已解析实体</span><strong id="entities">0</strong></article>
+        <article><span>重连快照</span><strong id="reconnects">0</strong></article>
+      </div>
+      <div class="notice" id="log-path">正在寻找 Power.log…</div>
+      <div class="split">
+        <article class="panel">
+          <div class="panel-head"><h2>当前本方场面</h2><button id="copy-friendly">用于模拟</button></div>
+          <div id="board" class="board empty">尚未识别到场面</div>
+        </article>
+        <article class="panel">
+          <h2>本局已见池内随从</h2>
+          <div id="seen" class="seen-list empty">等待日志事件</div>
+        </article>
+      </div>
+      <article class="panel">
+        <div class="panel-head"><h2>已检测控制者场面</h2><span class="muted">可复制为模拟对手</span></div>
+        <div id="detected-boards" class="detected"></div>
+      </article>
+    </section>
+
+    <section id="cards" class="view">
+      <div class="filters panel">
+        <input id="card-query" placeholder="搜索中文名、英文名、卡牌 ID 或描述">
+        <select id="card-tier"><option value="0">全部等级</option></select>
+        <input id="card-race" placeholder="种族（如 Beast / 野兽）">
+      </div>
+      <p id="card-summary" class="muted"></p>
+      <div id="card-grid" class="card-grid"></div>
+    </section>
+
+    <section id="simulator" class="view">
+      <div class="notice warning">
+        这是本地近似模拟，不是 BobsBuddy。结果会同时显示机制覆盖率和未支持卡牌，覆盖率不足时请勿把百分比当作精确结论。
+      </div>
+      <div class="split">
+        <article class="panel"><div class="panel-head"><h2>本方</h2><button data-add="friendly">添加随从</button></div><div id="friendly-editor" class="editor"></div></article>
+        <article class="panel"><div class="panel-head"><h2>对手</h2><button data-add="opponent">添加随从</button></div><div id="opponent-editor" class="editor"></div></article>
+      </div>
+      <article class="panel controls">
+        <label>迭代次数 <input id="iterations" type="number" min="100" max="50000" value="5000"></label>
+        <label>随机种子 <input id="seed" type="number" value="20260813"></label>
+        <button id="run-simulation" class="primary">开始模拟</button>
+      </article>
+      <article id="result" class="panel result hidden"></article>
+    </section>
+  </main>
+
+  <footer>所有处理均在本机完成 · 不上传 Power.log · 非 Blizzard / HearthSim / HSReplay 官方产品</footer>
+  <script src="/app.js"></script>
+</body>
+</html>

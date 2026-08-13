@@ -1,0 +1,4808 @@
+{
+  "build": "248348",
+  "cards": [
+    {
+      "card_id": "BG26_146",
+      "dbf_id": 98582,
+      "name": "催眠机器人",
+      "name_en": "Lullabot",
+      "text": "<b>磁力</b> 在你的回合结束时，获得+1生命值。",
+      "text_en": "[x]<b>Magnetic</b> At the end of your turn, gain +1 Health.",
+      "attack": 2,
+      "health": 2,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG20_100",
+      "dbf_id": 70143,
+      "name": "剃刀沼泽地卜师",
+      "name_en": "Razorfen Geomancer",
+      "text": "<b>战吼：</b>获取2张 <b>鲜血宝石</b>。",
+      "text_en": "<b>Battlecry:</b> Get 2 <b>Blood Gems</b>.",
+      "attack": 2,
+      "health": 1,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG26_135",
+      "dbf_id": 98501,
+      "name": "南海卖艺者",
+      "name_en": "Southsea Busker",
+      "text": "<b>战吼：</b>下回合获得1枚铸币。",
+      "text_en": "<b>Battlecry:</b> Gain 1 Gold next turn.",
+      "attack": 3,
+      "health": 1,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG31_330",
+      "dbf_id": 117553,
+      "name": "厄运先知",
+      "name_en": "Ominous Seer",
+      "text": "<b>战吼：</b>你购买的下一张酒馆法术牌消耗的铸币减少（1）枚。",
+      "text_en": "<b>Battlecry:</b> The next Tavern spell you buy costs (1) less.",
+      "attack": 2,
+      "health": 1,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Demon",
+        "Naga"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_345",
+      "dbf_id": 132915,
+      "name": "可疑的监狱守卫",
+      "name_en": "Suspicious Prisonguard",
+      "text": "<b>发动（{2}）：</b>使另一个随从获得+{0}/+{1}。",
+      "text_en": "<b>Activate ({2}):</b> Give another minion +{0}/+{1}.",
+      "attack": 3,
+      "health": 3,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG31_803",
+      "dbf_id": 116240,
+      "name": "嗡鸣害虫",
+      "name_en": "Buzzing Vermin",
+      "text": "<b>嘲讽</b>。<b>亡语：</b>召唤一只{0}/{1}的甲虫。",
+      "text_en": "[x]<b>Taunt</b> <b>Deathrattle:</b> Summon a {0}/{1} Beetle.",
+      "attack": 1,
+      "health": 1,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": [
+        "taunt",
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG25_001",
+      "dbf_id": 95246,
+      "name": "复活的骑兵",
+      "name_en": "Risen Rider",
+      "text": "<b>嘲讽</b>，<b>复生</b>",
+      "text_en": "<b>Taunt</b> <b>Reborn</b>",
+      "attack": 2,
+      "health": 1,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": [
+        "taunt",
+        "reborn"
+      ]
+    },
+    {
+      "card_id": "BG32_236",
+      "dbf_id": 119996,
+      "name": "夺金健将",
+      "name_en": "Aureate Laureate",
+      "text": "<b>圣盾</b>。本随从始终为金色，但不会获取三连奖励。",
+      "text_en": "<b>Divine Shield</b> This minion is always Golden, but doesn't give a Triple Reward.",
+      "attack": 2,
+      "health": 2,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": [
+        "divine_shield"
+      ]
+    },
+    {
+      "card_id": "BG32_330",
+      "dbf_id": 120677,
+      "name": "好斗的斥候",
+      "name_en": "Flighty Scout",
+      "text": "<b>战斗开始时：</b>如果本随从在你的手牌中，召唤一个它的复制。",
+      "text_en": "[x]<b>Start of Combat:</b> If this minion is in your hand, summon a copy of it.",
+      "attack": 3,
+      "health": 3,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG29_888",
+      "dbf_id": 113346,
+      "name": "微光护卫者",
+      "name_en": "Glim Guardian",
+      "text": "<b>进击：</b>获得 +{0}攻击力。",
+      "text_en": "<b>Rally:</b> Gain +{0} Attack.",
+      "attack": 1,
+      "health": 4,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGS_004",
+      "dbf_id": 59670,
+      "name": "愤怒编织者",
+      "name_en": "Wrath Weaver",
+      "text": "在你使用一张恶魔牌后，对你的英雄造成1点伤害并获得+{0}/+{1}。",
+      "text_en": "After you play a Demon, deal 1 damage to your hero and gain +{0}/+{1}.",
+      "attack": 1,
+      "health": 3,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG29_611",
+      "dbf_id": 110101,
+      "name": "拔线机",
+      "name_en": "Cord Puller",
+      "text": "<b>圣盾</b>。<b>亡语：</b>召唤一个1/1的微型机器人。",
+      "text_en": "[x]<b>Divine Shield</b> <b>Deathrattle:</b> Summon a 1/1 Microbot.",
+      "attack": 1,
+      "health": 1,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": [
+        "divine_shield",
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG28_300",
+      "dbf_id": 104551,
+      "name": "无害的骨颅",
+      "name_en": "Harmless Bonehead",
+      "text": "<b>亡语：</b>召唤两个1/1的骷髅。",
+      "text_en": "<b>Deathrattle:</b> Summon two 1/1 Skeletons.",
+      "attack": 1,
+      "health": 1,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG33_140",
+      "dbf_id": 122092,
+      "name": "江河弹跳鱼",
+      "name_en": "River Skipper",
+      "text": "当你出售本随从时，随机获取一张等级1的随从牌。",
+      "text_en": "When you sell this, get a random Tier 1 minion.",
+      "attack": 1,
+      "health": 1,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGS_127",
+      "dbf_id": 64296,
+      "name": "熔融岩石",
+      "name_en": "Molten Rock",
+      "text": "在你使用一张元素牌后，获得+{1}生命值。@在你使用一张元素牌后，获得+{0}/+{1}。",
+      "text_en": "[x]After you play an Elemental, gain +{1} Health.@[x]After you play an Elemental, gain +{0}/+{1}.",
+      "attack": 3,
+      "health": 3,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGS_119",
+      "dbf_id": 64054,
+      "name": "爆裂飓风",
+      "name_en": "Crackling Cyclone",
+      "text": "<b>圣盾，风怒</b>",
+      "text_en": "<b>Divine Shield</b> <b>Windfury</b>",
+      "attack": 2,
+      "health": 1,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": [
+        "divine_shield",
+        "windfury"
+      ]
+    },
+    {
+      "card_id": "BG33_886",
+      "dbf_id": 122568,
+      "name": "獠牙露营者",
+      "name_en": "Tusked Camper",
+      "text": "<b>进击：</b>本随从对自身使用一张<b>鲜血宝石</b>。",
+      "text_en": "[x]<b>Rally:</b> This plays a <b>Blood Gem</b> on itself.",
+      "attack": 2,
+      "health": 3,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_200",
+      "dbf_id": 132792,
+      "name": "翩飞蝙蝠",
+      "name_en": "Flittering Bat",
+      "text": "<b>进击：</b>召唤一只{0}/{1}的野兽。",
+      "text_en": "<b>Rally:</b> Summon a {0}/{1} Beast.",
+      "attack": 1,
+      "health": 3,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG35_814",
+      "dbf_id": 129749,
+      "name": "血色幸存飞龙",
+      "name_en": "Scarlet Survivor",
+      "text": "一旦本随从的攻击力达到{0}点，获得<b>圣盾</b>。@一旦本随从的攻击力达到{0}点，获得<b>圣盾</b>。<i>（已完成！）</i>",
+      "text_en": "Once this reaches {0} Attack, gain <b>Divine Shield</b>.@Once this reaches {0} Attack, gain <b>Divine Shield</b>. <i>(Done!)</i>",
+      "attack": 3,
+      "health": 3,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO_114",
+      "dbf_id": 105251,
+      "name": "过路旅客",
+      "name_en": "Passenger",
+      "text": "每回合中你的队伍第一次<b>传递</b>时，获得+1/+2。",
+      "text_en": "The first time your team <b>Passes</b> each turn, gain +1/+2.",
+      "attack": 2,
+      "health": 2,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG23_000",
+      "dbf_id": 80738,
+      "name": "迷你侍从",
+      "name_en": "Mini-Myrmidon",
+      "text": "<b>塑造法术：</b>直到下个回合，使一个随从获得+2攻击力。",
+      "text_en": "<b>Spellcraft:</b> Give a minion +2 Attack until next turn.",
+      "attack": 1,
+      "health": 4,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_921",
+      "dbf_id": 133451,
+      "name": "逃窜的纳迦",
+      "name_en": "Fleeing Fugitive",
+      "text": "每当你对本随从施放法术，获得 +{0}生命值。",
+      "text_en": "Whenever you cast a spell on this, gain +{0} Health.",
+      "attack": 3,
+      "health": 2,
+      "tier": 1,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG31_818",
+      "dbf_id": 117667,
+      "name": "冰雪投球手",
+      "name_en": "Snow Baller",
+      "text": "当你出售本随从时，使你的随从获得+{1}生命值。提升你此后投球手的效果。@当你出售本随从时，使你的随从获得+{0}/+{1}。提升你此后投球手的效果。",
+      "text_en": "[x]When you sell this, give your minions +{1} Health. Improve your future Ballers.@[x]When you sell this, give your minions +{0}/+{1}. Improve your future Ballers.",
+      "attack": 3,
+      "health": 4,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG32_235",
+      "dbf_id": 119994,
+      "name": "冲浪的希尔梵",
+      "name_en": "Surfing Sylvar",
+      "text": "在你的回合结束时，使相邻的随从获得+{0}攻击力。每有一个友方金色随从，重复一次。@在你的回合结束时，使相邻的随从获得+{0}/+{1}。每有一个友方金色随从，重复一次。",
+      "text_en": "[x]At the end of your turn, give adjacent minions +{0} Attack. Repeat for each friendly Golden minion.@[x]At the end of your turn, give adjacent minions +{0}/+{1}. Repeat for each friendly Golden minion.",
+      "attack": 1,
+      "health": 2,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG29_810",
+      "dbf_id": 108116,
+      "name": "千纸幼龙",
+      "name_en": "Thousandth Paper Drake",
+      "text": "<b>战斗开始时：</b>使你最左边的龙获得+1/+2和<b>风怒</b>。",
+      "text_en": "[x]<b>Start of Combat:</b> Give your left-most Dragon +1/+2 and <b>Windfury</b>.",
+      "attack": 2,
+      "health": 3,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG26_805",
+      "dbf_id": 98939,
+      "name": "哼鸣蜂鸟",
+      "name_en": "Humming Bird",
+      "text": "<b>战斗开始时：</b>在本场战斗的剩余时间内，你的野兽拥有+1攻击力。",
+      "text_en": "<b>Start of Combat:</b> For the rest of this combat, your Beasts have +1 Attack.",
+      "attack": 1,
+      "health": 4,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGS_115",
+      "dbf_id": 64038,
+      "name": "商贩元素",
+      "name_en": "Sellemental",
+      "text": "当你出售 本随从时，获取一张3/3的元素牌。",
+      "text_en": "[x]When you sell this, get a 3/3 Elemental.",
+      "attack": 3,
+      "health": 3,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG31_320",
+      "dbf_id": 116182,
+      "name": "坑谷矿工",
+      "name_en": "Crater Miner",
+      "text": "<b>抉择：</b>获取{0}张<b>鲜血宝石</b>；或者获取一张宝石特训。",
+      "text_en": "<b>Choose One - </b>Get {0} <b>Blood Gems</b>; or Get a Gem Day.",
+      "attack": 2,
+      "health": 2,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO_111",
+      "dbf_id": 104957,
+      "name": "大方的地卜师",
+      "name_en": "Generous Geomancer",
+      "text": "<b>亡语：</b> 你和你的队友各获取一张<b>鲜血宝石</b>。",
+      "text_en": "<b>Deathrattle:</b> You and your teammate each get a <b>Blood Gem</b>.",
+      "attack": 1,
+      "health": 1,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG35_150",
+      "dbf_id": 130075,
+      "name": "实验室助理",
+      "name_en": "Laboratory Assistant",
+      "text": "<b>战吼：</b>在你的下{0}次<b>刷新</b>中各添加一个恶魔<b>饲料</b>。",
+      "text_en": "<b>Battlecry:</b> Add a <b>Fodder</b> to your next {0} <b>Refreshes</b>.",
+      "attack": 3,
+      "health": 4,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG29_300",
+      "dbf_id": 109879,
+      "name": "巨饿冬鳍鱼人",
+      "name_en": "Very Hungry Winterfinner",
+      "text": "<b>嘲讽</b>。每当本随从受到伤害，使你手牌中的一张随从牌获得+2/+1。",
+      "text_en": "<b>Taunt</b> Whenever this takes damage, give a minion in your hand +2/+1.",
+      "attack": 2,
+      "health": 5,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": [
+        "taunt"
+      ]
+    },
+    {
+      "card_id": "BG23_357",
+      "dbf_id": 93321,
+      "name": "心灵泥魔",
+      "name_en": "Mind Muck",
+      "text": "<b>战吼：</b>选择一个友方恶魔，使其吞食酒馆中的一个随从，获得其属性值。",
+      "text_en": "[x]<b>Battlecry:</b> Choose a friendly Demon. It consumes a minion in the Tavern to gain its stats.",
+      "attack": 3,
+      "health": 2,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG33_430",
+      "dbf_id": 122098,
+      "name": "惊异长牙猪",
+      "name_en": "Prodigious Tusker",
+      "text": "每当另一个友方随从攻击，本随从对其使用一张<b>鲜血宝石</b>。",
+      "text_en": "Whenever another friendly minion attacks, this plays a <b>Blood Gem</b> on it.",
+      "attack": 1,
+      "health": 3,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG32_237",
+      "dbf_id": 120223,
+      "name": "新锐植物学家",
+      "name_en": "Intrepid Botanist",
+      "text": "<b>抉择：</b>在本局对战中，你的酒馆法术使随从额外获得+1攻击力；或者+1生命值。",
+      "text_en": "[x]<b>Choose One -</b> Your Tavern spells give an extra +1 Attack this game; or +1 Health.",
+      "attack": 3,
+      "health": 4,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG_TTN_401",
+      "dbf_id": 108432,
+      "name": "星元自动机",
+      "name_en": "Ancestral Automaton",
+      "text": "在本局对战中，你每召唤过一个其他星元自动机，便拥有+3/+2<i>（无论本随从在哪）</i>。",
+      "text_en": "[x]Has +3/+2 for each other Ancestral Automaton you've summoned this game <i>(wherever this is)</i>.",
+      "attack": 3,
+      "health": 4,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_342",
+      "dbf_id": 132921,
+      "name": "机智的船难海盗",
+      "name_en": "Clever Castaway",
+      "text": "<b>发动（{0}）：发现</b>一张酒馆法术牌。",
+      "text_en": "<b>Activate ({0}): Discover</b> a Tavern spell.",
+      "attack": 2,
+      "health": 3,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG31_177",
+      "dbf_id": 115678,
+      "name": "机械侏儒解译者",
+      "name_en": "Mechagnome Interpreter",
+      "text": "每当你使用或<b>磁力吸附</b>一个机械时，使其获得+{0}/+{1}。",
+      "text_en": "[x]Whenever you play or <b>Magnetize</b> a Mech, give it +{0}/+{1}.",
+      "attack": 3,
+      "health": 1,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG31_924",
+      "dbf_id": 115563,
+      "name": "杂耍奇术师",
+      "name_en": "Thaumaturgist",
+      "text": "<b>塑造法术：</b>直到下个回合，使一个随从获得+{1}/+{1}。<i>（在本局对战中，你每施放4个法术都会提升！）</i>@<b>塑造法术：</b>直到下个回合，使一个随从获得+{1}/+{1}。<i>（施放{2}/4个法术即可提升！）</i>",
+      "text_en": "[x]<b>Spellcraft:</b> Give a minion +{1}/+{1} until next turn. <i>(Improved by every 4 spells ________you've cast this game!)</i>_____@[x]<b>Spellcraft:</b> Give a minion +{1}/+{1} until next turn. <i>(Cast {2}/4 spells to improve!)</i>",
+      "attack": 2,
+      "health": 2,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG31_801",
+      "dbf_id": 115577,
+      "name": "森林游虫",
+      "name_en": "Forest Rover",
+      "text": "<b>战吼：</b>在本局对战中，你的甲虫拥有+{2}/+{3}。 <b>亡语：</b>召唤一只{0}/{1}的甲虫。",
+      "text_en": "[x]<b>Battlecry:</b> Your Beetles have +{2}/+{3} this game. <b>Deathrattle:</b> Summon a {0}/{1} Beetle.",
+      "attack": 1,
+      "health": 1,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG25_011",
+      "dbf_id": 95267,
+      "name": "死亡群居蛛魔",
+      "name_en": "Nerubian Deathswarmer",
+      "text": "<b>战吼：</b>在本局对战中，你的亡灵拥有+1攻击力<i>（无论它们在哪）</i>。",
+      "text_en": "[x]<b>Battlecry:</b> Your Undead have +1 Attack this game <i>(wherever they are)</i>.",
+      "attack": 1,
+      "health": 4,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG25_008",
+      "dbf_id": 95261,
+      "name": "永恒骑士",
+      "name_en": "Eternal Knight",
+      "text": "在本局对战中，每有一个友方永恒骑士死亡，便拥有+{0}/+{1}<i>（无论本随从在哪）</i>。",
+      "text_en": "[x]Has +{0}/+{1} for each friendly Eternal Knight that died this __game <i>(wherever this is)</i>.",
+      "attack": 4,
+      "health": 2,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG21_015",
+      "dbf_id": 72062,
+      "name": "泰蕾苟萨",
+      "name_en": "Tarecgosa",
+      "text": "本随从可永久保留战斗阶段获得的<b><b>额外关键词</b></b>和属性值。",
+      "text_en": "This permanently keeps <b><b>Bonus Keyword</b>s</b> and stats gained in combat.",
+      "attack": 4,
+      "health": 4,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_201",
+      "dbf_id": 132794,
+      "name": "深潜狮子鱼",
+      "name_en": "Lurking Lionfish",
+      "text": "<b>发动（{0}）：</b>选择酒馆中的一张牌，将其替换为鱼饵并使你最左边的野兽攻击该鱼饵。",
+      "text_en": "<b>Activate ({0}):</b> Choose a card in the Tavern. Replace it with a Fishbait for your left-most Beast to attack.",
+      "attack": 3,
+      "health": 4,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG31_816",
+      "dbf_id": 116736,
+      "name": "火焰投球手",
+      "name_en": "Fire Baller",
+      "text": "当你出售本随从时，使你的随从获得+{0}攻击力。提升你此后投球手的效果。@当你出售本随从时，使你的随从获得+{0}/+{1}。提升你此后投球手的效果。",
+      "text_en": "[x]When you sell this, give your minions +{0} Attack. Improve your future Ballers.@[x]When you sell this, give your minions +{0}/+{1}. Improve your future Ballers.",
+      "attack": 4,
+      "health": 3,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG26_174",
+      "dbf_id": 100949,
+      "name": "灵魂回溯者",
+      "name_en": "Soul Rewinder",
+      "text": "在你的英雄 受到伤害后，回溯该伤害并使本随从获得 +1生命值。",
+      "text_en": "After your hero takes damage, rewind it and give this +1 Health.",
+      "attack": 4,
+      "health": 1,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO_104",
+      "dbf_id": 104538,
+      "name": "热心的沙龙酒保",
+      "name_en": "Friendly Saloonkeeper",
+      "text": "<b>战吼：</b>你的队友获取一张酒馆币。",
+      "text_en": "<b>Battlecry:</b> Your teammate gets a Tavern Coin.",
+      "attack": 3,
+      "health": 4,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG23_009",
+      "dbf_id": 80747,
+      "name": "熔岩潜伏者",
+      "name_en": "Lava Lurker",
+      "text": "每回合从手牌对本随从使用的第一张<b>塑造法术</b>的法术牌永久有效。<i>（还剩{0}张！）</i>",
+      "text_en": "[x]The first <b>Spellcraft</b> spell _played from hand on this each turn is permanent. <i>({0} left!)</i>",
+      "attack": 2,
+      "health": 5,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG26_963",
+      "dbf_id": 100026,
+      "name": "电音合成师",
+      "name_en": "Electric Synthesizer",
+      "text": "<b>战吼，战斗开始时：</b>使你的其他龙获得+1/+1。",
+      "text_en": "<b>Battlecry and Start of Combat:</b> Give your other Dragons +1/+1.",
+      "attack": 3,
+      "health": 4,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG24_715",
+      "dbf_id": 97604,
+      "name": "耐心的侦查员",
+      "name_en": "Patient Scout",
+      "text": "当你出售本随从时，<b>发现</b>一个等级@的随从。<i>（每回合都会提升！）</i>",
+      "text_en": "[x]When you sell this, <b>Discover</b> a Tier @ minion. <i>(Improves each turn!)</i>",
+      "attack": 1,
+      "health": 1,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO31_201",
+      "dbf_id": 117326,
+      "name": "聚积风暴",
+      "name_en": "Gathering Stormer",
+      "text": "当你出售 本随从时，你的队友会获得@枚铸币。<i>（每回合都会提升！）</i>",
+      "text_en": "[x]When you sell this, your teammate gains @ Gold. <i>(Improves each turn!)</i>",
+      "attack": 5,
+      "health": 1,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG25_022",
+      "dbf_id": 95280,
+      "name": "血色骷髅",
+      "name_en": "Scarlet Skull",
+      "text": "<b>复生</b>。<b>亡语：</b>使一个友方亡灵获得+1/+2。",
+      "text_en": "<b>Reborn</b> <b>Deathrattle:</b> Give a friendly Undead +1/+2.",
+      "attack": 2,
+      "health": 1,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": [
+        "reborn",
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG23_002",
+      "dbf_id": 80740,
+      "name": "贝类收藏家",
+      "name_en": "Shell Collector",
+      "text": "<b>战吼：</b>获取 一张酒馆币。",
+      "text_en": "<b>Battlecry:</b> Get a Tavern Coin.",
+      "attack": 4,
+      "health": 3,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG20_101",
+      "dbf_id": 70157,
+      "name": "路霸野猪人",
+      "name_en": "Roadboar",
+      "text": "<b>进击：</b>获取一张 <b>鲜血宝石</b>。",
+      "text_en": "<b>Rally:</b> Get a <b>Blood Gem</b>.",
+      "attack": 2,
+      "health": 4,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG27_002",
+      "dbf_id": 103670,
+      "name": "软泥角斗士",
+      "name_en": "Oozeling Gladiator",
+      "text": "<b>战吼：</b>获取两张可以使随从获得+1/+1和<b>嘲讽</b>的黏黏盾。",
+      "text_en": "<b>Battlecry:</b> Get two Slimy_Shields that give +1/+1 and <b><b>Taunt</b>.</b>",
+      "attack": 2,
+      "health": 2,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO_100",
+      "dbf_id": 103619,
+      "name": "远行者周卓",
+      "name_en": "Wanderer Cho",
+      "text": "每回合中有一次免费<b>传递</b>。<i>（还剩@次！）</i>",
+      "text_en": "One <b>Pass</b> each turn is free. <i>(@ left!)</i>",
+      "attack": 4,
+      "health": 3,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_354",
+      "dbf_id": 133434,
+      "name": "迷诱咒术师",
+      "name_en": "Decoy Conjurer",
+      "text": "<b>发动（{0}）：</b>偷取酒馆中攻击力最高的 随从牌。",
+      "text_en": "<b>Activate ({0}):</b> Steal the highest-Attack minion in the Tavern.",
+      "attack": 3,
+      "health": 4,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG32_170",
+      "dbf_id": 120021,
+      "name": "钢铁猎人",
+      "name_en": "Metallic Hunter",
+      "text": "<b>亡语：</b>获取一张尖利箭矢。",
+      "text_en": "[x]<b>Deathrattle:</b> Get a Pointy Arrow.",
+      "attack": 4,
+      "health": 2,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG36_520",
+      "dbf_id": 132756,
+      "name": "锈水爆破手",
+      "name_en": "Bilgewater Breakout",
+      "text": "<b>战吼：</b>获取一张上锁宝箱。如果你已有宝箱，使其提前{0}回合 打开。",
+      "text_en": "[x]<b>Battlecry:</b> Get a Lockbox. If you already have one, it opens {0} |4(turn, turns) sooner.",
+      "attack": 3,
+      "health": 2,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG34_140",
+      "dbf_id": 126637,
+      "name": "飞行专家",
+      "name_en": "Expert Aviator",
+      "text": "<b>进击：</b>召唤你手牌中攻击力最高的随从，其登场仅限本场战斗。",
+      "text_en": "[x]<b>Rally:</b> Summon the highest- Attack minion from your __hand for this combat only.",
+      "attack": 3,
+      "health": 4,
+      "tier": 2,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG_DEEP_015",
+      "dbf_id": 112364,
+      "name": "义肢假手",
+      "name_en": "Prosthetic Hand",
+      "text": "<b>磁力</b>。<b>复生</b> 可以<b>磁力吸附</b>在机械或亡灵上。",
+      "text_en": "<b>Magnetic</b>, <b>Reborn</b> Can <b>Magnetize</b> to Mechs or Undead.",
+      "attack": 3,
+      "health": 1,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech",
+        "Undead"
+      ],
+      "keywords": [
+        "reborn"
+      ]
+    },
+    {
+      "card_id": "BG23_007",
+      "dbf_id": 80745,
+      "name": "乘波骑士",
+      "name_en": "Waverider",
+      "text": "<b>塑造法术：</b>使一个随从获得+{0}/+{1}。如果该随从是纳迦，还会使其获得直到下回合的<b>风怒</b>。",
+      "text_en": "[x]<b>Spellcraft:</b> Give a minion +{0}/+{1}. If it's a Naga, also give it <b>Windfury</b> until next turn.",
+      "attack": 2,
+      "health": 6,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGS_071",
+      "dbf_id": 61930,
+      "name": "偏折机器人",
+      "name_en": "Deflect-o-Bot",
+      "text": "<b>圣盾</b> 在战斗阶段中，每当你召唤一个机械，便获得+{0}攻击力和<b>圣盾</b>。",
+      "text_en": "[x]<b>Divine Shield</b> Whenever you summon a Mech during combat, gain +{0} Attack and <b>Divine Shield</b>.",
+      "attack": 3,
+      "health": 2,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": [
+        "divine_shield"
+      ]
+    },
+    {
+      "card_id": "BG31_326",
+      "dbf_id": 116434,
+      "name": "健身搏猪",
+      "name_en": "Gem Rat",
+      "text": "在你的回合结束时，获取一张宝石特训。",
+      "text_en": "At the end of your turn, get a Gem Day.",
+      "attack": 4,
+      "health": 4,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO_119",
+      "dbf_id": 105799,
+      "name": "兽人指挥",
+      "name_en": "Orc-estra Conductor",
+      "text": "<b>战吼：</b>使一个随从获得+{0}/+{1}<i>（在本局对战中，你的队伍每使用过一张兽人指挥都会提升）</i>。",
+      "text_en": "[x]<b>Battlecry:</b> Give a minion +{0}/+{1} <i>(Improved by each Orc-estra your team __has played this game)</i>.",
+      "attack": 4,
+      "health": 4,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG27_556",
+      "dbf_id": 108922,
+      "name": "凶饿的觅食者",
+      "name_en": "Diremuck Forager",
+      "text": "<b>战斗开始时：</b>当你有空位时，召唤你手牌中攻击力最高的鱼人，其登场仅限本场战斗。",
+      "text_en": "<b>Start of Combat:</b> When you have space, summon the highest-Attack Murloc from your hand for this combat only.",
+      "attack": 4,
+      "health": 5,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_730",
+      "dbf_id": 132897,
+      "name": "受困的钟舌恶魔",
+      "name_en": "Trapped Clapper",
+      "text": "<b>亡语：</b>在你的下{0}次<b>刷新</b>中各添加一个恶魔<b>饲料</b>。",
+      "text_en": "<b>Deathrattle:</b> Add a <b>Fodder</b> to your next {0} <b>Refreshes</b>.",
+      "attack": 2,
+      "health": 2,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG36_240",
+      "dbf_id": 132951,
+      "name": "受雇坐骑",
+      "name_en": "Hired Mount",
+      "text": "<b>发动（{0}）：</b>随机获取一张<b>多彩幼龙</b>。",
+      "text_en": "<b>Activate ({0}):</b> Get a random <b>Chromadrake</b>.",
+      "attack": 3,
+      "health": 5,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG28_303",
+      "dbf_id": 104610,
+      "name": "变装盗墓贼",
+      "name_en": "Disguised Graverobber",
+      "text": "<b>战吼：</b>消灭一个友方亡灵以获取一张它的原始版复制。",
+      "text_en": "<b>Battlecry:</b> Destroy a friendly Undead to get a plain copy of it.",
+      "attack": 4,
+      "health": 4,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "Undead"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG_BOT_911",
+      "dbf_id": 96812,
+      "name": "吵吵模组",
+      "name_en": "Annoy-o-Module",
+      "text": "<b>磁力</b> <b>圣盾</b> <b>嘲讽</b>",
+      "text_en": "<b>Magnetic</b> <b>Divine Shield</b> <b>Taunt</b>",
+      "attack": 2,
+      "health": 4,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": [
+        "taunt",
+        "divine_shield"
+      ]
+    },
+    {
+      "card_id": "BG29_816",
+      "dbf_id": 109806,
+      "name": "咆哮募兵龙",
+      "name_en": "Roaring Recruiter",
+      "text": "每当另一条友方的龙攻击时，使其获得+{0}/+{1}。",
+      "text_en": "Whenever another friendly Dragon attacks, give it +{0}/+{1}.",
+      "attack": 2,
+      "health": 8,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG26_360",
+      "dbf_id": 100930,
+      "name": "寻宝鱼人",
+      "name_en": "Scourfin",
+      "text": "<b>亡语：</b>随机使你手牌中的一张随从牌获得+{0}/+{1}。",
+      "text_en": "<b>Deathrattle:</b> Give a random minion in your hand +{0}/+{1}.",
+      "attack": 4,
+      "health": 3,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG33_323",
+      "dbf_id": 122229,
+      "name": "尘骨毁灭者",
+      "name_en": "Dustbone Devastator",
+      "text": "<b>进击：</b> 在本局对战中，你的亡灵拥有+{0}攻击力<i>（无论它们在哪）。</i>",
+      "text_en": "<b>Rally:</b> Your Undead have +{0} Attack this game <i>(wherever they are).</i>",
+      "attack": 1,
+      "health": 6,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG34_856",
+      "dbf_id": 126169,
+      "name": "幼体水波",
+      "name_en": "Waveling",
+      "text": "<b>亡语：</b>在本局对战中，在酒馆<b>刷新</b>后，使酒馆中一个随机随从获得+{0}/+{1}。",
+      "text_en": "[x]<b>Deathrattle:</b> After the Tavern is <b>Refreshed</b> this game, give a random minion in it +{0}/+{1}.",
+      "attack": 6,
+      "health": 1,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BGDUO33_140",
+      "dbf_id": 123637,
+      "name": "底栖饲育者",
+      "name_en": "Bottom Feeder",
+      "text": "在你的回合结束时，你和你的队友各随机获取一张等级1的牌。",
+      "text_en": "[x]At the end of your turn, you and your teammate each get a random Tier 1 card.",
+      "attack": 3,
+      "health": 4,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG26_147",
+      "dbf_id": 98576,
+      "name": "手风琴机器人",
+      "name_en": "Accord-o-Tron",
+      "text": "<b>磁力</b>。在你的回合开始时，获得1枚铸币。",
+      "text_en": "[x]<b>Magnetic</b> At the start of your turn, gain 1 Gold.",
+      "attack": 3,
+      "health": 3,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO_118",
+      "dbf_id": 105714,
+      "name": "打劫共犯",
+      "name_en": "Plunder Pal",
+      "text": "在你的回合开始时，你和你的队友各获得1枚铸币。",
+      "text_en": "At the start of your turn, you and your teammate each gain 1 Gold.",
+      "attack": 2,
+      "health": 2,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO_107",
+      "dbf_id": 104545,
+      "name": "护雏的龙希尔",
+      "name_en": "Doting Dracthyr",
+      "text": "在你的回合结束时，使你的队友的随从获得+1攻击力。",
+      "text_en": "At the end of your turn, give your teammate's minions +1 Attack.",
+      "attack": 4,
+      "health": 3,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO31_207",
+      "dbf_id": 117353,
+      "name": "摩托水手",
+      "name_en": "Wheeled Crewmate",
+      "text": "<b>亡语：</b>你的队伍升级酒馆所需的铸币减少（1）枚。",
+      "text_en": "[x]<b>Deathrattle:</b> Reduce the Cost of upgrading your team's Taverns by (1).",
+      "attack": 6,
+      "health": 3,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG36_854",
+      "dbf_id": 132895,
+      "name": "救援机器人",
+      "name_en": "Rescue Bot",
+      "text": "<b>嘲讽</b>。<b>亡语：</b>获取一张维修作业。",
+      "text_en": "[x]<b>Taunt</b> <b>Deathrattle:</b> Get a Repair Job.",
+      "attack": 5,
+      "health": 1,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": [
+        "taunt",
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG25_010",
+      "dbf_id": 95265,
+      "name": "断手被遗忘者",
+      "name_en": "Handless Forsaken",
+      "text": "<b>亡语：</b>召唤一只2/1并具有<b>复生</b>的手。",
+      "text_en": "<b>Deathrattle:</b> Summon a 2/1 Hand with <b>Reborn</b>.",
+      "attack": 2,
+      "health": 1,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG27_005",
+      "dbf_id": 103676,
+      "name": "时空船长钩尾",
+      "name_en": "Timecap'n Hooktail",
+      "text": "每当你施放一个酒馆法术，使你的随从获得+{0}攻击力。@每当你施放一个酒馆法术，使你的随从获得+{0}/+{1}。",
+      "text_en": "[x]Whenever you cast a Tavern spell, give your minions +{0} Attack.@[x]Whenever you cast a Tavern spell, give your minions +{0}/+{1}.",
+      "attack": 1,
+      "health": 4,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Dragon",
+        "Pirate"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG28_309",
+      "dbf_id": 108992,
+      "name": "木乃伊工匠",
+      "name_en": "Mummifier",
+      "text": "<b>亡语：</b>使一个不同的友方亡灵获得<b>复生</b>。",
+      "text_en": "<b>Deathrattle:</b> Give a different friendly Undead <b>Reborn</b>.",
+      "attack": 5,
+      "health": 2,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG27_084",
+      "dbf_id": 108909,
+      "name": "机变甲虫",
+      "name_en": "Sprightly Scarab",
+      "text": "<b>抉择：</b>使一只野兽获得+{0}/+{1}和<b>复生</b>；或者+{2}攻击力和<b>风怒</b>。",
+      "text_en": "[x]<b>Choose One -</b> Give a Beast +{0}/+{1} and <b>Reborn</b>; or +{2} Attack and <b>Windfury</b>.",
+      "attack": 3,
+      "health": 1,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_508",
+      "dbf_id": 132316,
+      "name": "机警的咒术师",
+      "name_en": "Cagey Conjurer",
+      "text": "<b>发动（{0}）：</b>随机施放一个酒馆法术<i>（尽可能以本随从为目标）</i>。",
+      "text_en": "[x]<b>Activate ({0}):</b> Cast a random Tavern spell __<i>(targets this if possible)</i>.",
+      "attack": 6,
+      "health": 4,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG34_683",
+      "dbf_id": 126669,
+      "name": "棘背鼓手",
+      "name_en": "Briarback Drummer",
+      "text": "<b>战吼：</b>获取一张鲜血宝石弹幕。",
+      "text_en": "<b>Battlecry:</b> Get a Blood Gem Barrage.",
+      "attack": 5,
+      "health": 3,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_346",
+      "dbf_id": 132917,
+      "name": "水果商贩",
+      "name_en": "Fruit Vendor",
+      "text": "<b>发动（{0}）：</b>获取{1}张香蕉果盘。",
+      "text_en": "<b>Activate ({0}):</b> Get {1} Tavern Dish Bananas.",
+      "attack": 3,
+      "health": 6,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG32_841",
+      "dbf_id": 119949,
+      "name": "沙尘旋流",
+      "name_en": "Sand Swirler",
+      "text": "<b>战吼：</b>在本局对战中，你的元素使随从额外获得+{0}攻击力。",
+      "text_en": "[x]<b>Battlecry:</b> Your Elementals give an extra +{0} Attack this game.",
+      "attack": 4,
+      "health": 3,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG23_004",
+      "dbf_id": 80742,
+      "name": "深海钓客",
+      "name_en": "Deep-Sea Angler",
+      "text": "<b>塑造法术：</b>直到下个回合，使一个随从获得+{0}/+{1}和<b>嘲讽</b>。",
+      "text_en": "[x]<b>Spellcraft:</b> Give a minion +{0}/+{1} and <b>Taunt</b> until next turn.",
+      "attack": 2,
+      "health": 3,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO_117",
+      "dbf_id": 105646,
+      "name": "滩涂跳跳鱼",
+      "name_en": "Puddle Prancer",
+      "text": "在本随从被<b>传递</b>后，获得+4/+4。",
+      "text_en": "After this is <b>Passed</b>, gain +4/+4.",
+      "attack": 4,
+      "health": 4,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_330",
+      "dbf_id": 132630,
+      "name": "狡猾的渗透者",
+      "name_en": "Sly Infiltrator",
+      "text": "<b>抉择：</b>获得{0}次免费的<b>刷新</b>；或者获取{1}张<b>鲜血宝石</b>。",
+      "text_en": "<b>Choose One -</b> Gain {0} free <b>Refreshes</b>; or Get {1} <b>Blood Gems</b>.",
+      "attack": 4,
+      "health": 5,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG25_806",
+      "dbf_id": 101584,
+      "name": "狡猾的迅猛龙",
+      "name_en": "Sly Raptor",
+      "text": "<b>亡语：</b>随机召唤一只野兽，其属性值变为{0}/{1}。",
+      "text_en": "<b>Deathrattle:</b> Summon a random Beast. Set its stats to {0}/{1}.",
+      "attack": 1,
+      "health": 3,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG36_207",
+      "dbf_id": 132806,
+      "name": "狼宝宝",
+      "name_en": "Wolf Pup",
+      "text": "<b>进击：</b>使你的其他随从获得+{0}/+{1}。",
+      "text_en": "<b>Rally:</b> Give your other minions +{0}/+{1}.",
+      "attack": 3,
+      "health": 5,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG24_500",
+      "dbf_id": 95006,
+      "name": "琥珀卫士",
+      "name_en": "Amber Guardian",
+      "text": "<b>嘲讽</b>。<b>战斗开始时：</b>使另一条友方的龙获得+{0}/+{1}和<b>圣盾</b>。",
+      "text_en": "[x]<b>Taunt</b> <b>Start of Combat:</b> Give another friendly Dragon +{0}/+{1} and <b>Divine Shield</b>.",
+      "attack": 3,
+      "health": 2,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": [
+        "taunt"
+      ]
+    },
+    {
+      "card_id": "BG36_509",
+      "dbf_id": 132318,
+      "name": "私家调查员",
+      "name_en": "Private Investigator",
+      "text": "<b>发动（{0}）：</b>下回合获得{1}枚铸币。",
+      "text_en": "<b>Activate ({0}):</b> Gain {1} Gold next turn.",
+      "attack": 5,
+      "health": 6,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_202",
+      "dbf_id": 132796,
+      "name": "美味龙虾",
+      "name_en": "Tasty Lobster",
+      "text": "<b><b>嘲讽</b>。</b><b>亡语：</b>使两只友方野兽获得+{0}/+{1}。提升你此后美味龙虾的效果。",
+      "text_en": "[x]<b><b>Taunt</b>.</b> <b>Deathrattle:</b> Give two friendly Beasts +{0}/+{1}. Improve your future Tasty Lobsters.",
+      "attack": 1,
+      "health": 1,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": [
+        "taunt",
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BGS_131",
+      "dbf_id": 65031,
+      "name": "致命的孢子",
+      "name_en": "Deadly Spore",
+      "text": "<b>烈毒</b>",
+      "text_en": "<b>Venomous</b>",
+      "attack": 1,
+      "health": 1,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": [
+        "venomous"
+      ]
+    },
+    {
+      "card_id": "BG26_524",
+      "dbf_id": 99199,
+      "name": "舞蹈王子玛克扎尔",
+      "name_en": "Malchezaar, Prince of Dance",
+      "text": "每回合中，有两次<b>刷新</b>会消耗生命值，而非铸币。<i>（还剩@次！）</i>",
+      "text_en": "Two <b>Refreshes</b> each turn cost Health instead of Gold. <i>(@ left!)</i>",
+      "attack": 2,
+      "health": 1,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG33_830",
+      "dbf_id": 123325,
+      "name": "艾萨拉的刀客",
+      "name_en": "Azsharan Cutlassier",
+      "text": "<b>战吼：</b>在本局对战中，你的酒馆法术使随从额外获得+1攻击力。",
+      "text_en": "[x]<b>Battlecry:</b> Your Tavern spells give an extra +1 Attack this game.",
+      "attack": 6,
+      "health": 4,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG35_140",
+      "dbf_id": 131145,
+      "name": "莫格顿大妈",
+      "name_en": "Mama Mrrglton",
+      "text": "<b>战吼：</b>使你的其他鱼人获得+{0}攻击力。<i>（在本局对战中你每使用过一张莫格顿家的鱼人牌都会提升！）</i>",
+      "text_en": "[x]<b>Battlecry:</b> Give your other Murlocs +{0} Attack. <i>(Improved by each Mrrglton ____you played this game!)</i>",
+      "attack": 5,
+      "health": 3,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG35_141",
+      "dbf_id": 131147,
+      "name": "莫格顿老爹",
+      "name_en": "Papa Mrrglton",
+      "text": "<b>战吼：</b>使你的其他鱼人获得+{0}生命值。<i>（在本局对战中你每使用过一张莫格顿家的鱼人牌都会提升！）</i>",
+      "text_en": "[x]<b>Battlecry:</b> Give your other Murlocs +{0} Health. <i>(Improved by each Mrrglton ____you played this game!)</i>",
+      "attack": 3,
+      "health": 5,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG33_924",
+      "dbf_id": 122674,
+      "name": "蓝色雏龙",
+      "name_en": "Blue Whelp",
+      "text": "<b>进击：</b>在本局对战中，你的酒馆法术使随从额外获得+{0} 生命值。",
+      "text_en": "<b>Rally:</b> Your Tavern spells give an extra +{0} Health this game.",
+      "attack": 1,
+      "health": 5,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG33_155",
+      "dbf_id": 122586,
+      "name": "虔诚的萨特唤魔者",
+      "name_en": "Devout Hellcaller",
+      "text": "在另一个友方恶魔造成伤害后，永久获得+{0}/+{1}。",
+      "text_en": "After another friendly Demon deals damage, gain +{0}/+{1} permanently.",
+      "attack": 2,
+      "health": 2,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG31_843",
+      "dbf_id": 117406,
+      "name": "裂地陨星",
+      "name_en": "Meteorite Crasher",
+      "text": "在你出售一个元素后，获得+{0}/+{1}。",
+      "text_en": "After you sell an Elemental, gain +{0}/+{1}.",
+      "attack": 2,
+      "health": 4,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_763",
+      "dbf_id": 132987,
+      "name": "财宝鹦鹉",
+      "name_en": "Treasure Parrot",
+      "text": "一旦本随从造成{1}点伤害，获取一张点金之触。<i>（还剩{0}点！）</i>@一旦本随从造成{1}点伤害，获取一张点金之触。<i>（已完成！）</i>",
+      "text_en": "[x]Once this deals {1} damage, get a Golden Touch. <i>({0} left!)</i>@[x]Once this deals {1} damage, get a Golden Touch. <i>(Done!)</i>",
+      "attack": 5,
+      "health": 5,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Beast",
+        "Pirate"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_507",
+      "dbf_id": 132314,
+      "name": "越狱主谋",
+      "name_en": "Breakout Mastermind",
+      "text": "<b>发动（{0}）：</b>随机获取一张鱼人牌。",
+      "text_en": "<b>Activate ({0}):</b> Get a random Murloc.",
+      "attack": 2,
+      "health": 5,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO_115",
+      "dbf_id": 105435,
+      "name": "跳跳娃娃",
+      "name_en": "Jumping Jack",
+      "text": "在本随从第一次被出售后，<b>传递</b>本随从。@在本随从第一次被出售后，<b>传递</b>本随从。<i>（已出售过！）</i>",
+      "text_en": "[x]After the first time this is sold, <b>Pass</b> it.@[x]After the first time this is sold, <b>Pass</b> it. <i>(Has been sold.)</i>",
+      "attack": 3,
+      "health": 4,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 26,
+      "races": [
+        "26"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG30_125",
+      "dbf_id": 113158,
+      "name": "遗骸看管者",
+      "name_en": "Cadaver Caretaker",
+      "text": "<b>亡语：</b>召唤三个1/1的骷髅。",
+      "text_en": "<b>Deathrattle:</b> Summon three 1/1 Skeletons.",
+      "attack": 3,
+      "health": 3,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BGS_126",
+      "dbf_id": 64189,
+      "name": "野火元素",
+      "name_en": "Wildfire Elemental",
+      "text": "在本随从攻击并消灭一个随从后，对一个相邻的敌人造成超过目标生命值的伤害。",
+      "text_en": "After this attacks and kills a minion, deal excess damage to an adjacent enemy.",
+      "attack": 6,
+      "health": 3,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_521",
+      "dbf_id": 132758,
+      "name": "铐住的哗变者",
+      "name_en": "Locked-up Mutineer",
+      "text": "<b>亡语：</b>获取一张上锁宝箱。如果你已有宝箱，使其提前{0}回合 打开。",
+      "text_en": "[x]<b>Deathrattle:</b> Get a Lockbox. If you already have one, it opens {0} |4(turn, turns) sooner.",
+      "attack": 6,
+      "health": 3,
+      "tier": 3,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG36_760",
+      "dbf_id": 133075,
+      "name": "“船长”曲奇",
+      "name_en": "Captain Cookie",
+      "text": "<b>亡语：</b>获取一张主厨甄选。",
+      "text_en": "<b>Deathrattle:</b> Get a Chef's Choice.",
+      "attack": 5,
+      "health": 3,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc",
+        "Pirate"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG36_523",
+      "dbf_id": 132762,
+      "name": "上进的逃兵",
+      "name_en": "Enterprising Escapee",
+      "text": "在你花掉{2}枚铸币后，获取一张上锁宝箱。如果你已有宝箱，使其提前{3}回合打开。<i>（还剩{0}枚！）</i>",
+      "text_en": "[x]After you spend {2} Gold, get a Lockbox. If you already have one, it opens {3} |4(turn, turns) ___sooner. <i>({0} Gold left!)</i>",
+      "attack": 6,
+      "health": 6,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_511",
+      "dbf_id": 132322,
+      "name": "丧钟死灵",
+      "name_en": "Dead Bellringer",
+      "text": "<b>发动（{0}）：</b>使一个不同的友方亡灵获得<b>复生</b>，然后消灭该亡灵以获得+{1}/+{2}。",
+      "text_en": "<b>Activate ({0}):</b> Give a different friendly Undead <b>Reborn</b>. Then destroy it to gain +{1}/+{2}.",
+      "attack": 3,
+      "health": 6,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG26_817",
+      "dbf_id": 99035,
+      "name": "刀剑收藏家",
+      "name_en": "Blade Collector",
+      "text": "同时对其攻击目标相邻的敌人造成伤害。",
+      "text_en": "Also damages the enemies next to whomever this attacks.",
+      "attack": 3,
+      "health": 2,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGS_116",
+      "dbf_id": 64042,
+      "name": "刷新畸体",
+      "name_en": "Refreshing Anomaly",
+      "text": "<b>战吼：</b>获得2次免费的<b>刷新</b>。",
+      "text_en": "[x]<b>Battlecry:</b> Gain 2 free <b>Refreshes</b>.",
+      "attack": 4,
+      "health": 5,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG31_327",
+      "dbf_id": 116190,
+      "name": "刺棘开拓者",
+      "name_en": "Thorned Trailblazer",
+      "text": "每回合中有一张<b>抉择</b>牌可以同时拥有两种效果。<i>（还剩@张！）</i>",
+      "text_en": "One <b>Choose One</b> card each turn has both effects combined. <i>(@ left!)</i>",
+      "attack": 4,
+      "health": 5,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG34_682",
+      "dbf_id": 126667,
+      "name": "剃刀沼泽舞扇者",
+      "name_en": "Razorfen Flapper",
+      "text": "<b>亡语：</b>获取一张鲜血宝石弹幕。",
+      "text_en": "<b>Deathrattle:</b> Get a Blood Gem Barrage.",
+      "attack": 6,
+      "health": 2,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG32_880",
+      "dbf_id": 120219,
+      "name": "友善的恶鬼",
+      "name_en": "Friendly Geist",
+      "text": "<b>亡语：</b>在本局对战中，你酒馆法术使随从额外获得+{0}攻击力。",
+      "text_en": "[x]<b>Deathrattle:</b> Your Tavern spells give an extra +{0} Attack this game.",
+      "attack": 6,
+      "health": 3,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG36_211",
+      "dbf_id": 133041,
+      "name": "啮笼鼠",
+      "name_en": "Cage Gnawer",
+      "text": "每当一只友方野兽攻击，使你的野兽获得+{0}/+{1}。",
+      "text_en": "Whenever a friendly Beast attacks, give your Beasts +{0}/+{1}.",
+      "attack": 2,
+      "health": 7,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG32_340",
+      "dbf_id": 121508,
+      "name": "噬渊施法者",
+      "name_en": "Maw Caster",
+      "text": "<b>战吼：</b>消灭一个 友方亡灵以<b>发现</b>一张亡灵牌。",
+      "text_en": "<b>Battlecry:</b> Destroy a friendly Undead to <b>Discover</b> an Undead.",
+      "attack": 4,
+      "health": 5,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_332",
+      "dbf_id": 132634,
+      "name": "圈套陷阱师",
+      "name_en": "Snare Trapper",
+      "text": "<b>抉择：</b>随机获取一张野猪人牌；或者使你的铸币上限提高{0}枚。",
+      "text_en": "<b>Choose One -</b> Get a random Quilboar; or Increase your maximum Gold by {0}.",
+      "attack": 4,
+      "health": 4,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG34_684",
+      "dbf_id": 126671,
+      "name": "堑壕斗士",
+      "name_en": "Trench Fighter",
+      "text": "在你的回合结束时，获取一张查抄宝石。",
+      "text_en": "At the end of your turn, get a Gem Confiscation.",
+      "attack": 6,
+      "health": 6,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO_112",
+      "dbf_id": 104959,
+      "name": "墓后解说员",
+      "name_en": "Grave Narrator",
+      "text": "<b>复仇（3）：</b>你的队友获取一张其多数随从的类型的随从牌。",
+      "text_en": "[x]<b>Avenge (3):</b> Your teammate gets a random minion of _their most common type.",
+      "attack": 2,
+      "health": 7,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_506",
+      "dbf_id": 132312,
+      "name": "复映无人机",
+      "name_en": "Drone Duplicator",
+      "text": "<b>发动（{0}）：</b>在本回合中，对本随从的下一个<b>磁力吸附</b>翻倍。",
+      "text_en": "[x]<b>Activate ({0}):</b> The next <b>Magnetization</b> to this minion this turn is doubled.",
+      "attack": 4,
+      "health": 4,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_243",
+      "dbf_id": 132957,
+      "name": "天诞逃生飞龙",
+      "name_en": "Sky-hatch Runaway",
+      "text": "<b>发动（{0}）：</b>触发一个友方随从的<b>进击</b> 效果。",
+      "text_en": "<b>Activate ({0}):</b> Trigger a friendly minion's <b>Rally</b>.",
+      "attack": 4,
+      "health": 7,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG26_525",
+      "dbf_id": 99232,
+      "name": "奇瑰打击乐手",
+      "name_en": "Imposing Percussionist",
+      "text": "<b><b>战吼： </b>发现</b>一张恶魔牌，对你的英雄造成等同于其等级的伤害。",
+      "text_en": "[x]<b><b>Battlecry:</b> Discover</b> a Demon. Deal damage to ___your hero equal to its Tier._",
+      "attack": 4,
+      "health": 4,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_206",
+      "dbf_id": 132804,
+      "name": "尖利的鲨鱼",
+      "name_en": "Snarky Shark",
+      "text": "当你出售本随从时，<b>刷新</b>酒馆且其中有一个鱼饵，并使你最左边的野兽攻击该鱼饵。",
+      "text_en": "When you sell this, <b>Refresh</b> the Tavern with a Fishbait. Your left-most Beast attacks it.",
+      "attack": 4,
+      "health": 5,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG29_503",
+      "dbf_id": 113766,
+      "name": "废铁残械",
+      "name_en": "Clunker Junker",
+      "text": "<b>战吼：</b>选择一个友方机械，<b>发现</b>一个机械以对其<b>磁力吸附</b>。",
+      "text_en": "<b>Battlecry:</b> Choose a friendly Mech. <b>Discover</b> a Mech to <b>Magnetize</b> to it.",
+      "attack": 3,
+      "health": 4,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_762",
+      "dbf_id": 132901,
+      "name": "恶魔干扰者",
+      "name_en": "Devilish Distractor",
+      "text": "每当你对本随从施放法术，使酒馆中的随从在本局对战中获得+{0}/+{1}。",
+      "text_en": "Whenever you cast a spell on this, give minions in the Tavern +{0}/+{1} this game.",
+      "attack": 3,
+      "health": 6,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG29_813",
+      "dbf_id": 108463,
+      "name": "执念诗心龙",
+      "name_en": "Persistent Poet",
+      "text": "<b>圣盾</b>。相邻的龙可永久保留战斗阶段获得的<b><b>额外关键词</b></b>和属性值。",
+      "text_en": "[x]<b>Divine Shield</b>. Adjacent Dragons permanently keep <b><b>Bonus Keyword</b>s</b> and stats gained in combat.",
+      "attack": 2,
+      "health": 3,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": [
+        "divine_shield"
+      ]
+    },
+    {
+      "card_id": "BG30_123",
+      "dbf_id": 113154,
+      "name": "无畏的食客",
+      "name_en": "Fearless Foodie",
+      "text": "<b>抉择：</b>在本局对战中，你的<b>鲜血宝石</b>使随从额外获得+{0}/+{1}；或者获取{2}张<b>鲜血宝石</b>。",
+      "text_en": "<b>Choose One - </b>Your <b>Blood Gems</b> give an extra +{0}/+{1} this game; or Get {2} <b>Blood Gems</b>.",
+      "attack": 2,
+      "health": 4,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_703",
+      "dbf_id": 132989,
+      "name": "暮光猎潮者",
+      "name_en": "Twilight Tidehunter",
+      "text": "每当你对本随从施放法术，使你手牌中最左边的随从牌获得+{0}/+{1}。",
+      "text_en": "Whenever you cast a spell on this, give the left-most minion in your hand +{0}/+{1}.",
+      "attack": 3,
+      "health": 6,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_764",
+      "dbf_id": 133283,
+      "name": "机鳍鱼人",
+      "name_en": "Gearfin",
+      "text": "在你的回合结束时，获取两张消耗为（1）的酒馆法术牌。",
+      "text_en": "At the end of your turn, get two 1-Cost Tavern spells.",
+      "attack": 6,
+      "health": 5,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc",
+        "Mech"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_331",
+      "dbf_id": 132632,
+      "name": "棘刺挖掘工",
+      "name_en": "Bramble Tunneler",
+      "text": "<b>进击：</b>随机获取一张<b>抉择</b>牌。",
+      "text_en": "<b>Rally:</b> Get a random <b>Choose One</b> card.",
+      "attack": 3,
+      "health": 6,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_180",
+      "dbf_id": 133453,
+      "name": "活体监牢",
+      "name_en": "Living Prison",
+      "text": "<b>发动（{0}）：</b>获得你在本回合中购买的下一个随从的属性值。",
+      "text_en": "<b>Activate ({0}):</b> Gain the stats of the next minion you buy this turn.",
+      "attack": 4,
+      "health": 5,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO_110",
+      "dbf_id": 104593,
+      "name": "活泼的淡水元素",
+      "name_en": "Feisty Freshwater",
+      "text": "<b>亡语：</b>你和你的队友各获得两次免费的<b>刷新</b>。",
+      "text_en": "[x]<b>Deathrattle:</b> You and your teammate each gain two free <b>Refreshes</b>.",
+      "attack": 6,
+      "health": 4,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG36_524",
+      "dbf_id": 132764,
+      "name": "海上勒索师",
+      "name_en": "Maritime Extortionist",
+      "text": "在本局对战中，你每使用一张金色随从牌，便拥有+{0}/+{1}<i>（无论本随从在哪）</i>。",
+      "text_en": "[x]Has +{0}/+{1} for each Golden minion you've played this game <i>(wherever this is)</i>.",
+      "attack": 8,
+      "health": 8,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG34_925",
+      "dbf_id": 126916,
+      "name": "海床招募者",
+      "name_en": "Seafloor Recruiter",
+      "text": "<b>进击：</b>对本随从右边的随从施放主厨 甄选。",
+      "text_en": "<b>Rally:</b> Cast Chef's Choice on the minion to the right.",
+      "attack": 3,
+      "health": 5,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_701",
+      "dbf_id": 132883,
+      "name": "海藻护卫",
+      "name_en": "Kelp Keeper",
+      "text": "<b>发动（{0}）：</b>触发一个友方随从的<b>战吼</b>。",
+      "text_en": "<b>Activate ({0}):</b> Trigger a friendly minion's <b>Battlecry</b>.",
+      "attack": 5,
+      "health": 5,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG35_143",
+      "dbf_id": 131216,
+      "name": "深水酋长",
+      "name_en": "Deepwater Chieftain",
+      "text": "<b>战吼，亡语：</b>获取一张深水族群。",
+      "text_en": "<b>Battlecry and Deathrattle:</b> Get a Deepwater Clan.",
+      "attack": 3,
+      "health": 2,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG27_080",
+      "dbf_id": 106487,
+      "name": "混编战团",
+      "name_en": "Motley Phalanx",
+      "text": "<b>嘲讽</b>。<b>亡语：</b>使每个类型的各一个友方随从永久获得+{0}/+{1}。",
+      "text_en": "[x]<b>Taunt</b> <b>Deathrattle:</b> Give a friendly minion of each type __+{0}/+{1} permanently.",
+      "attack": 2,
+      "health": 2,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 26,
+      "races": [
+        "26"
+      ],
+      "keywords": [
+        "taunt",
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG36_851",
+      "dbf_id": 132676,
+      "name": "火花破坏机",
+      "name_en": "Spark Snapper",
+      "text": "每当你使用一张机械牌，对其<b>磁力吸附</b>一个{1}/{1}的卫星并提升此效果。",
+      "text_en": "[x]Whenever you play a Mech, <b>Magnetize</b> a {1}/{1} Satellite to it and improve this.",
+      "attack": 3,
+      "health": 3,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG26_810",
+      "dbf_id": 98889,
+      "name": "火药运输工",
+      "name_en": "Gunpowder Courier",
+      "text": "每当你花掉 5枚铸币，使你的海盗获得+{2}攻击力。<i>（还剩{0}枚！）</i>@每当你花掉5枚铸币，使你的海盗获得+{2}/+{3}。<i>（还剩{0}枚！）</i>",
+      "text_en": "[x]Whenever you spend 5 Gold, give your Pirates +{2} Attack. <i>({0} Gold left!)</i>@[x]Whenever you spend 5 Gold, give your Pirates +{2}/+{3}. <i>({0} Gold left!)</i>",
+      "attack": 2,
+      "health": 6,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG26_505",
+      "dbf_id": 99054,
+      "name": "热情沙锤手",
+      "name_en": "Zesty Shaker",
+      "text": "每回合一次：当<b>塑造法术</b>的法术被用于本随从时，获取它的一张新复制。",
+      "text_en": "[x]Once per turn, when a <b>Spellcraft</b> spell is played on _this, get a new copy of it.",
+      "attack": 6,
+      "health": 7,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG34_865",
+      "dbf_id": 126175,
+      "name": "爆焰灯神",
+      "name_en": "En-Djinn Blazer",
+      "text": "<b>战吼：</b>在本局对战中，在酒馆<b>刷新</b>后，使酒馆中一个随机随从获得+{0}/+{1}。",
+      "text_en": "[x]<b>Battlecry:</b> After the Tavern is <b>Refreshed</b> this game, give a random minion in it +{0}/+{1}.",
+      "attack": 4,
+      "health": 4,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG20_104",
+      "dbf_id": 70173,
+      "name": "狂棍野猪人",
+      "name_en": "Bonker",
+      "text": "<b>风怒</b>。<b>进击：</b>本随从对你的所有其他随从各使用一张<b>鲜血宝石</b>。",
+      "text_en": "<b>Windfury</b> <b>Rally:</b> This plays a <b>Blood Gem</b> on all your other minions.",
+      "attack": 2,
+      "health": 7,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": [
+        "windfury"
+      ]
+    },
+    {
+      "card_id": "BGDUO31_203",
+      "dbf_id": 117328,
+      "name": "狡捷灵蛇",
+      "name_en": "Shifty Snake",
+      "text": "<b>亡语：</b>你的队友随机获取一张<b>亡语</b> 随从牌。",
+      "text_en": "[x]<b>Deathrattle:</b> Your teammate gets a random <b>Deathrattle</b> minion.",
+      "attack": 6,
+      "health": 1,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG36_204",
+      "dbf_id": 132800,
+      "name": "猎头狮鹫",
+      "name_en": "Headhunter Gryphon",
+      "text": "<b>进击：</b>随机获取一张野兽牌。",
+      "text_en": "<b>Rally:</b> Get a random Beast.",
+      "attack": 3,
+      "health": 5,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG34_690",
+      "dbf_id": 126451,
+      "name": "疫病行尸",
+      "name_en": "Plaguerunner",
+      "text": "<b>亡语：</b>在本局对战中，你的亡灵拥有+{0}攻击力，无论它们在哪。<i>（如果在战斗之外触发，改为+{1}！）</i>",
+      "text_en": "[x]<b>Deathrattle:</b> Your Undead have +{0} Attack this game, wherever they are. <i>(+{1} if triggered outside combat!)</i>",
+      "attack": 4,
+      "health": 2,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG36_620",
+      "dbf_id": 133703,
+      "name": "砰砰箱",
+      "name_en": "Boom-in-a-Box",
+      "text": "<b>嘲讽</b>。<b>战斗开始时：</b>对所有其他随从造成{0}点伤害。",
+      "text_en": "<b>Taunt</b> <b>Start of Combat:</b> Deal {0} damage to all other minions.",
+      "attack": 5,
+      "health": 10,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": [
+        "taunt"
+      ]
+    },
+    {
+      "card_id": "BGDUO31_209",
+      "dbf_id": 117355,
+      "name": "私房主厨",
+      "name_en": "Private Chef",
+      "text": "<b>塑造法术：</b>选择一个随从。随机获取一张该类型的不同随从牌，然后<b>传递</b>这张牌。",
+      "text_en": "[x]<b>Spellcraft:</b> Choose a minion. Get a different random minion of its type, then <b>Pass</b> it.",
+      "attack": 5,
+      "health": 4,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_245",
+      "dbf_id": 132985,
+      "name": "符文奥术师",
+      "name_en": "Runic Arcanist",
+      "text": "<b>战斗开始时：</b>施放闪亮的戒指。",
+      "text_en": "<b>Start of Combat:</b> Cast Shiny Ring.",
+      "attack": 3,
+      "health": 5,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_503",
+      "dbf_id": 132306,
+      "name": "缚魂狱卒",
+      "name_en": "Soulkeeping Jailer",
+      "text": "<b>发动（{0}）：</b>你的恶魔各吞食酒馆中的一个随从，获得其 属性值。",
+      "text_en": "<b>Activate ({0}):</b> Your Demons each consume a random minion in the Tavern to gain its stats.",
+      "attack": 3,
+      "health": 5,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG32_341",
+      "dbf_id": 121640,
+      "name": "胡蒙格斯",
+      "name_en": "Humon'gozz",
+      "text": "<b>圣盾</b>。你的酒馆法术使随从额外获得+1/+2。",
+      "text_en": "[x]<b>Divine Shield</b> Your Tavern spells give an extra +1/+2.",
+      "attack": 5,
+      "health": 5,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": [
+        "divine_shield"
+      ]
+    },
+    {
+      "card_id": "BG32_172",
+      "dbf_id": 120025,
+      "name": "自动装配机",
+      "name_en": "Auto Assembler",
+      "text": "<b>磁力</b>。<b>亡语：</b>召唤一个星元自动机。",
+      "text_en": "[x]<b>Magnetic</b> <b>Deathrattle:</b> Summon an __Ancestral Automaton.",
+      "attack": 2,
+      "health": 2,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG26_814",
+      "dbf_id": 99011,
+      "name": "苦情民谣歌手",
+      "name_en": "Lovesick Balladist",
+      "text": "<b>战吼：</b>使一个海盗获得+{1}生命值。<i>（在本回合中你每花费一枚铸币都会提升！）</i>@<b>战吼：</b>使一个海盗获得+{0}/+{1}。<i>（在本回合中你每花费一枚铸币都会提升！）</i>",
+      "text_en": "[x]<b>Battlecry:</b> Give a Pirate +{1} Health. <i>(Improved by each Gold you spent this turn!)</i>@[x]<b>Battlecry:</b> Give a Pirate +{0}/+{1}. <i>(Improved by each Gold you spent this turn!)</i>",
+      "attack": 3,
+      "health": 2,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG34_604",
+      "dbf_id": 126966,
+      "name": "英勇的逆袭者",
+      "name_en": "Heroic Underdog",
+      "text": "<b>潜行</b>。<b>进击：</b>获得目标的攻击力。",
+      "text_en": "<b>Stealth</b> <b>Rally:</b> Gain the target's Attack.",
+      "attack": 1,
+      "health": 10,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO31_208",
+      "dbf_id": 117334,
+      "name": "萨莱因铭文师",
+      "name_en": "San'layn Scribe",
+      "text": "在本局对战中，每有一个你的队伍的萨莱因铭文师死亡，便拥有+4/+4<i>（无论本随从在哪）</i>。",
+      "text_en": "Has +4/+4 for each of your team's San'layn Scribes that died this game <i>(wherever this is)</i>.",
+      "attack": 4,
+      "health": 4,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG24_018",
+      "dbf_id": 92406,
+      "name": "蓝壳始祖龟",
+      "name_en": "Tortollan Blue Shell",
+      "text": "如果你输掉了上一场战斗，出售本随从可以获得5枚铸币。",
+      "text_en": "If you lost your last combat, this minion sells for 5 Gold.",
+      "attack": 3,
+      "health": 6,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO31_212",
+      "dbf_id": 117336,
+      "name": "螳螂妖国王",
+      "name_en": "Mantid King",
+      "text": "在你的队伍<b>传递</b>后， 直到下个回合，随机从<b>烈毒</b>，<b>嘲讽</b>或<b>圣盾</b>中获得一种。",
+      "text_en": "[x]After your team <b>Passes</b>, randomly gain <b>Venomous</b>, <b>Taunt</b>, or <b>Divine Shield</b> until next turn.",
+      "attack": 3,
+      "health": 3,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG26_137",
+      "dbf_id": 98509,
+      "name": "裁脍鱼人",
+      "name_en": "Bream Counter",
+      "text": "当本牌在你手牌中时，在你使用一张鱼人牌后，获得+{0}/+{1}。",
+      "text_en": "While this is in your hand, after you play a Murloc, gain +{0}/+{1}.",
+      "attack": 6,
+      "health": 6,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG32_842",
+      "dbf_id": 119951,
+      "name": "辐光余烬",
+      "name_en": "Glowing Cinder",
+      "text": "<b>亡语：</b>在本局对战中，你的元素使随从额外获得+{0}生命值。",
+      "text_en": "[x]<b>Deathrattle:</b> Your Elementals give an extra +{0} Health this game.",
+      "attack": 4,
+      "health": 1,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG25_016",
+      "dbf_id": 95286,
+      "name": "辛多雷直射手",
+      "name_en": "Sin'dorei Straight Shot",
+      "text": "<b>风怒</b>，<b>圣盾</b>。<b>进击：</b>移除目标的<b>复生</b>和<b>嘲讽</b>。",
+      "text_en": "[x]<b>Divine Shield</b>, <b>Windfury</b> <b>Rally:</b> Remove <b>Reborn</b> and <b>Taunt</b> from the target.",
+      "attack": 3,
+      "health": 4,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": [
+        "divine_shield",
+        "windfury"
+      ]
+    },
+    {
+      "card_id": "BGS_123",
+      "dbf_id": 64077,
+      "name": "酒馆旋风",
+      "name_en": "Tavern Tempest",
+      "text": "<b>战吼：</b>随机获取一张元素牌。",
+      "text_en": "<b>Battlecry:</b> Get a random Elemental.",
+      "attack": 2,
+      "health": 2,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO_108",
+      "dbf_id": 104550,
+      "name": "镜中鬼怪",
+      "name_en": "Mirror Monster",
+      "text": "当你购买或<b>发现</b>本随从时，获取一张额外复制并<b>传递</b>。",
+      "text_en": "When you buy or <b>Discover</b> this, get an extra copy and <b>Pass</b> it.",
+      "attack": 4,
+      "health": 4,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 26,
+      "races": [
+        "26"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG35_341",
+      "dbf_id": 130796,
+      "name": "附魔哨卫",
+      "name_en": "Enchanted Sentinel",
+      "text": "<b>磁力</b>。你的酒馆法术使随从额外获得+{1}/+{2}。",
+      "text_en": "<b>Magnetic</b> Your Tavern spells give an extra +{1}/+{2}.",
+      "attack": 3,
+      "health": 5,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG33_319",
+      "dbf_id": 122221,
+      "name": "霜鳞女祭司",
+      "name_en": "Rimescale Priestess",
+      "text": "<b>塑造法术：</b>随机获取一张能使随从获得属性值的酒馆法术牌。",
+      "text_en": "<b>Spellcraft:</b> Get a random Tavern spell that gives stats.",
+      "attack": 3,
+      "health": 3,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_242",
+      "dbf_id": 132955,
+      "name": "青铜时光行者",
+      "name_en": "Bronze Timewalker",
+      "text": "<b>进击：</b>随机获取一张<b>多彩幼龙</b>。",
+      "text_en": "<b>Rally:</b> Get a random <b>Chromadrake</b>.",
+      "attack": 2,
+      "health": 9,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG33_822",
+      "dbf_id": 122179,
+      "name": "顶尖大盗",
+      "name_en": "Bigwig Bandit",
+      "text": "<b>进击：</b>随机获取一张<b>悬赏令</b>。",
+      "text_en": "[x]<b>Rally:</b> Get a random <b>Bounty</b>.",
+      "attack": 4,
+      "health": 6,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG26_802",
+      "dbf_id": 98824,
+      "name": "香蕉猛猿",
+      "name_en": "Banana Slamma",
+      "text": "在战斗中，在你召唤一只野兽后，使其攻击力翻倍。",
+      "text_en": "[x]After you summon a Beast in combat, double its Attack.",
+      "attack": 3,
+      "health": 6,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG34_500",
+      "dbf_id": 126924,
+      "name": "魔焰执行者",
+      "name_en": "Flaming Enforcer",
+      "text": "在你的回合结束时，吞食酒馆中生命值最高的随从以获得其 属性值。",
+      "text_en": "[x]At the end of your turn, consume the highest-Health minion in the Tavern to gain its stats.",
+      "attack": 4,
+      "health": 5,
+      "tier": 4,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon",
+        "Elementals"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGS_104",
+      "dbf_id": 63626,
+      "name": "“厨房煞星”诺米",
+      "name_en": "Nomi, Kitchen Nightmare",
+      "text": "在你使用一张元素牌后，使酒馆中的元素在本局对战中获得+{0}/+{1}。",
+      "text_en": "[x]After you play an Elemental, give Elementals in the Tavern +{0}/+{1} this game.",
+      "attack": 6,
+      "health": 6,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG35_604",
+      "dbf_id": 130996,
+      "name": "下水道老鼠头目",
+      "name_en": "Sewer Lord",
+      "text": "<b>亡语：</b>召唤两只下水道老鼠。下水道老鼠能召唤2/3并具有<b>嘲讽</b>的乌龟。",
+      "text_en": "[x]<b>Deathrattle:</b> Summon two Sewer Rats that summon _2/3 Turtles with <b>Taunt</b>.",
+      "attack": 4,
+      "health": 6,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BGDUO_120",
+      "dbf_id": 105835,
+      "name": "井边许愿者",
+      "name_en": "Well Wisher",
+      "text": "<b>塑造法术：</b><b>传递</b>一个不同的非金色随从。",
+      "text_en": "<b>Spellcraft:</b> <b>Pass</b> a different non-Golden minion.",
+      "attack": 6,
+      "health": 6,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG26_162",
+      "dbf_id": 99523,
+      "name": "农场热舞旋风",
+      "name_en": "Dancing Barnstormer",
+      "text": "<b>战吼，亡语：</b>使酒馆中的元素在本局对战中获得+{0}/+{1}。",
+      "text_en": "[x]<b>Battlecry and Deathrattle:</b> Give Elementals in the Tavern +{0}/+{1} this game.",
+      "attack": 4,
+      "health": 4,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG33_883",
+      "dbf_id": 122562,
+      "name": "剃刀沼泽织藤者",
+      "name_en": "Razorfen Vineweaver",
+      "text": "<b>进击：</b>本随从对自身使用3张永久的<b>鲜血宝石</b>。",
+      "text_en": "<b>Rally:</b> This plays 3 permanent <b>Blood Gems</b> on itself.",
+      "attack": 5,
+      "health": 5,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG35_142",
+      "dbf_id": 131149,
+      "name": "厄戈尔表弟",
+      "name_en": "Cousin Errgl",
+      "text": "在你的回合结束时，获取一张莫格顿大妈或莫格顿老爹。",
+      "text_en": "[x]At the end of your turn, get a Mama Mrrglton or a Papa Mrrglton.",
+      "attack": 5,
+      "health": 5,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG31_824",
+      "dbf_id": 115708,
+      "name": "双持海盗",
+      "name_en": "Dual-Wield Corsair",
+      "text": "每当你花掉5枚铸币，使两个友方海盗 获得+{2}/+{3}。 <i>（还剩{0}枚！）</i>",
+      "text_en": "[x]Whenever you spend 5 Gold, give two friendly Pirates +{2}/+{3}. <i>({0} Gold left!)</i>",
+      "attack": 4,
+      "health": 5,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_333",
+      "dbf_id": 132636,
+      "name": "囚牢恶霸",
+      "name_en": "Jailbird Juggernaut",
+      "text": "<b>进击：</b>召唤一个属性值等同于本随从的<b>鲜血宝石</b>的魔像，并使其率先攻击目标。<i>（{0}/{1}）</i>",
+      "text_en": "[x]<b>Rally:</b> Summon a Golem with stats equal to this minion's <b>Blood Gems</b> to attack the target first. <i>({0}/{1})</i>",
+      "attack": 2,
+      "health": 7,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_210",
+      "dbf_id": 133039,
+      "name": "囤食土狼",
+      "name_en": "Hoarding Hyena",
+      "text": "<b>进击：</b>召唤一只美味龙虾。",
+      "text_en": "<b>Rally:</b> Summon a Tasty Lobster.",
+      "attack": 5,
+      "health": 6,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGS_012",
+      "dbf_id": 59935,
+      "name": "坎格尔的学徒",
+      "name_en": "Kangor's Apprentice",
+      "text": "<b>亡语：</b>召唤你本场战斗中最先死亡的2个机械的原始版复制。",
+      "text_en": "[x]<b>Deathrattle:</b> Summon plain copies of your first 2 Mechs that died this combat.",
+      "attack": 3,
+      "health": 6,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "Mech"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BGDUO_121",
+      "dbf_id": 106320,
+      "name": "堕落者信使",
+      "name_en": "Man'ari Messenger",
+      "text": "<b>战吼：</b>在本局对战中，你的队伍酒馆中的随从拥有+1/+1。",
+      "text_en": "<b>Battlecry:</b> Minions in your team's Taverns have +1/+1 this game.",
+      "attack": 9,
+      "health": 6,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO_109",
+      "dbf_id": 104561,
+      "name": "增援系统",
+      "name_en": "Support System",
+      "text": "在你的回合结束时，使你的队友战队中的一个随从获得<b>圣盾</b>。",
+      "text_en": "[x]At the end of your turn, give a minion in your teammate's warband <b>Divine Shield</b>.",
+      "attack": 4,
+      "health": 5,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGS_041",
+      "dbf_id": 60630,
+      "name": "奥术守护者卡雷苟斯",
+      "name_en": "Kalecgos, Arcane Aspect",
+      "text": "在你触发一个<b>战吼</b>后，使你的龙获得+{0}/+{1}。",
+      "text_en": "[x]After you trigger a <b>Battlecry</b>, give your Dragons +{0}/+{1}.",
+      "attack": 4,
+      "health": 12,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG32_835",
+      "dbf_id": 119942,
+      "name": "宁静的冥想者",
+      "name_en": "Tranquil Meditative",
+      "text": "<b>塑造法术：</b>在本局对战中，你的酒馆法术使随从额外获得+{0}/+{1}。",
+      "text_en": "[x]<b>Spellcraft:</b> Your Tavern spells give an extra +{0}/+{1} this game.",
+      "attack": 3,
+      "health": 8,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG_LOE_077",
+      "dbf_id": 96786,
+      "name": "布莱恩·铜须",
+      "name_en": "Brann Bronzebeard",
+      "text": "你的<b>战吼</b>会触发 两次。",
+      "text_en": "Your <b>Battlecries</b> trigger twice.",
+      "attack": 2,
+      "health": 4,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG32_324",
+      "dbf_id": 120104,
+      "name": "德鲁斯特堕落屠夫",
+      "name_en": "Drustfallen Butcher",
+      "text": "<b>复仇（{0}）：</b>获取一张宰割。",
+      "text_en": "<b>Avenge ({0}):</b> Get a Butchering.",
+      "attack": 2,
+      "health": 7,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG33_318",
+      "dbf_id": 122219,
+      "name": "怒胆喷毒鱼人",
+      "name_en": "Bile Spitter",
+      "text": "<b>烈毒</b>。<b>进击：</b>使另一个友方鱼人获得<b>烈毒</b>。",
+      "text_en": "[x]<b>Venomous</b> <b>Rally:</b> Give another friendly Murloc <b>Venomous</b>.",
+      "attack": 1,
+      "health": 10,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": [
+        "venomous"
+      ]
+    },
+    {
+      "card_id": "BG26_148",
+      "dbf_id": 98592,
+      "name": "报废废铁回收机",
+      "name_en": "Scrap Scraper",
+      "text": "<b>亡语：</b>随机获取一张<b>磁力</b>机械牌。",
+      "text_en": "<b>Deathrattle:</b> Get a random <b>Magnetic</b> Mech.",
+      "attack": 6,
+      "health": 5,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG26_523",
+      "dbf_id": 99228,
+      "name": "提克迪奥斯",
+      "name_en": "Tichondrius",
+      "text": "在你的英雄受到伤害后，使你的恶魔获得+{0}/+{1}。",
+      "text_en": "After your hero takes damage, give your Demons +{0}/+{1}.",
+      "attack": 3,
+      "health": 6,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG25_354",
+      "dbf_id": 97408,
+      "name": "提图斯·瑞文戴尔",
+      "name_en": "Titus Rivendare",
+      "text": "你的<b>亡语</b>额外触发一次。",
+      "text_en": "Your <b>Deathrattles</b> trigger an extra time.",
+      "attack": 1,
+      "health": 7,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO31_205",
+      "dbf_id": 117332,
+      "name": "无私的观光客",
+      "name_en": "Selfless Sightseer",
+      "text": "<b>战吼：</b>你的队伍的铸币上限提高（1）枚。",
+      "text_en": "[x]<b>Battlecry:</b> Increase your team's maximum Gold by (1).",
+      "attack": 6,
+      "health": 2,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG31_925",
+      "dbf_id": 115565,
+      "name": "显眼的骑手",
+      "name_en": "Showy Cyclist",
+      "text": "<b>亡语：</b>使你的纳迦获得+{1}/+{1}。<i>（在本局对战中，你每施放4个法术都会提升！）</i>@<b>亡语：</b>使你的纳迦获得+{1}/+{1}。<i>（施放{2}/4个法术即可提升！）</i>",
+      "text_en": "[x]<b>Deathrattle:</b> Give your Naga +{1}/+{1}. <i>(Improved by every 4 spells you've cast this game!)</i>@[x]<b>Deathrattle:</b> Give your Naga +{1}/+{1}. <i>(Cast {2}/4 spells to improve!)</i>",
+      "attack": 4,
+      "health": 3,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG31_920",
+      "dbf_id": 115555,
+      "name": "暗潮战略专家",
+      "name_en": "Darkcrest Strategist",
+      "text": "<b>塑造法术：</b>随机获取一张等级@的纳迦牌。<i>（每回合都会提升！）</i>",
+      "text_en": "<b>Spellcraft:</b> Get a random Tier @ Naga. <i>(Improves each turn!)</i>",
+      "attack": 4,
+      "health": 5,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG32_111",
+      "dbf_id": 120754,
+      "name": "梦魇茶客",
+      "name_en": "Nightmare Par-tea Guest",
+      "text": "<b>战吼，亡语：</b>获取一张乱放的茶具。",
+      "text_en": "<b>Battlecry and Deathrattle:</b> Get a Misplaced Tea Set.",
+      "attack": 3,
+      "health": 3,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 26,
+      "races": [
+        "26"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG35_921",
+      "dbf_id": 130658,
+      "name": "深渊打手",
+      "name_en": "Abyssal Bruiser",
+      "text": "<b>圣盾</b>。在本局对战中，你每施放一个酒馆法术，便拥有+{0}/+{1}。",
+      "text_en": "[x]<b>Divine Shield</b> Has +{0}/+{1} for each Tavern spell you've cast this game.",
+      "attack": 2,
+      "health": 1,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": [
+        "divine_shield"
+      ]
+    },
+    {
+      "card_id": "BG35_602",
+      "dbf_id": 130711,
+      "name": "深潜巨兽",
+      "name_en": "Lurking Leviathan",
+      "text": "每当你召唤野兽时，使其获得+{1}攻击力并永久提升此效果。",
+      "text_en": "Whenever you summon a Beast, give it +{1}_Attack and improve this permanently.",
+      "attack": 3,
+      "health": 8,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG32_820",
+      "dbf_id": 120213,
+      "name": "火鳞囤积者",
+      "name_en": "Firescale Hoarder",
+      "text": "<b>战吼，亡语：</b>获取一张闪亮的戒指。",
+      "text_en": "<b>Battlecry and Deathrattle:</b> Get a Shiny Ring.",
+      "attack": 5,
+      "health": 5,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon",
+        "Naga"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG32_873",
+      "dbf_id": 121687,
+      "name": "灰烬腐蚀者",
+      "name_en": "Ashen Corruptor",
+      "text": "在你的英雄受到伤害后，回溯该伤害并使酒馆中的随从在本回合中获得+{0}/+{1}。",
+      "text_en": "[x]After your hero takes damage, rewind it and give minions in the Tavern +{0}/+{1} this turn.",
+      "attack": 6,
+      "health": 6,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_621",
+      "dbf_id": 133705,
+      "name": "灵巧的逃亡者",
+      "name_en": "Deft Deserter",
+      "text": "<b>发动（{0}）：</b>使酒馆中的所有随从获得+{1}/+{2}，<b>嘲讽</b>，<b>圣盾</b>或<b>风怒</b>。",
+      "text_en": "<b>Activate ({0}):</b> Give all minions in the Tavern +{1}/+{2} and <b>Taunt</b>, <b>Divine Shield</b>, or <b>Windfury</b>.",
+      "attack": 8,
+      "health": 8,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG35_123",
+      "dbf_id": 130884,
+      "name": "灾变先锋",
+      "name_en": "Cataclysmic Harbinger",
+      "text": "在你的回合结束时，获取你施放的上一个酒馆法术的一张复制。",
+      "text_en": "[x]At the end of your turn, get a copy of the last Tavern spell you cast.",
+      "attack": 6,
+      "health": 10,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_853",
+      "dbf_id": 132893,
+      "name": "炫彩机器人",
+      "name_en": "Glambot",
+      "text": "每当你对机械施放法术，对其<b>磁力吸附</b>一个{0}/{1}的卫星。",
+      "text_en": "[x]Whenever you cast a spell on a Mech, <b>Magnetize</b> a {0}/{1} Satellite to it.",
+      "attack": 6,
+      "health": 6,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG34_142",
+      "dbf_id": 126641,
+      "name": "狂热变装鱼人",
+      "name_en": "Costume Enthusiast",
+      "text": "<b>圣盾</b>。<b>战斗开始时：</b>获得你手牌中攻击力 最高的随从牌的攻击力。",
+      "text_en": "[x]<b>Divine Shield</b> <b>Start of Combat:</b> Gain the Attack of the highest-Attack minion in your hand.",
+      "attack": 4,
+      "health": 5,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": [
+        "divine_shield"
+      ]
+    },
+    {
+      "card_id": "BG34_858",
+      "dbf_id": 126173,
+      "name": "空气亡魂",
+      "name_en": "Air Revenant",
+      "text": "在你花掉{2}枚铸币后，施放乘借东风。<i>（还剩{0}枚！）</i>",
+      "text_en": "After you spend {2} Gold, cast Easterly Winds. <i>({0} left!)</i>",
+      "attack": 3,
+      "health": 6,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_181",
+      "dbf_id": 133455,
+      "name": "空气投球手",
+      "name_en": "Air Baller",
+      "text": "当你出售本随从时，使你的随从获得+{0}/+{1}。提升你此后投球手的效果。",
+      "text_en": "When you sell this, give your minions +{0}/+{1}. Improve your future Ballers.",
+      "attack": 7,
+      "health": 7,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG28_550",
+      "dbf_id": 104466,
+      "name": "竞技表演者",
+      "name_en": "Rodeo Performer",
+      "text": "<b>战吼：</b><b>发现</b>一张酒馆法术牌。",
+      "text_en": "<b>Battlecry:</b> <b>Discover</b> a Tavern spell.",
+      "attack": 3,
+      "health": 4,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG31_809",
+      "dbf_id": 119255,
+      "name": "绿松石飞掠虫",
+      "name_en": "Turquoise Skitterer",
+      "text": "<b>亡语：</b>在本局 对战中，你的甲虫拥有+{2}/+{3}。召唤一只{0}/{1}的甲虫。",
+      "text_en": "[x]<b>Deathrattle:</b> Your Beetles have +{2}/+{3} this game. Summon a {0}/{1} Beetle.",
+      "attack": 5,
+      "health": 5,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG26_537",
+      "dbf_id": 101267,
+      "name": "缤纷冰灵",
+      "name_en": "Flourishing Frostling",
+      "text": "在本局对战中，你每使用过一张元素牌，便拥有+{0}/+{1}<i>（无论本随从在哪）</i>。",
+      "text_en": "[x]Has +{0}/+{1} for each Elemental you played this ___game <i>(wherever this is)</i>.",
+      "attack": 2,
+      "health": 1,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG33_821",
+      "dbf_id": 122177,
+      "name": "船难海贼",
+      "name_en": "Shipwrecked Rascal",
+      "text": "<b>战吼，亡语：</b>随机获取一张<b>悬赏令</b>。",
+      "text_en": "<b>Battlecry and Deathrattle:</b> Get a random <b>Bounty</b>.",
+      "attack": 5,
+      "health": 4,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG23_318",
+      "dbf_id": 90425,
+      "name": "莽神火车王",
+      "name_en": "Leeroy the Reckless",
+      "text": "<b>亡语：</b>消灭击杀本随从的随从。",
+      "text_en": "<b>Deathrattle:</b> Destroy the minion that killed this.",
+      "attack": 6,
+      "health": 2,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG36_704",
+      "dbf_id": 133026,
+      "name": "萨满招潮者",
+      "name_en": "Shamanic Tidecaller",
+      "text": "每当你对一个鱼人施放法术，使你手牌中和场上的鱼人获得+{0}/+{1}。",
+      "text_en": "Whenever you cast a spell on a Murloc, give Murlocs in your hand and board +{0}/+{1}.",
+      "attack": 5,
+      "health": 7,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG28_741",
+      "dbf_id": 110321,
+      "name": "蓄能女沙皇",
+      "name_en": "Charging Czarina",
+      "text": "<b>圣盾</b>。每当你施放一个酒馆法术时，使你具有<b>圣盾</b>的随从获得+{0}攻击力。",
+      "text_en": "[x]<b>Divine Shield</b> Whenever you cast a Tavern spell, give your minions with ___<b>Divine Shield</b> +{0} Attack.",
+      "attack": 4,
+      "health": 1,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": [
+        "divine_shield"
+      ]
+    },
+    {
+      "card_id": "BG35_152",
+      "dbf_id": 130078,
+      "name": "虚空幼犬训练师",
+      "name_en": "Void Pup Trainer",
+      "text": "<b>战吼：</b>在本局对战中，使酒馆中等级3或以下的随从获得+{0}/+{1}。",
+      "text_en": "[x]<b>Battlecry:</b> Give minions in the Tavern from Tier 3 and below +{0}/+{1} this game.",
+      "attack": 7,
+      "health": 7,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGS_020",
+      "dbf_id": 60028,
+      "name": "蛮鱼斥候",
+      "name_en": "Primalfin Lookout",
+      "text": "<b>战吼：</b>如果你控制着其他鱼人，<b>发现</b>一张鱼人牌。",
+      "text_en": "<b>Battlecry:</b> If you control another Murloc, <b>Discover</b> a_Murloc.",
+      "attack": 3,
+      "health": 2,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_510",
+      "dbf_id": 132320,
+      "name": "警戒的刺鬃野猪人",
+      "name_en": "Vigilant Bristlemane",
+      "text": "每当你对本随从施放一个法术，本随从对相邻的随从各使用一张<b>鲜血宝石</b>。",
+      "text_en": "[x]Whenever you cast a spell on this, it plays a <b>Blood Gem</b> on adjacent minions.",
+      "attack": 3,
+      "health": 5,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG21_004",
+      "dbf_id": 72060,
+      "name": "贪食的乌祖尔",
+      "name_en": "Insatiable Ur'zul",
+      "text": "<b>嘲讽</b>。在你使用一张恶魔牌后，随机吞食酒馆中的一个随从，获得其属性值。",
+      "text_en": "[x]<b>Taunt</b>. After you play a Demon, consume a random minion in the Tavern to gain its stats.",
+      "attack": 4,
+      "health": 6,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon"
+      ],
+      "keywords": [
+        "taunt"
+      ]
+    },
+    {
+      "card_id": "BG26_ICC_901",
+      "dbf_id": 101314,
+      "name": "达卡莱附魔师",
+      "name_en": "Drakkari Enchanter",
+      "text": "你的回合结束效果会触发两次。",
+      "text_en": "Your end of turn effects trigger twice.",
+      "attack": 1,
+      "health": 5,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG28_633",
+      "dbf_id": 110664,
+      "name": "邪能野猪人",
+      "name_en": "Felboar",
+      "text": "在你施放{1}个法术后，吞食酒馆中的一个随从，获得其属性值。<i>（还剩{0}个！）</i>",
+      "text_en": "[x]After you cast {1} spells, consume a minion in the Tavern to gain its stats. <i>({0} left!)</i>",
+      "attack": 2,
+      "health": 6,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Demon",
+        "Quillboar"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG23_008",
+      "dbf_id": 80746,
+      "name": "闪鳞纳迦",
+      "name_en": "Glowscale",
+      "text": "<b>嘲讽</b>，<b>塑造法术：</b>直到下个回合，使一个随从获得<b>圣盾</b>。",
+      "text_en": "<b>Taunt</b> <b>Spellcraft:</b> Give a minion <b>Divine Shield</b> until next turn.",
+      "attack": 4,
+      "health": 6,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": [
+        "taunt"
+      ]
+    },
+    {
+      "card_id": "BG36_514",
+      "dbf_id": 133081,
+      "name": "障蔽女妖",
+      "name_en": "Barrier Banshee",
+      "text": "在一个友方随从<b>复生</b>后，获得<b>圣盾</b>和+{0}/+{1}。",
+      "text_en": "After a friendly minion is <b>Reborn</b>, gain <b>Divine Shield</b> and +{0}/+{1}.",
+      "attack": 7,
+      "health": 7,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO_122",
+      "dbf_id": 107879,
+      "name": "风暴分流者",
+      "name_en": "Storm Splitter",
+      "text": "每回合一次：在你<b>传递</b>酒馆法术牌后，获取一张它的新复制。",
+      "text_en": "Once per turn, after you <b>Pass</b> a Tavern spell, get a new copy of it.",
+      "attack": 5,
+      "health": 5,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG33_825",
+      "dbf_id": 122520,
+      "name": "骄傲的私掠者",
+      "name_en": "Proud Privateer",
+      "text": "你的<b>悬赏令</b>会施放 两次。",
+      "text_en": "Your <b>Bounties</b> cast twice.",
+      "attack": 8,
+      "health": 8,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_731",
+      "dbf_id": 132899,
+      "name": "鬼影幻术师",
+      "name_en": "Imp-lusionist",
+      "text": "<b>亡语：</b>获取{0}张 理性癫狂。",
+      "text_en": "<b>Deathrattle:</b> Get {0} copies of Methodical Madness.",
+      "attack": 6,
+      "health": 3,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG34_633",
+      "dbf_id": 126860,
+      "name": "龙族看护员",
+      "name_en": "Draconic Warden",
+      "text": "<b>战吼，亡语：</b>随机获取一张<b>多彩幼龙</b>。",
+      "text_en": "<b>Battlecry and Deathrattle:</b> Get a random <b>Chromadrake</b>.",
+      "attack": 7,
+      "health": 4,
+      "tier": 5,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG32_837",
+      "dbf_id": 120905,
+      "name": "动物低语者",
+      "name_en": "Fauna Whisperer",
+      "text": "在你的回合结束时，对相邻的随从施放自然祝福。",
+      "text_en": "[x]At the end of your turn, cast Natural Blessing on adjacent minions.",
+      "attack": 4,
+      "health": 9,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG33_893",
+      "dbf_id": 122281,
+      "name": "原始鱼人画家",
+      "name_en": "Primitive Painter",
+      "text": "在你使用一张等级3或以下的牌后，使你的鱼人获得+{0}/+{1}。",
+      "text_en": "After you play a card from Tier 3 or below, give your Murlocs +{0}/+{1}.",
+      "attack": 2,
+      "health": 7,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG26_354",
+      "dbf_id": 98948,
+      "name": "合唱鱼人",
+      "name_en": "Choral Mrrrglr",
+      "text": "<b>战斗开始时：</b>获得你手牌中所有随从牌的属性值。",
+      "text_en": "[x]<b>Start of Combat:</b> Gain the stats of all the minions in your hand.",
+      "attack": 6,
+      "health": 6,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG35_342",
+      "dbf_id": 130798,
+      "name": "坠落的飞天魔像",
+      "name_en": "Falling Sky Golem",
+      "text": "<b>圣盾</b>。在本局对战中，你每触发过一次<b>亡语</b>，便拥有+{0}/+{1}<i>（无论本随从在哪）。</i>",
+      "text_en": "<b>Divine Shield</b>. Has +{0}/+{1} for each <b>Deathrattle</b> you've triggered this game <i>(wherever this is).</i>",
+      "attack": 4,
+      "health": 2,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": [
+        "divine_shield"
+      ]
+    },
+    {
+      "card_id": "BG26_152",
+      "dbf_id": 98588,
+      "name": "多面辅助无人机",
+      "name_en": "Utility Drone",
+      "text": "在你的回合结束时，你的随从每拥有一个<b>磁力</b>效果，使其获得+{0}/+{1}。",
+      "text_en": "[x]At the end of your turn, give your minions +{0}/+{1} for each <b>Magnetization</b> they have.",
+      "attack": 4,
+      "health": 6,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_640",
+      "dbf_id": 133329,
+      "name": "守门融合怪",
+      "name_en": "Gatekeeper Amalgam",
+      "text": "每当你对本随从施放一个法术，本随从施放乱放的茶具。",
+      "text_en": "Whenever you cast a spell on this, it casts Misplaced Tea Set.",
+      "attack": 6,
+      "health": 6,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 26,
+      "races": [
+        "26"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_343",
+      "dbf_id": 132923,
+      "name": "安静的投递员",
+      "name_en": "Silent Deliverer",
+      "text": "<b>战吼：</b>随机获取一张等级{0}的金色随从牌，该金色随从牌不会获得三连奖励。",
+      "text_en": "[x]<b>Battlecry:</b> Get a random Golden minion from Tier {0}. It doesn’t give a Triple Reward.",
+      "attack": 7,
+      "health": 7,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGS_018",
+      "dbf_id": 59955,
+      "name": "巨狼戈德林",
+      "name_en": "Goldrinn, the Great Wolf",
+      "text": "<b>亡语：</b>直到下个回合，你的野兽拥有+{0}/+{1}。",
+      "text_en": "<b>Deathrattle:</b> Your Beasts have +{0}/+{1} until next turn.",
+      "attack": 8,
+      "health": 8,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG35_883",
+      "dbf_id": 130298,
+      "name": "巴琳达·斯通赫尔斯",
+      "name_en": "Balinda Stonehearth",
+      "text": "你的以友方随从为目标的法术会施放 两次。",
+      "text_en": "[x]Your spells that target friendly minions cast twice.",
+      "attack": 6,
+      "health": 6,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO31_202",
+      "dbf_id": 117492,
+      "name": "忠实的帮凶",
+      "name_en": "Loyal Mobster",
+      "text": "在你的回合结束时，本随从对你的队友的所有随从各使用一张<b>鲜血宝石</b>。",
+      "text_en": "[x]At the end of your turn, this plays a <b>Blood Gem</b> on all your teammate's minions.",
+      "attack": 6,
+      "health": 5,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG26_175",
+      "dbf_id": 101280,
+      "name": "惊喜元素",
+      "name_en": "Elemental of Surprise",
+      "text": "<b>圣盾</b>。可以与任意元素三连。",
+      "text_en": "<b>Divine Shield</b> This minion can triple with any Elemental.",
+      "attack": 8,
+      "health": 8,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": [
+        "divine_shield"
+      ]
+    },
+    {
+      "card_id": "BG35_155",
+      "dbf_id": 130662,
+      "name": "扭曲的愤怒卫士",
+      "name_en": "Twisted Wrathguard",
+      "text": "在你出售一个随从后，在你的下一次<b>刷新</b>中添加一个恶魔<b>饲料</b>。",
+      "text_en": "After you sell a minion, add a <b>Fodder</b> to your next <b>Refresh</b>.",
+      "attack": 8,
+      "health": 8,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG24_004",
+      "dbf_id": 92413,
+      "name": "折跃之翼",
+      "name_en": "Warpwing",
+      "text": "攻击时<b>免疫</b>。",
+      "text_en": "<b>Immune</b> while attacking.",
+      "attack": 12,
+      "health": 4,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_344",
+      "dbf_id": 132925,
+      "name": "掠夺大师钩牙",
+      "name_en": "Hooktusk, Master Marauder",
+      "text": "在你<b>发现</b>一张牌后，使你的其他海盗获得+{0}/+{1}。<i>（在本局对战中你每使用过一张金色随从牌都会提升！）</i>",
+      "text_en": "[x]After you <b>Discover</b> a card, give your other Pirates +{0}/+{1}. <i>(Improved by Golden minions ___you played this game!)</i>",
+      "attack": 4,
+      "health": 4,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_352",
+      "dbf_id": 132983,
+      "name": "无羁雷暴",
+      "name_en": "Unbound Tempest",
+      "text": "在你使用{1}张元素牌后，获得酒馆中生命值最高的随从的属性值。<i>（还剩{0}张！）</i>",
+      "text_en": "[x]After you play {1} Elementals, gain the stats of the highest- Health minion in the Tavern. <i>({0} left!)</i>",
+      "attack": 3,
+      "health": 12,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_515",
+      "dbf_id": 133083,
+      "name": "时尚魅影",
+      "name_en": "Snazzy Phantom",
+      "text": "在一个友方随从<b>复生</b>后，使你最右边的亡灵获得等同于复生的随从攻击力的属性值。",
+      "text_en": "After a friendly minion is <b>Reborn</b>, give stats equal to its Attack to your right-most Undead.",
+      "attack": 6,
+      "health": 8,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_209",
+      "dbf_id": 132949,
+      "name": "暴虐巨蝎",
+      "name_en": "Ravaging Scorpid",
+      "text": "在一个友方随从攻击后，在本局对战中，你的甲虫拥有+{2}/+{3}。<b>亡语：</b>召唤一只{0}/{1}的甲虫。",
+      "text_en": "[x]After a friendly minion attacks, your Beetles have +{2}/+{3} this game. <b>Deathrattle:</b> Summon a {0}/{1} Beetle.",
+      "attack": 7,
+      "health": 8,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG31_323",
+      "dbf_id": 116195,
+      "name": "极速野猪骑士",
+      "name_en": "Turbo Hogrider",
+      "text": "在你使用<b>抉择</b>牌后，本随从对你的所有其他野猪人各使用一张<b>鲜血宝石</b>。",
+      "text_en": "[x]After you play <b>Choose One</b> card, this plays a <b>Blood Gem</b> __on all your other Quilboar.",
+      "attack": 5,
+      "health": 7,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG25_009",
+      "dbf_id": 95263,
+      "name": "永恒召唤者",
+      "name_en": "Eternal Summoner",
+      "text": "<b>复生</b>。<b>亡语：</b>召唤1个永恒骑士。",
+      "text_en": "[x]<b><b>Reborn</b>.</b> <b>Deathrattle:</b> Summon 1 Eternal Knight.",
+      "attack": 8,
+      "health": 1,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": [
+        "reborn",
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG36_351",
+      "dbf_id": 132981,
+      "name": "沟渠守护元素",
+      "name_en": "Moat Custodian",
+      "text": "<b>进击：</b>在本局对战中，你的元素使随从额外获得+{0}/+{1}。",
+      "text_en": "[x]<b>Rally:</b> Your Elementals give an extra +{0}/+{1} this game.",
+      "attack": 4,
+      "health": 10,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_356",
+      "dbf_id": 133438,
+      "name": "泰瑞尔",
+      "name_en": "Tyrael",
+      "text": "<b>发动（{0}）：</b>将另一个随从的属性值变为{1}/{2}。",
+      "text_en": "<b>Activate ({0}):</b> Set another minion's stats to {1}/{2}.",
+      "attack": 8,
+      "health": 8,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_622",
+      "dbf_id": 133707,
+      "name": "涌流毁灭者",
+      "name_en": "Torrential Ruiner",
+      "text": "每当你对纳迦施放法术，使你的随从获得+{0}/+{1}。",
+      "text_en": "Whenever you cast a spell on a Naga, give your minions +{0}/+{1}.",
+      "attack": 3,
+      "health": 3,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG32_822",
+      "dbf_id": 120301,
+      "name": "火铸唤魔师",
+      "name_en": "Fire-forged Evoker",
+      "text": "<b>战斗开始时：</b>使你的龙获得+{0}/+{1}。在你施放一个酒馆法术后永久提升此效果。",
+      "text_en": "[x]<b>Start of Combat:</b> Give your Dragons +{0}/+{1}. Improves permanently after ____you cast a Tavern spell.",
+      "attack": 8,
+      "health": 5,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG32_846",
+      "dbf_id": 120674,
+      "name": "狂放的法力涌流",
+      "name_en": "Unleashed Mana Surge",
+      "text": "在你使用一张元素牌后，使你的元素获得+{0}/+{1}。",
+      "text_en": "After you play an Elemental, give your Elementals +{0}/+{1}.",
+      "attack": 6,
+      "health": 5,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG28_595",
+      "dbf_id": 105852,
+      "name": "生火专家",
+      "name_en": "Ignition Specialist",
+      "text": "在你的回合结束时，随机获取2张 酒馆法术牌。",
+      "text_en": "[x]At the end of your turn, get 2 random Tavern spells.",
+      "attack": 8,
+      "health": 8,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG31_035",
+      "dbf_id": 114816,
+      "name": "碎地者",
+      "name_en": "Groundbreaker",
+      "text": "在你使用一张纳迦牌后，获得+{1}/+{1}。<i>（在本局对战中，你每施放4个法术都会提升！）</i>@在你使用一张纳迦牌后，获得+{1}/+{1}。<i>（施放{2}/4个法术即可提升！）</i>",
+      "text_en": "[x]After you play a Naga, gain +{1}/+{1}. <i>(Improved by every 4 spells you've cast this game!)</i>@[x]After you play a Naga, gain +{1}/+{1}. <i>(Cast {2}/4 spells to improve!)</i>",
+      "attack": 5,
+      "health": 4,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG33_823",
+      "dbf_id": 122516,
+      "name": "空军上将罗杰斯",
+      "name_en": "Sky Admiral Rogers",
+      "text": "在你花掉{2}枚铸币后，随机获取一张<b>悬赏令</b>。<i>（还剩{0}枚！）</i>",
+      "text_en": "[x]After you spend {2} Gold, get a random <b>Bounty</b>. <i>({0} Gold left!)</i>",
+      "attack": 4,
+      "health": 5,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_341",
+      "dbf_id": 132929,
+      "name": "老牌恶匪",
+      "name_en": "Veteran Brigand",
+      "text": "<b>抉择：</b>本随从对你的所有随从各使用{0}张<b>鲜血宝石</b>；或者施放{1}次鲜血宝石弹幕。",
+      "text_en": "[x]<b>Choose One -</b> This plays {0} <b>Blood Gems</b> on all your minions; or cast Blood Gem Barrage {1} times.",
+      "attack": 8,
+      "health": 8,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG31_835",
+      "dbf_id": 115610,
+      "name": "致命打击者",
+      "name_en": "Deathly Striker",
+      "text": "<b>复仇（{0}）：</b>随机获取一张亡灵牌。<b>亡语：</b>从你的手牌中召唤它，其登场仅限本场战斗。",
+      "text_en": "[x]<b>Avenge ({0}):</b> Get a random Undead. <b>Deathrattle:</b> Summon it from your hand for this combat only.",
+      "attack": 8,
+      "health": 8,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG36_733",
+      "dbf_id": 133028,
+      "name": "艾瑞达逃脱大师",
+      "name_en": "Eredar Escapist",
+      "text": "在你的英雄受到{1}点伤害后，随机获取一张能使随从获得属性值的酒馆法术牌。<i>（还剩{0}点！）</i>",
+      "text_en": "[x]After your hero takes {1} damage, get a random Tavern spell that gives stats. <i>({0} left!)</i>",
+      "attack": 5,
+      "health": 5,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG34_692",
+      "dbf_id": 126733,
+      "name": "被遗忘者纺织工",
+      "name_en": "Forsaken Weaver",
+      "text": "在你施放一个酒馆法术后，你的亡灵在本局对战中拥有+{0}攻击力<i>（无论它们 在哪）</i>。",
+      "text_en": "[x]After you cast a Tavern spell, your Undead have +{0} Attack this game <i>(wherever they are)</i>.",
+      "attack": 3,
+      "health": 10,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_241",
+      "dbf_id": 132953,
+      "name": "赤红守备巨龙",
+      "name_en": "Crimson Vindicator",
+      "text": "<b>圣盾</b>。<b>进击：</b>施放威猛龙息。",
+      "text_en": "<b>Divine Shield</b> <b>Rally:</b> Cast Mighty Dragonbreath.",
+      "attack": 8,
+      "health": 9,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": [
+        "divine_shield"
+      ]
+    },
+    {
+      "card_id": "BGDUO31_211",
+      "dbf_id": 117359,
+      "name": "转运反应堆",
+      "name_en": "Transport Reactor",
+      "text": "<b>磁力</b>。在本局对战中，你的队伍每<b>传递</b>过一次，便拥有+1/+1<i>（无论本随从在哪）。</i>",
+      "text_en": "[x]<b>Magnetic</b> Has +1/+1 for each time your team has <b>Passed</b> this ___game <i>(wherever this is).</i>",
+      "attack": 1,
+      "health": 1,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG36_208",
+      "dbf_id": 132808,
+      "name": "逐亡陆行鸟",
+      "name_en": "Deathstrider",
+      "text": "在一个友方<b>进击</b>随从攻击后，触发你最左边的<b>亡语</b>。",
+      "text_en": "[x]After a friendly <b>Rally</b> minion attacks, trigger your left-most <b>Deathrattle</b>.",
+      "attack": 10,
+      "health": 11,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG33_891",
+      "dbf_id": 122277,
+      "name": "魔鳍真菌学家",
+      "name_en": "Magicfin Mycologist",
+      "text": "每回合一次。在你购买一个酒馆法术后，获取一张1/1的鱼人并教会它该法术。<i>（还剩{0}次！）</i>",
+      "text_en": "[x]Once per turn, after you buy a Tavern spell, get a 1/1 Murloc and teach it that spell. <i>({0} left!)</i>",
+      "attack": 4,
+      "health": 8,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG33_885",
+      "dbf_id": 122566,
+      "name": "鲜血精研者",
+      "name_en": "Sanguine Refiner",
+      "text": "<b>进击：</b>在本局对战中，你的<b>鲜血宝石</b>使随从额外获得+{0}/+{1}。",
+      "text_en": "[x]<b>Rally:</b> Your <b>Blood Gems</b> give an extra +{0}/+{1} this game.",
+      "attack": 3,
+      "health": 10,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO33_150",
+      "dbf_id": 123841,
+      "name": "黑暗炫魔",
+      "name_en": "Dark Dazzler",
+      "text": "在你的队友出售一个随从后，获得该随从的属性值。<i>（每回合一次。）</i>",
+      "text_en": "[x]After your teammate sells a minion, gain its stats. <i>(Once per turn.)</i>",
+      "attack": 4,
+      "health": 7,
+      "tier": 6,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG34_322",
+      "dbf_id": 127113,
+      "name": "坚韧的科多兽",
+      "name_en": "Stalwart Kodo",
+      "text": "在战斗中，在你召唤 一个随从后，使其获得本随从的最大属性值。<i>（每场战斗限3次。）</i>@在战斗中，在你召唤一个随从后，使其获得本随从的最大属性值。<i>（还剩{0}次！）</i>",
+      "text_en": "[x]After you summon a minion in combat, give it this minion's maximum stats. <i>(3 times per combat.)</i>@[x]After you summon a minion in combat, give it this minion's maximum stats. <i>({0} left!)</i>",
+      "attack": 16,
+      "health": 32,
+      "tier": 7,
+      "card_type": 4,
+      "race_id": 20,
+      "races": [
+        "Beast"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG34_320",
+      "dbf_id": 127109,
+      "name": "最后的生物",
+      "name_en": "The Last One Standing",
+      "text": "<b>进击：</b>使每个类型的各一个友方随从永久获得+{0}/+{1}。",
+      "text_en": "<b>Rally:</b> Give a friendly minion of each type +{0}/+{1} permanently.",
+      "attack": 12,
+      "health": 12,
+      "tier": 7,
+      "card_type": 4,
+      "race_id": 26,
+      "races": [
+        "26"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG34_145",
+      "dbf_id": 127494,
+      "name": "未来鱼人",
+      "name_en": "Futurefin",
+      "text": "在你的回合结束时，使你手牌中最左边的随从牌获得本随从的属性值。",
+      "text_en": "[x]At the end of your turn, give this minion's stats to the left-most minion in your hand.",
+      "attack": 7,
+      "health": 13,
+      "tier": 7,
+      "card_type": 4,
+      "race_id": 14,
+      "races": [
+        "Murloc"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG25_034",
+      "dbf_id": 97539,
+      "name": "杉德尔船长",
+      "name_en": "Captain Sanders",
+      "text": "<b>战吼：</b>使一个等级6或以下的友方随从变为金色。",
+      "text_en": "<b>Battlecry:</b> Make a friendly minion from Tier 6 or below Golden.",
+      "attack": 9,
+      "health": 9,
+      "tier": 7,
+      "card_type": 4,
+      "race_id": 23,
+      "races": [
+        "Pirate"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG26_149",
+      "dbf_id": 98713,
+      "name": "极性B-Box拳手",
+      "name_en": "Polarizing Beatboxer",
+      "text": "每当你对一个不同的随从<b>磁力吸附</b>时，还会对本随从<b>磁力吸附</b>。",
+      "text_en": "Whenever you <b>Magnetize</b> to a different minion, it also <b>Magnetizes</b> to this.",
+      "attack": 5,
+      "health": 10,
+      "tier": 7,
+      "card_type": 4,
+      "race_id": 17,
+      "races": [
+        "Mech"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BGDUO_125",
+      "dbf_id": 107944,
+      "name": "流沙幻象",
+      "name_en": "Sandy",
+      "text": "<b>战斗开始时：</b>变形成为你的队友生命值最高的随从的复制。",
+      "text_en": "[x]<b>Start of Combat:</b> Transform into a copy of your teammate's highest- Health minion.",
+      "attack": 1,
+      "health": 1,
+      "tier": 7,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG27_514",
+      "dbf_id": 103069,
+      "name": "海巫扎尔吉拉",
+      "name_en": "Sea Witch Zar'jira",
+      "text": "<b>塑造法术：</b>选择酒馆中一个不同的随从，获取一张复制。",
+      "text_en": "[x]<b>Spellcraft:</b> Choose a different minion in the Tavern to get a copy of.",
+      "attack": 4,
+      "health": 5,
+      "tier": 7,
+      "card_type": 4,
+      "race_id": 92,
+      "races": [
+        "Naga"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG34_950",
+      "dbf_id": 126959,
+      "name": "石器时代顽石",
+      "name_en": "Stone Age Slab",
+      "text": "在你购买一个随从后，使其获得+{0}/+{1}并使其属性值翻倍。<i>（每回合一次。）</i>",
+      "text_en": "[x]After you buy a minion, give it +{0}/+{1} and double its stats. <i>(Once per turn.)</i>",
+      "attack": 5,
+      "health": 10,
+      "tier": 7,
+      "card_type": 4,
+      "race_id": 18,
+      "races": [
+        "Elementals"
+      ],
+      "keywords": []
+    },
+    {
+      "card_id": "BG31_999",
+      "dbf_id": 119666,
+      "name": "缝合回收者",
+      "name_en": "Stitched Salvager",
+      "text": "<b>战斗开始时：</b>消灭本随从左边的随从。<b>亡语：</b>召唤被消灭随从的完全相同的复制。<i>（缝合回收者除外。）</i>",
+      "text_en": "[x]<b>Start of Combat:</b> Destroy the minion to the left. <b>Deathrattle:</b> Summon an exact copy of it. ______<i>(Except Stitched Salvager.)</i>___",
+      "attack": 16,
+      "health": 4,
+      "tier": 7,
+      "card_type": 4,
+      "race_id": 11,
+      "races": [
+        "Undead"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG34_319",
+      "dbf_id": 127107,
+      "name": "莱，至高守护者",
+      "name_en": "Highkeeper Ra",
+      "text": "<b>战吼，亡语，进击：</b>随机获取一张等级6的随从牌。",
+      "text_en": "<b>Battlecry, Deathrattle, and Rally:</b> Get a random Tier 6 minion.",
+      "attack": 6,
+      "health": 6,
+      "tier": 7,
+      "card_type": 4,
+      "race_id": 0,
+      "races": [
+        "无种族"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG27_016",
+      "dbf_id": 103698,
+      "name": "萨格拉斯的勇士",
+      "name_en": "Champion of Sargeras",
+      "text": "<b>战吼，亡语：</b>在本局对战中，酒馆中的随从拥有+{0}/+{1}。",
+      "text_en": "[x]<b>Battlecry and Deathrattle:</b> Minions in the Tavern have +{0}/+{1} this game.",
+      "attack": 10,
+      "health": 10,
+      "tier": 7,
+      "card_type": 4,
+      "race_id": 15,
+      "races": [
+        "Demon"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG23_017",
+      "dbf_id": 80755,
+      "name": "鲜血勇士",
+      "name_en": "Sanguine Champion",
+      "text": "<b>战吼，亡语：</b>在本局对战中，你的<b>鲜血宝石</b>使随从额外获得+1/+1。",
+      "text_en": "[x]<b>Battlecry and Deathrattle:</b> Your <b>Blood Gems</b> give an extra +1/+1 this game.",
+      "attack": 18,
+      "health": 3,
+      "tier": 7,
+      "card_type": 4,
+      "race_id": 43,
+      "races": [
+        "Quillboar"
+      ],
+      "keywords": [
+        "deathrattle"
+      ]
+    },
+    {
+      "card_id": "BG27_017",
+      "dbf_id": 103700,
+      "name": "黑曜石掠夺者",
+      "name_en": "Obsidian Ravager",
+      "text": "<b>进击：</b>对目标及一个相邻的随从造成等同于本随从攻击力的伤害。",
+      "text_en": "[x]<b>Rally:</b> Deal damage equal to this minion's Attack to the target and an adjacent minion.",
+      "attack": 7,
+      "health": 7,
+      "tier": 7,
+      "card_type": 4,
+      "race_id": 24,
+      "races": [
+        "Dragon"
+      ],
+      "keywords": []
+    }
+  ]
+}

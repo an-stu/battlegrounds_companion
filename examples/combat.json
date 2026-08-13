@@ -1,0 +1,35 @@
+{
+  "friendly": [
+    {
+      "name": "本方圣盾随从",
+      "attack": 6,
+      "health": 4,
+      "tier": 3,
+      "keywords": ["divine_shield"]
+    },
+    {
+      "name": "本方嘲讽随从",
+      "attack": 3,
+      "health": 8,
+      "tier": 2,
+      "keywords": ["taunt"]
+    }
+  ],
+  "opponent": [
+    {
+      "name": "对手风怒随从",
+      "attack": 4,
+      "health": 5,
+      "tier": 3,
+      "keywords": ["windfury"]
+    },
+    {
+      "name": "对手普通随从",
+      "attack": 2,
+      "health": 3,
+      "tier": 1
+    }
+  ],
+  "iterations": 5000,
+  "seed": 20260813
+}
