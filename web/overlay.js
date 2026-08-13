@@ -14,6 +14,7 @@ let tooltipCardId = '';
 let tileObserver = null;
 let lastPoolKey = '';
 let cardById = new Map();
+let poolRailCollapsed = false;
 
 const raceNames = {
   Beast:'野兽', Demon:'恶魔', Dragon:'龙', Elemental:'元素', Mech:'机械', Murloc:'鱼人',
@@ -68,6 +69,12 @@ window.setPoolTier = tier => {
   if (wanted !== selectedTier) { selectedTier = wanted; hideTooltip(); renderPool(); }
 };
 
+window.setPoolRailCollapsed = collapsed => {
+  poolRailCollapsed = Boolean(collapsed);
+  document.body.classList.toggle('pool-collapsed', poolRailCollapsed);
+  if (poolRailCollapsed) hideTooltip();
+};
+
 function opponentCard(card) {
   const kind = card.golden ? 'golden' : 'normal';
   return `<div class="opponent-card ${card.golden ? 'is-golden' : ''}" data-card-id="${esc(card.card_id)}"><img src="${imageUrl(card.card_id, kind)}" alt="${esc(card.name || card.card_id)}"><b>${Number(card.attack) || 0}/${Number(card.health) || 0}</b></div>`;
@@ -120,15 +127,15 @@ window.setOverlayPointer = (x, y) => {
   x = Number(x); y = Number(y);
   const pool = $('#pool-list');
   const poolRect = pool.getBoundingClientRect();
-  if (x >= poolRect.left && x <= poolRect.right && y >= poolRect.top && y <= poolRect.bottom) {
+  if (!poolRailCollapsed && x >= poolRect.left && x <= poolRect.right && y >= poolRect.top && y <= poolRect.bottom) {
     const edge = Math.min(70, poolRect.height * .16);
     if (y < poolRect.top + edge) pool.scrollTop -= 44;
     else if (y > poolRect.bottom - edge) pool.scrollTop += 44;
   }
   const element = document.elementFromPoint(x, y);
-  const tierButton = element?.closest?.('[data-tier]');
+  const tierButton = poolRailCollapsed ? null : element?.closest?.('[data-tier]');
   if (tierButton?.dataset.tier) window.setPoolTier(tierButton.dataset.tier);
-  const card = element?.closest?.('[data-card-id]');
+  const card = poolRailCollapsed ? null : element?.closest?.('[data-card-id]');
   if (card?.dataset.cardId) showTooltip(card.dataset.cardId); else hideTooltip();
 };
 

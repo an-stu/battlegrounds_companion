@@ -14,9 +14,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate {
     private var webView: WKWebView!
     private var overlayPanel: OverlayPanel!
     private var overlayWebView: WKWebView!
+    private var poolTogglePanel: OverlayPanel!
+    private var poolToggleButton: NSButton!
     private var overlayTimer: Timer?
     private var overlayMenuItem: NSMenuItem!
     private var overlayEnabled = true
+    private var poolRailCollapsed = false
     private var backendPort: Int?
     private var backend: Process?
     private var outputPipe: Pipe?
@@ -34,6 +37,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate {
 
     func applicationDidFinishLaunching(_ notification: Notification) {
         overlayEnabled = UserDefaults.standard.object(forKey: "overlayEnabled") as? Bool ?? true
+        poolRailCollapsed = UserDefaults.standard.bool(forKey: "poolRailCollapsed")
         configureMenu()
         configureWindow()
         configureOverlay()
@@ -99,6 +103,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate {
         return view
     }
 
+    func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
+        guard webView === overlayWebView else { return }
+        webView.evaluateJavaScript("window.setPoolRailCollapsed(\(poolRailCollapsed ? "true" : "false"))")
+    }
+
     private func configureWindow() {
         webView = makeWebView()
         window = NSWindow(
@@ -136,6 +145,34 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate {
         overlayPanel.collectionBehavior = [.canJoinAllSpaces, .fullScreenAuxiliary, .stationary, .ignoresCycle]
         overlayPanel.isReleasedWhenClosed = false
         overlayPanel.orderOut(nil)
+
+        poolToggleButton = NSButton(title: "", target: self, action: #selector(togglePoolRail(_:)))
+        poolToggleButton.isBordered = false
+        poolToggleButton.font = .systemFont(ofSize: 22, weight: .bold)
+        poolToggleButton.contentTintColor = NSColor(calibratedWhite: 0.92, alpha: 1)
+        poolToggleButton.wantsLayer = true
+        poolToggleButton.layer?.backgroundColor = NSColor(calibratedRed: 0.07, green: 0.12, blue: 0.18, alpha: 0.94).cgColor
+        poolToggleButton.layer?.cornerRadius = 7
+        poolToggleButton.layer?.borderWidth = 1
+        poolToggleButton.layer?.borderColor = NSColor(calibratedWhite: 1, alpha: 0.22).cgColor
+        poolToggleButton.toolTip = "收起/展开右侧随从池"
+        poolTogglePanel = OverlayPanel(
+            contentRect: NSRect(x: 0, y: 0, width: 30, height: 52),
+            styleMask: [.borderless, .nonactivatingPanel],
+            backing: .buffered,
+            defer: false
+        )
+        poolTogglePanel.contentView = poolToggleButton
+        poolTogglePanel.backgroundColor = .clear
+        poolTogglePanel.isOpaque = false
+        poolTogglePanel.hasShadow = true
+        poolTogglePanel.ignoresMouseEvents = false
+        poolTogglePanel.hidesOnDeactivate = false
+        poolTogglePanel.level = .statusBar
+        poolTogglePanel.collectionBehavior = [.canJoinAllSpaces, .fullScreenAuxiliary, .stationary, .ignoresCycle]
+        poolTogglePanel.isReleasedWhenClosed = false
+        poolTogglePanel.orderOut(nil)
+        updatePoolToggleAppearance()
     }
 
     @objc private func showMainWindow(_ sender: Any?) {
@@ -151,6 +188,20 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate {
         updateOverlayPosition()
     }
 
+    @objc private func togglePoolRail(_ sender: Any?) {
+        poolRailCollapsed.toggle()
+        UserDefaults.standard.set(poolRailCollapsed, forKey: "poolRailCollapsed")
+        updatePoolToggleAppearance()
+        overlayWebView.evaluateJavaScript("window.setPoolRailCollapsed(\(poolRailCollapsed ? "true" : "false"))")
+        writeLog("pool rail collapsed=\(poolRailCollapsed)\n")
+        updateOverlayPosition()
+    }
+
+    private func updatePoolToggleAppearance() {
+        poolToggleButton?.title = poolRailCollapsed ? "‹" : "›"
+        poolToggleButton?.setAccessibilityLabel(poolRailCollapsed ? "展开随从池" : "收起随从池")
+    }
+
     private func startOverlayTracking() {
         overlayTimer = Timer.scheduledTimer(withTimeInterval: 0.2, repeats: true) { [weak self] _ in
             self?.updateOverlayPosition()
@@ -162,6 +213,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate {
     private func updateOverlayPosition() {
         guard overlayEnabled, backendPort != nil, isHearthstoneFrontmost(), let frame = hearthstoneWindowFrame() else {
             overlayPanel.orderOut(nil)
+            poolTogglePanel.orderOut(nil)
             return
         }
         if overlayPanel.frame != frame {
@@ -171,9 +223,21 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate {
             overlayWebView.isHidden = false
         }
         overlayPanel.orderFrontRegardless()
+        updatePoolTogglePosition(in: frame)
+        poolTogglePanel.orderFrontRegardless()
         updateHoveredLeaderboardPlace(in: frame)
         updateOverlayPointer(in: frame)
+        updateHoveredPoolTier(in: frame)
         updateAvailableRaces()
+    }
+
+    private func updatePoolTogglePosition(in frame: NSRect) {
+        let railWidth = min(max(frame.width * 0.17, 210), 300)
+        let x = poolRailCollapsed ? frame.maxX - 34 : frame.maxX - railWidth - 38
+        let toggleFrame = NSRect(x: x, y: frame.midY - 26, width: 30, height: 52)
+        if poolTogglePanel.frame != toggleFrame {
+            poolTogglePanel.setFrame(toggleFrame, display: true)
+        }
     }
 
     private let raceNames: [Int: String] = [
@@ -254,6 +318,35 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate {
             return
         }
         overlayWebView.evaluateJavaScript("window.setOverlayPointer(\(x), \(y))")
+    }
+
+    private func updateHoveredPoolTier(in frame: NSRect) {
+        guard !poolRailCollapsed else {
+            lastHoveredPoolTier = 0
+            return
+        }
+        let mouse = NSEvent.mouseLocation
+        let x = mouse.x - frame.minX
+        let yFromTop = frame.maxY - mouse.y
+        let railWidth = min(max(frame.width * 0.17, 210), 300)
+        let railLeft = frame.width - railWidth - 4
+        let railRight = frame.width - 4
+        let compact = frame.height < 640
+        let headerHeight: CGFloat = compact ? 34 : 38
+        let tabsHeight: CGFloat = compact ? 40 : 46
+        let horizontalPadding: CGFloat = compact ? 4 : 5
+        let tabsLeft = railLeft + horizontalPadding
+        let tabsRight = railRight - horizontalPadding
+        guard x >= tabsLeft, x <= tabsRight,
+              yFromTop >= headerHeight, yFromTop <= headerHeight + tabsHeight else {
+            lastHoveredPoolTier = 0
+            return
+        }
+        let tier = min(6, max(1, Int((x - tabsLeft) / ((tabsRight - tabsLeft) / 6)) + 1))
+        guard tier != lastHoveredPoolTier else { return }
+        lastHoveredPoolTier = tier
+        writeLog("hover pool tier=\(tier)\n")
+        overlayWebView.evaluateJavaScript("window.setPoolTier(\(tier))")
     }
 
     private func isHearthstoneFrontmost() -> Bool {
@@ -386,6 +479,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate {
                 guard let self, !self.terminating else { return }
                 self.writeLog("backend terminated status=\(process.terminationStatus)\n")
                 self.overlayPanel.orderOut(nil)
+                self.poolTogglePanel.orderOut(nil)
                 self.showMessage(
                     title: "后台服务已停止",
                     detail: "退出状态：\(process.terminationStatus)。诊断日志位于 ~/Library/Logs/Battlegrounds Companion/app.log"
@@ -421,6 +515,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate {
                 let overlayURL = URL(string: "http://127.0.0.1:\(port)/overlay.html")!
                 webView.load(URLRequest(url: mainURL, cachePolicy: .reloadIgnoringLocalCacheData))
                 overlayWebView.load(URLRequest(url: overlayURL, cachePolicy: .reloadIgnoringLocalCacheData))
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) { [weak self] in
+                    guard let self else { return }
+                    self.overlayWebView.evaluateJavaScript("window.setPoolRailCollapsed(\(self.poolRailCollapsed ? "true" : "false"))")
+                }
                 updateOverlayPosition()
             }
         }
