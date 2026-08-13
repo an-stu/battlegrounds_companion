@@ -106,6 +106,7 @@ function showTooltip(cardId) {
   $('#golden-tier').textContent = `${Number(card.tier) || '?'}本`;
   $('#golden-name').textContent = card.name || card.name_en || cardId;
   $('#golden-text').innerHTML = esc(card.golden_text || card.text || '').replace(/&lt;(\/?)b&gt;/g, '<$1b>').replace(/&lt;(\/?)i&gt;/g, '<$1i>').replace(/\n/g, '<br>');
+  $('#golden-effect').innerHTML = `<b>${Number(card.golden_attack) || 0}/${Number(card.golden_health) || 0}</b> · ${esc(card.golden_text || card.text || '').replace(/&lt;(\/?)b&gt;/g, '<$1b>').replace(/&lt;(\/?)i&gt;/g, '<$1i>').replace(/\n/g, '<br>')}`;
   const keywordAssets = {taunt:'taunt_premium',reborn:'reborn',deathrattle:'deathrattle',poisonous:'poisonous',venomous:'venomous',divine_shield:'divine-shield'};
   $('#golden-keywords').innerHTML = (card.keywords || []).filter(keyword => keywordAssets[keyword]).map(keyword => `<img src="/assets/minion-frame/${keywordAssets[keyword]}.png" alt="">`).join('');
   $('#golden-attack').textContent = Number(card.golden_attack) || (Number(card.attack) || 0) * 2;
