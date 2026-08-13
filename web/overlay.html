@@ -14,7 +14,20 @@
 
   <section id="card-tooltip" class="card-tooltip hidden">
     <figure><figcaption>普通</figcaption><img id="normal-card" alt="普通卡牌"></figure>
-    <figure class="golden"><figcaption>金色效果</figcaption><img id="golden-card" alt="金色卡牌"></figure>
+    <figure class="golden">
+      <figcaption>金色效果</figcaption>
+      <div id="golden-shell" class="golden-shell full">
+        <img id="golden-card" alt="金色卡牌">
+        <img class="premium-border" src="/assets/minion-frame/border_premium.png" alt="">
+        <span id="golden-keywords" class="golden-keywords"></span>
+        <img class="premium-stats" src="/assets/minion-frame/stats_premium.png" alt="">
+        <span id="golden-tier" class="golden-tier"></span>
+        <strong id="golden-name" class="golden-name"></strong>
+        <span id="golden-text" class="golden-text"></span>
+        <b id="golden-attack" class="golden-stat attack"></b>
+        <b id="golden-health" class="golden-stat health"></b>
+      </div>
+    </figure>
   </section>
 
   <aside class="rail pool-rail">

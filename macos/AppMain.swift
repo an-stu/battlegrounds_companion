@@ -152,7 +152,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate {
     }
 
     private func startOverlayTracking() {
-        overlayTimer = Timer.scheduledTimer(withTimeInterval: 0.4, repeats: true) { [weak self] _ in
+        overlayTimer = Timer.scheduledTimer(withTimeInterval: 0.2, repeats: true) { [weak self] _ in
             self?.updateOverlayPosition()
         }
         RunLoop.main.add(overlayTimer!, forMode: .common)
@@ -172,7 +172,6 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate {
         }
         overlayPanel.orderFrontRegardless()
         updateHoveredLeaderboardPlace(in: frame)
-        updateHoveredPoolTier(in: frame)
         updateOverlayPointer(in: frame)
         updateAvailableRaces()
     }
@@ -243,28 +242,6 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate {
             lastHoveredPlace = place
             writeLog("hover leaderboard place=\(place)\n")
             overlayWebView.evaluateJavaScript("window.setHoveredLeaderboardPlace(\(place))")
-        }
-    }
-
-    private func updateHoveredPoolTier(in frame: NSRect) {
-        let mouse = NSEvent.mouseLocation
-        let normalizedX = (mouse.x - frame.minX) / frame.width
-        let normalizedYFromTop = (frame.maxY - mouse.y) / frame.height
-        let railWidth = min(max(frame.width * 0.16, 190), 286)
-        let railRight = frame.width - min(max(frame.width * 0.01, 9), 20)
-        let railLeft = railRight - railWidth
-        let tabsTop = frame.height * 0.105 + 35
-        let tabsBottom = tabsTop + 34
-        var tier = 0
-        let localX = normalizedX * frame.width
-        let localY = normalizedYFromTop * frame.height
-        if localX >= railLeft, localX <= railRight, localY >= tabsTop, localY <= tabsBottom {
-            tier = min(6, max(1, Int((localX - railLeft) / (railWidth / 6)) + 1))
-        }
-        if tier != 0, tier != lastHoveredPoolTier {
-            lastHoveredPoolTier = tier
-            writeLog("hover pool tier=\(tier)\n")
-            overlayWebView.evaluateJavaScript("window.setPoolTier(\(tier))")
         }
     }
 

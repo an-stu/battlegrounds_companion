@@ -10,7 +10,7 @@
 - 覆盖层自动跟随游戏窗口的位置、大小、显示器和全屏空间；
 - 局内右侧按 1–6 本切换本局单人随从池，读取失败时保持上一局卡池，顶部显示当前战斗近似胜/平/负；
 - 鼠标悬停游戏左侧其他玩家头像时，顶部显示该玩家最近一次可见场面；
-- 随从池使用横向卡图，悬停池内或对手随从时同时展示真实普通与金色战棋卡面；
+- 随从池使用横向卡图，悬停池内或对手随从时同时展示普通卡面，以及由金色实体原画、HSTracker premium 边框/属性层和准确金色数值本地合成的金色随从；
 - 自动寻找 `/Applications/Hearthstone/Logs/Hearthstone_*/Power.log` 并持续读取新增内容；
 - 解析 `CREATE_GAME`、`FULL_ENTITY`、`SHOW_ENTITY`、`CHANGE_ENTITY` 和 `TAG_CHANGE`；
 - 显示本方场面、动态攻击/生命、关键词和本局已见池内随从；
@@ -33,7 +33,7 @@
 
 本应用不申请辅助功能、屏幕录制或管理员权限，正常使用不会要求输入系统密码。首次启动时 macOS 可能只会针对未公证应用显示一次安全确认。
 
-Release 内置当前单人卡池的 244 份缩略图、普通卡面和金色卡面/金色原画，共 732 份资源，局内首次显示不需要联网。版本更新后缺失的新卡仍可按需从 HearthstoneJSON 下载到 `~/Library/Caches/Battlegrounds Companion/card-images/`。
+Release 内置当前单人卡池的 244 份缩略图、普通卡面和金色实体原画，共 732 份卡牌资源，另内置 premium 边框、属性与关键字叠层，局内首次显示不需要联网。版本更新后缺失的新卡仍可按需从 HearthstoneJSON 下载到 `~/Library/Caches/Battlegrounds Companion/card-images/`。
 
 发布包内置 Python 运行时，不需要安装 Python、Xcode、Node、Qt 或 Clash。当前包支持 Apple Silicon（M1/M2/M3/M4 等），最低 macOS 13。
 

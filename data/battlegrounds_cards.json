@@ -18,7 +18,11 @@
       "races": [
         "Mech"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>磁力</b>\n在你的回合结束时，获得+2生命值。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 4
     },
     {
       "card_id": "BG20_100",
@@ -37,7 +41,11 @@
       "races": [
         "Quillboar"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>获取4张\n<b>鲜血宝石</b>。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 2
     },
     {
       "card_id": "BG26_135",
@@ -56,7 +64,11 @@
       "races": [
         "Pirate"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>下回合获得2枚铸币。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 2
     },
     {
       "card_id": "BG31_330",
@@ -76,7 +88,11 @@
         "Demon",
         "Naga"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>你购买的下一张酒馆法术牌消耗的铸币减少（2）枚。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 2
     },
     {
       "card_id": "BG36_345",
@@ -95,7 +111,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>发动（1）：</b>使另一个随从获得+6/+6。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 6
     },
     {
       "card_id": "BG31_803",
@@ -117,7 +137,11 @@
       "keywords": [
         "taunt",
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>嘲讽</b>。<b>亡语：</b>召唤两只2/2的甲虫。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 2
     },
     {
       "card_id": "BG25_001",
@@ -139,7 +163,11 @@
       "keywords": [
         "taunt",
         "reborn"
-      ]
+      ],
+      "golden_text": "<b>嘲讽</b>，<b>复生</b>",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 2
     },
     {
       "card_id": "BG32_236",
@@ -160,7 +188,11 @@
       ],
       "keywords": [
         "divine_shield"
-      ]
+      ],
+      "golden_text": "<b>圣盾</b>。本随从始终为金色，但不会获取三连奖励。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 2
     },
     {
       "card_id": "BG32_330",
@@ -179,7 +211,11 @@
       "races": [
         "Murloc"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战斗开始时：</b>如果本随从在你的手牌中，召唤一个它的具有双倍属性值的复制。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 6
     },
     {
       "card_id": "BG29_888",
@@ -198,7 +234,11 @@
       "races": [
         "Dragon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>进击：</b>获得\n+4攻击力。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 8
     },
     {
       "card_id": "BGS_004",
@@ -217,7 +257,11 @@
       "races": [
         "Demon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你使用一张恶魔牌后，对你的英雄造成1点伤害并获得+2/+2，触发两次。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 6
     },
     {
       "card_id": "BG29_611",
@@ -239,7 +283,11 @@
       "keywords": [
         "divine_shield",
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>圣盾</b>。<b>亡语：</b>召唤一个2/2的微型机器人。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 2
     },
     {
       "card_id": "BG28_300",
@@ -260,7 +308,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>召唤四个1/1的骷髅。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 2
     },
     {
       "card_id": "BG33_140",
@@ -279,7 +331,11 @@
       "races": [
         "Murloc"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "当你出售本随从时，随机获取两张等级1的随从牌。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 2
     },
     {
       "card_id": "BGS_127",
@@ -298,7 +354,11 @@
       "races": [
         "Elementals"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你使用一张元素牌后，获得+1生命值，触发两次。0在你使用一张元素牌后，获得+0/+1，触发两次。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 6
     },
     {
       "card_id": "BGS_119",
@@ -320,7 +380,11 @@
       "keywords": [
         "divine_shield",
         "windfury"
-      ]
+      ],
+      "golden_text": "<b>圣盾</b>，<b>风怒</b>",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 2
     },
     {
       "card_id": "BG33_886",
@@ -339,7 +403,11 @@
       "races": [
         "Quillboar"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>进击：</b>本随从对自身使用2张<b>鲜血宝石</b>。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 6
     },
     {
       "card_id": "BG36_200",
@@ -358,7 +426,11 @@
       "races": [
         "Beast"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>进击：</b>召唤两只1/1的野兽。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 6
     },
     {
       "card_id": "BG35_814",
@@ -377,7 +449,11 @@
       "races": [
         "Dragon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "一旦本随从的攻击力达到6点，获得<b>圣盾</b>。6一旦本随从的攻击力达到6点，获得<b>圣盾</b>。<i>（已完成！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 6
     },
     {
       "card_id": "BGDUO_114",
@@ -396,7 +472,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每回合中你的队伍第一次<b>传递</b>时，获得+2/+4。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 4
     },
     {
       "card_id": "BG23_000",
@@ -415,7 +495,11 @@
       "races": [
         "Naga"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>塑造法术：</b>直到下个回合，使一个随从获得+4攻击力。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 8
     },
     {
       "card_id": "BG36_921",
@@ -434,7 +518,11 @@
       "races": [
         "Naga"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每当你对本随从施放法术，获得\n+2生命值。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 4
     },
     {
       "card_id": "BG31_818",
@@ -453,7 +541,11 @@
       "races": [
         "Elementals"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "当你出售本随从时，使你的随从获得+2生命值。提升你此后投球手的效果。0当你出售本随从时，使你的随从获得+0/+2。提升你此后投球手的效果。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 8
     },
     {
       "card_id": "BG32_235",
@@ -472,7 +564,11 @@
       "races": [
         "Pirate"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的回合结束时，使相邻的随从获得+2攻击力。每有一个友方金色随从，重复一次。2在你的回合结束时，使相邻的随从获得+2/+0。每有一个友方金色随从，重复一次。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 4
     },
     {
       "card_id": "BG29_810",
@@ -491,7 +587,11 @@
       "races": [
         "Dragon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战斗开始时：</b>使你最左边的两条龙获得+1/+2和<b>风怒</b>。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 6
     },
     {
       "card_id": "BG26_805",
@@ -510,7 +610,11 @@
       "races": [
         "Beast"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战斗开始时：</b>在本场战斗的剩余时间内，你的野兽拥有+2攻击力。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 8
     },
     {
       "card_id": "BGS_115",
@@ -529,7 +633,11 @@
       "races": [
         "Elementals"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "当你出售\n本随从时，获取两张3/3的元素牌。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 6
     },
     {
       "card_id": "BG31_320",
@@ -548,7 +656,11 @@
       "races": [
         "Quillboar"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>抉择：</b>获取4张<b>鲜血宝石</b>；或者获取2张宝石特训。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 4
     },
     {
       "card_id": "BGDUO_111",
@@ -569,7 +681,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>\n你和你的队友各获取2张<b>鲜血宝石</b>。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 2
     },
     {
       "card_id": "BG35_150",
@@ -588,7 +704,11 @@
       "races": [
         "Demon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>在你的下3次<b>刷新</b>中各添加两个恶魔<b>饲料</b>。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 8
     },
     {
       "card_id": "BG29_300",
@@ -609,7 +729,11 @@
       ],
       "keywords": [
         "taunt"
-      ]
+      ],
+      "golden_text": "<b>嘲讽</b>。每当本随从受到伤害，使你手牌中的一张随从牌获得+4/+2。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 10
     },
     {
       "card_id": "BG23_357",
@@ -628,7 +752,11 @@
       "races": [
         "Demon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>选择一个友方恶魔，使其吞食酒馆中的一个随从，获得其双倍属性值。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 4
     },
     {
       "card_id": "BG33_430",
@@ -647,7 +775,11 @@
       "races": [
         "Quillboar"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每当另一个友方随从攻击，本随从对其使用2张<b>鲜血宝石</b>。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 6
     },
     {
       "card_id": "BG32_237",
@@ -666,7 +798,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>抉择：</b>在本局对战中，你的酒馆法术使随从额外获得+2攻击力；或者+2生命值。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 8
     },
     {
       "card_id": "BG_TTN_401",
@@ -685,7 +821,11 @@
       "races": [
         "Mech"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在本局对战中，你每召唤过一个其他星元自动机，便拥有+6/+4<i>（无论本随从在哪）</i>。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 8
     },
     {
       "card_id": "BG36_342",
@@ -704,7 +844,11 @@
       "races": [
         "Pirate"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>发动（2）：发现</b>2张酒馆法术牌。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 6
     },
     {
       "card_id": "BG31_177",
@@ -723,7 +867,11 @@
       "races": [
         "Mech"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每当你使用或<b>磁力吸附</b>一个机械时，使其获得+6/+2。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 2
     },
     {
       "card_id": "BG31_924",
@@ -742,7 +890,11 @@
       "races": [
         "Naga"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>塑造法术：</b>直到下个回合，使一个随从获得+2/+2。<i>（在本局对战中，你每施放4个法术都会提升！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 4
     },
     {
       "card_id": "BG31_801",
@@ -763,7 +915,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>战吼：</b>在本局对战中，你的甲虫拥有+4/+2。\n<b>亡语：</b>召唤两只2/2的甲虫。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 2
     },
     {
       "card_id": "BG25_011",
@@ -782,7 +938,11 @@
       "races": [
         "Undead"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>在本局对战中，你的亡灵拥有+2攻击力<i>（无论它们在哪）</i>。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 8
     },
     {
       "card_id": "BG25_008",
@@ -801,7 +961,11 @@
       "races": [
         "Undead"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在本局对战中，每有一个友方永恒骑士死亡，便拥有+8/+4<i>（无论本随从在哪）</i>。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 4
     },
     {
       "card_id": "BG21_015",
@@ -820,7 +984,11 @@
       "races": [
         "Dragon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "本随从可永久保留战斗阶段获得的<b><b>额外关键词</b></b>和双倍属性值。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 8
     },
     {
       "card_id": "BG36_201",
@@ -839,7 +1007,11 @@
       "races": [
         "Beast"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>发动（2）：</b>选择酒馆中的一张牌，将其替换为金色鱼饵并使你最左边的野兽攻击该鱼饵。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 8
     },
     {
       "card_id": "BG31_816",
@@ -858,7 +1030,11 @@
       "races": [
         "Elementals"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "当你出售本随从时，使你的随从获得+2攻击力。提升你此后投球手的效果。2当你出售本随从时，使你的随从获得+2/+0。提升你此后投球手的效果。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 6
     },
     {
       "card_id": "BG26_174",
@@ -877,7 +1053,11 @@
       "races": [
         "Demon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的英雄\n受到伤害后，回溯该伤害并使本随从获得\n+2生命值。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 2
     },
     {
       "card_id": "BGDUO_104",
@@ -896,7 +1076,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>你的队友获取2张酒馆币。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 8
     },
     {
       "card_id": "BG23_009",
@@ -915,7 +1099,11 @@
       "races": [
         "Naga"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每回合从手牌对本随从使用的前2张<b>塑造法术</b>的法术牌永久有效。<i>（还剩2张！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 10
     },
     {
       "card_id": "BG26_963",
@@ -934,7 +1122,11 @@
       "races": [
         "Dragon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼，战斗开始时：</b>使你的其他龙获得+2/+2。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 8
     },
     {
       "card_id": "BG24_715",
@@ -953,7 +1145,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "当你出售本随从时，<b>发现</b>两个等级1的随从。<i>（每回合都会提升！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 2
     },
     {
       "card_id": "BGDUO31_201",
@@ -972,7 +1168,11 @@
       "races": [
         "Elementals"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "当你出售\n本随从时，你的队友会获得2枚铸币。<i>（每回合都会提升！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 2
     },
     {
       "card_id": "BG25_022",
@@ -994,7 +1194,11 @@
       "keywords": [
         "reborn",
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>复生</b>。<b>亡语：</b>使一个友方亡灵获得+2/+4。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 2
     },
     {
       "card_id": "BG23_002",
@@ -1013,7 +1217,11 @@
       "races": [
         "Naga"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>获取\n2张酒馆币。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 6
     },
     {
       "card_id": "BG20_101",
@@ -1032,7 +1240,11 @@
       "races": [
         "Quillboar"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>进击：</b>获取2张\n<b>鲜血宝石</b>。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 8
     },
     {
       "card_id": "BG27_002",
@@ -1051,7 +1263,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>获取四张可以使随从获得+1/+1和<b>嘲讽</b>的黏黏盾。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 4
     },
     {
       "card_id": "BGDUO_100",
@@ -1070,7 +1286,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每回合中有两次免费<b>传递</b>。<i>（还剩2次！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 6
     },
     {
       "card_id": "BG36_354",
@@ -1089,7 +1309,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>发动（2）：</b>偷取酒馆中攻击力最高的2张随从牌。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 8
     },
     {
       "card_id": "BG32_170",
@@ -1110,7 +1334,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>获取2张\n尖利箭矢。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 4
     },
     {
       "card_id": "BG36_520",
@@ -1129,7 +1357,11 @@
       "races": [
         "Pirate"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>获取一张上锁宝箱。如果你已有宝箱，使其提前2回合\n打开。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 4
     },
     {
       "card_id": "BG34_140",
@@ -1148,7 +1380,11 @@
       "races": [
         "Murloc"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>进击：</b>召唤你手牌中攻击力最高的2个随从，其登场仅限本场\n战斗。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 8
     },
     {
       "card_id": "BG_DEEP_015",
@@ -1170,7 +1406,11 @@
       ],
       "keywords": [
         "reborn"
-      ]
+      ],
+      "golden_text": "<b>磁力</b>。<b>复生</b>\n可以<b>磁力吸附</b>在机械或亡灵上。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 2
     },
     {
       "card_id": "BG23_007",
@@ -1189,7 +1429,11 @@
       "races": [
         "Naga"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>塑造法术：</b>使一个随从获得+4/+4。如果该随从是纳迦，还会使其获得直到下回合的<b>风怒</b>。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 12
     },
     {
       "card_id": "BGS_071",
@@ -1210,7 +1454,11 @@
       ],
       "keywords": [
         "divine_shield"
-      ]
+      ],
+      "golden_text": "<b>圣盾</b>\n在战斗阶段中，每当你召唤一个机械，便获得+4攻击力和<b>圣盾</b>。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 4
     },
     {
       "card_id": "BG31_326",
@@ -1229,7 +1477,11 @@
       "races": [
         "Quillboar"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的回合结束时，获取2张宝石特训。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 8
     },
     {
       "card_id": "BGDUO_119",
@@ -1248,7 +1500,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>使一个随从获得+4/+4<i>（在本局对战中，你的队伍每使用过一张兽人指挥都会提升）</i>。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 8
     },
     {
       "card_id": "BG27_556",
@@ -1267,7 +1523,11 @@
       "races": [
         "Murloc"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战斗开始时：</b>当你有空位时，召唤你手牌中攻击力最高的两个鱼人，其登场仅限本场战斗。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 10
     },
     {
       "card_id": "BG36_730",
@@ -1288,7 +1548,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>在你的下3次<b>刷新</b>中各添加两个恶魔<b>饲料</b>。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 4
     },
     {
       "card_id": "BG36_240",
@@ -1307,7 +1571,11 @@
       "races": [
         "Dragon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>发动（2）：</b>随机获取2张<b>多彩幼龙</b>。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 10
     },
     {
       "card_id": "BG28_303",
@@ -1326,7 +1594,11 @@
       "races": [
         "Undead"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>消灭一个友方亡灵以获取2张它的原始版复制。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 8
     },
     {
       "card_id": "BG_BOT_911",
@@ -1348,7 +1620,11 @@
       "keywords": [
         "taunt",
         "divine_shield"
-      ]
+      ],
+      "golden_text": "<b>磁力</b>\n<b>圣盾</b>\n<b>嘲讽</b>",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 8
     },
     {
       "card_id": "BG29_816",
@@ -1367,7 +1643,11 @@
       "races": [
         "Dragon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每当另一条友方的龙攻击时，使其获得+6/+2。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 16
     },
     {
       "card_id": "BG26_360",
@@ -1388,7 +1668,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>随机使你手牌中的一张随从牌获得+14/+14。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 6
     },
     {
       "card_id": "BG33_323",
@@ -1407,7 +1691,11 @@
       "races": [
         "Undead"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>进击：</b>\n在本局对战中，你的亡灵拥有+4攻击力<i>（无论它们在哪）。</i>",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 12
     },
     {
       "card_id": "BG34_856",
@@ -1428,7 +1716,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>在本局对战中，在酒馆<b>刷新</b>后，使酒馆中一个随机随从获得+3/+3，触发\n两次。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 2
     },
     {
       "card_id": "BGDUO33_140",
@@ -1447,7 +1739,11 @@
       "races": [
         "Murloc"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的回合结束时，你和你的队友各随机获取两张等级1的牌。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 8
     },
     {
       "card_id": "BG26_147",
@@ -1466,7 +1762,11 @@
       "races": [
         "Mech"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>磁力</b>。在你的回合开始时，获得2枚铸币。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 6
     },
     {
       "card_id": "BGDUO_118",
@@ -1485,7 +1785,11 @@
       "races": [
         "Pirate"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的回合开始时，你和你的队友各获得2枚铸币。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 4
     },
     {
       "card_id": "BGDUO_107",
@@ -1504,7 +1808,11 @@
       "races": [
         "Dragon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的回合结束时，使你的队友的随从获得+2攻击力。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 6
     },
     {
       "card_id": "BGDUO31_207",
@@ -1525,7 +1833,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>你的队伍升级酒馆所需的铸币减少（2）枚。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 6
     },
     {
       "card_id": "BG36_854",
@@ -1547,7 +1859,11 @@
       "keywords": [
         "taunt",
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>嘲讽</b>。<b>亡语：</b>获取2张维修作业。",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 2
     },
     {
       "card_id": "BG25_010",
@@ -1568,7 +1884,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>召唤两只2/1并具有<b>复生</b>的手。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 2
     },
     {
       "card_id": "BG27_005",
@@ -1588,7 +1908,11 @@
         "Dragon",
         "Pirate"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每当你施放一个酒馆法术，使你的随从\n获得+1攻击力，触发两次。1每当你施放一个酒馆法术，使你的随从\n获得+1/+0，触发两次。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 8
     },
     {
       "card_id": "BG28_309",
@@ -1609,7 +1933,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>使2个不同的友方亡灵获得<b>复生</b>。",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 4
     },
     {
       "card_id": "BG27_084",
@@ -1628,7 +1956,11 @@
       "races": [
         "Beast"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>抉择：</b>使一只野兽获得+2/+2和<b>复生</b>；或者+8攻击力和<b>风怒</b>。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 2
     },
     {
       "card_id": "BG36_508",
@@ -1647,7 +1979,11 @@
       "races": [
         "Naga"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>发动（1）：</b>随机施放2个酒馆法术<i>（尽可能以本随从为目标）</i>。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 8
     },
     {
       "card_id": "BG34_683",
@@ -1666,7 +2002,11 @@
       "races": [
         "Quillboar"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>获取2张鲜血宝石弹幕。",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 6
     },
     {
       "card_id": "BG36_346",
@@ -1685,7 +2025,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>发动（1）：</b>获取4张香蕉果盘。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 12
     },
     {
       "card_id": "BG32_841",
@@ -1704,7 +2048,11 @@
       "races": [
         "Elementals"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>在本局对战中，你的元素使随从额外获得+2攻击力。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 6
     },
     {
       "card_id": "BG23_004",
@@ -1723,7 +2071,11 @@
       "races": [
         "Naga"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>塑造法术：</b>直到下个回合，使一个随从获得+4/+12和<b>嘲讽</b>。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 6
     },
     {
       "card_id": "BGDUO_117",
@@ -1742,7 +2094,11 @@
       "races": [
         "Murloc"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在本随从被<b>传递</b>后，获得+8/+8。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 8
     },
     {
       "card_id": "BG36_330",
@@ -1761,7 +2117,11 @@
       "races": [
         "Quillboar"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>抉择：</b>获得4次免费的<b>刷新</b>；或者获取6张<b>鲜血宝石</b>。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 10
     },
     {
       "card_id": "BG25_806",
@@ -1782,7 +2142,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>随机召唤一只野兽，其属性值变为12/12。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 6
     },
     {
       "card_id": "BG36_207",
@@ -1801,7 +2165,11 @@
       "races": [
         "Beast"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>进击：</b>使你的其他随从获得+8/+4。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 10
     },
     {
       "card_id": "BG24_500",
@@ -1822,7 +2190,11 @@
       ],
       "keywords": [
         "taunt"
-      ]
+      ],
+      "golden_text": "<b>嘲讽</b>。<b>战斗开始时：</b>使两条其他友方的龙获得+2/+2和<b>圣盾</b>。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 4
     },
     {
       "card_id": "BG36_509",
@@ -1841,7 +2213,11 @@
       "races": [
         "Pirate"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>发动（1）：</b>下回合获得4枚铸币。",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 12
     },
     {
       "card_id": "BG36_202",
@@ -1863,7 +2239,11 @@
       "keywords": [
         "taunt",
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b><b>嘲讽</b>。</b><b>亡语：</b>使两只友方野兽获得+2/+2。提升你此后美味龙虾的效果。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 2
     },
     {
       "card_id": "BGS_131",
@@ -1884,7 +2264,11 @@
       ],
       "keywords": [
         "venomous"
-      ]
+      ],
+      "golden_text": "<b>烈毒</b>",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 2
     },
     {
       "card_id": "BG26_524",
@@ -1903,7 +2287,11 @@
       "races": [
         "Demon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每回合中，有四次<b>刷新</b>会消耗生命值，而非铸币。<i>（还剩4次！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 2
     },
     {
       "card_id": "BG33_830",
@@ -1922,7 +2310,11 @@
       "races": [
         "Pirate"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>在本局对战中，你的酒馆法术使随从额外获得+2攻击力。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 8
     },
     {
       "card_id": "BG35_140",
@@ -1941,7 +2333,11 @@
       "races": [
         "Murloc"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>使你的其他鱼人获得+4攻击力。<i>（在本局对战中你每使用过一张莫格顿家的鱼人牌都会提升！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 6
     },
     {
       "card_id": "BG35_141",
@@ -1960,7 +2356,11 @@
       "races": [
         "Murloc"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>使你的其他鱼人获得+4生命值。<i>（在本局对战中你每使用过一张莫格顿家的鱼人牌都会提升！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 10
     },
     {
       "card_id": "BG33_924",
@@ -1979,7 +2379,11 @@
       "races": [
         "Dragon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>进击：</b>在本局对战中，你的酒馆法术使随从额外获得+2\n生命值。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 10
     },
     {
       "card_id": "BG33_155",
@@ -1998,7 +2402,11 @@
       "races": [
         "Demon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在另一个友方恶魔造成伤害后，永久获得+2/+4。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 4
     },
     {
       "card_id": "BG31_843",
@@ -2017,7 +2425,11 @@
       "races": [
         "Elementals"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你出售一个元素后，获得+2/+2，触发两次。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 8
     },
     {
       "card_id": "BG36_763",
@@ -2037,7 +2449,11 @@
         "Beast",
         "Pirate"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "一旦本随从造成40点伤害，获取两张点金之触。<i>（还剩40点！）</i>40一旦本随从造成40点伤害，获取两张点金之触。<i>（已完成！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 10
     },
     {
       "card_id": "BG36_507",
@@ -2056,7 +2472,11 @@
       "races": [
         "Murloc"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>发动（2）：</b>随机获取2张鱼人牌。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 10
     },
     {
       "card_id": "BGDUO_115",
@@ -2075,7 +2495,11 @@
       "races": [
         "26"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在本随从第一次被出售后，<b>传递</b>本随从。0在本随从第一次被出售后，<b>传递</b>本随从。<i>（已出售过！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 8
     },
     {
       "card_id": "BG30_125",
@@ -2096,7 +2520,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>召唤六个1/1的骷髅。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 6
     },
     {
       "card_id": "BGS_126",
@@ -2115,7 +2543,11 @@
       "races": [
         "Elementals"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在本随从攻击并消灭一个随从后，对相邻的敌人均造成超过目标生命值的伤害。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 6
     },
     {
       "card_id": "BG36_521",
@@ -2136,7 +2568,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>获取一张上锁宝箱。如果你已有宝箱，使其提前2回合\n打开。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 6
     },
     {
       "card_id": "BG36_760",
@@ -2158,7 +2594,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>获取2张\n主厨甄选。",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 6
     },
     {
       "card_id": "BG36_523",
@@ -2177,7 +2617,11 @@
       "races": [
         "Pirate"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你花掉5枚铸币后，获取一张上锁宝箱。如果你已有宝箱，使其提前2回合打开。<i>（还剩5枚！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 12
     },
     {
       "card_id": "BG36_511",
@@ -2196,7 +2640,11 @@
       "races": [
         "Undead"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>发动（1）：</b>使一个不同的友方亡灵获得<b>复生</b>，然后消灭该亡灵以获得+8/+8。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 12
     },
     {
       "card_id": "BG26_817",
@@ -2215,7 +2663,11 @@
       "races": [
         "Pirate"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "同时对其攻击目标相邻的敌人造成伤害。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 4
     },
     {
       "card_id": "BGS_116",
@@ -2234,7 +2686,11 @@
       "races": [
         "Elementals"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>获得4次免费的<b>刷新</b>。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 10
     },
     {
       "card_id": "BG31_327",
@@ -2253,7 +2709,11 @@
       "races": [
         "Quillboar"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每回合中有两张<b>抉择</b>牌可以同时拥有两种效果。<i>（还剩2张！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 10
     },
     {
       "card_id": "BG34_682",
@@ -2274,7 +2734,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>获取2张鲜血宝石弹幕。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 4
     },
     {
       "card_id": "BG32_880",
@@ -2295,7 +2759,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>在本局对战中，你酒馆法术使随从额外获得+2攻击力。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 6
     },
     {
       "card_id": "BG36_211",
@@ -2314,7 +2782,11 @@
       "races": [
         "Beast"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每当一只友方野兽攻击，使你的野兽获得+4/+2。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 14
     },
     {
       "card_id": "BG32_340",
@@ -2333,7 +2805,11 @@
       "races": [
         "Undead"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>消灭一个\n友方亡灵以<b>发现</b>2张亡灵牌。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 10
     },
     {
       "card_id": "BG36_332",
@@ -2352,7 +2828,11 @@
       "races": [
         "Quillboar"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>抉择：</b>随机获取2张野猪人牌；或者使你的铸币上限提高2枚。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 8
     },
     {
       "card_id": "BG34_684",
@@ -2371,7 +2851,11 @@
       "races": [
         "Quillboar"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的回合结束时，获取2张查抄宝石。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 12
     },
     {
       "card_id": "BGDUO_112",
@@ -2390,7 +2874,11 @@
       "races": [
         "Undead"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>复仇（3）：</b>你的队友获取2张其多数随从的类型的随从牌。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 14
     },
     {
       "card_id": "BG36_506",
@@ -2409,7 +2897,11 @@
       "races": [
         "Mech"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>发动（1）：</b>在本回合中，对本随从的下一个<b>磁力吸附</b>变为\n三倍。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 8
     },
     {
       "card_id": "BG36_243",
@@ -2428,7 +2920,11 @@
       "races": [
         "Dragon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>发动（1）：</b>触发一个友方随从的<b>进击</b>效果，触发两次。",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 14
     },
     {
       "card_id": "BG26_525",
@@ -2447,7 +2943,11 @@
       "races": [
         "Demon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b><b>战吼：</b>发现</b>2张恶魔牌，对你的英雄造成等同于其等级的伤害。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 8
     },
     {
       "card_id": "BG36_206",
@@ -2466,7 +2966,11 @@
       "races": [
         "Beast"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "当你出售本随从时，<b>刷新</b>酒馆且其中有一个金色鱼饵，并使你最左边的野兽攻击该鱼饵。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 10
     },
     {
       "card_id": "BG29_503",
@@ -2485,7 +2989,11 @@
       "races": [
         "Mech"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>选择一个友方机械，<b>发现</b>2个机械以对其<b>磁力吸附</b>。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 8
     },
     {
       "card_id": "BG36_762",
@@ -2504,7 +3012,11 @@
       "races": [
         "Demon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每当你对本随从施放法术，使酒馆中的随从在本局对战中获得+4/+4。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 12
     },
     {
       "card_id": "BG29_813",
@@ -2525,7 +3037,11 @@
       ],
       "keywords": [
         "divine_shield"
-      ]
+      ],
+      "golden_text": "<b>圣盾</b>。相邻的龙可永久保留战斗阶段获得的<b><b>额外关键词</b></b>和双倍属性值。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 6
     },
     {
       "card_id": "BG30_123",
@@ -2544,7 +3060,11 @@
       "races": [
         "Quillboar"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>抉择：</b>在本局对战中，你的<b>鲜血宝石</b>使随从额外获得+2/+2；或者获取8张<b>鲜血宝石</b>。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 8
     },
     {
       "card_id": "BG36_703",
@@ -2563,7 +3083,11 @@
       "races": [
         "Murloc"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每当你对本随从施放法术，使你手牌中最左边的随从牌获得+12/+12。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 12
     },
     {
       "card_id": "BG36_764",
@@ -2583,7 +3107,11 @@
         "Murloc",
         "Mech"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的回合结束时，获取四张消耗为（1）的酒馆法术牌。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 10
     },
     {
       "card_id": "BG36_331",
@@ -2602,7 +3130,11 @@
       "races": [
         "Quillboar"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>进击：</b>随机获取2张<b>抉择</b>牌。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 12
     },
     {
       "card_id": "BG36_180",
@@ -2621,7 +3153,11 @@
       "races": [
         "Elementals"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>发动（1）：</b>获得你在本回合中购买的下一个随从的双倍属性值。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 10
     },
     {
       "card_id": "BGDUO_110",
@@ -2642,7 +3178,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>你和你的队友各获得四次免费的<b>刷新</b>。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 8
     },
     {
       "card_id": "BG36_524",
@@ -2661,7 +3201,11 @@
       "races": [
         "Pirate"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在本局对战中，你每使用一张金色随从牌，便拥有+16/+16<i>（无论本随从在哪）</i>。",
+      "golden_text_en": "",
+      "golden_attack": 16,
+      "golden_health": 16
     },
     {
       "card_id": "BG34_925",
@@ -2680,7 +3224,11 @@
       "races": [
         "Naga"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>进击：</b>对本随从右边的随从施放主厨甄选，触发两次。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 10
     },
     {
       "card_id": "BG36_701",
@@ -2699,7 +3247,11 @@
       "races": [
         "Murloc"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>发动（1）：</b>触发一个友方随从的<b>战吼</b>，触发两次。",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 10
     },
     {
       "card_id": "BG35_143",
@@ -2720,7 +3272,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>战吼，亡语：</b>获取2张深水族群。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 4
     },
     {
       "card_id": "BG27_080",
@@ -2742,7 +3298,11 @@
       "keywords": [
         "taunt",
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>嘲讽</b>。<b>亡语：</b>使每个类型的各一个友方随从永久获得+4/+4。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 4
     },
     {
       "card_id": "BG26_810",
@@ -2761,7 +3321,11 @@
       "races": [
         "Pirate"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每当你花掉5枚铸币，使你的海盗获得+2攻击力，触发两次。<i>（还剩5枚！）</i>5每当你花掉5枚铸币，使你的海盗获得+2/+0，触发两次。<i>（还剩5枚！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 12
     },
     {
       "card_id": "BG26_505",
@@ -2780,7 +3344,11 @@
       "races": [
         "Naga"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每回合一次：当<b>塑造法术</b>的法术被用于本随从时，获取它的2张新复制。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 14
     },
     {
       "card_id": "BG34_865",
@@ -2799,7 +3367,11 @@
       "races": [
         "Elementals"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>在本局对战中，在酒馆<b>刷新</b>后，使酒馆中一个随机随从获得+7/+7，触发\n两次。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 8
     },
     {
       "card_id": "BG20_104",
@@ -2820,7 +3392,11 @@
       ],
       "keywords": [
         "windfury"
-      ]
+      ],
+      "golden_text": "<b>风怒</b>。<b>进击：</b>本随从对你的所有其他随从各使用2张<b>鲜血宝石</b>。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 14
     },
     {
       "card_id": "BGDUO31_203",
@@ -2841,7 +3417,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>你的队友随机获取2张<b>亡语</b>随从牌。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 2
     },
     {
       "card_id": "BG36_204",
@@ -2860,7 +3440,11 @@
       "races": [
         "Beast"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>进击：</b>随机获取2张野兽牌。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 10
     },
     {
       "card_id": "BG34_690",
@@ -2881,7 +3465,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>在本局对战中，你的亡灵拥有+4攻击力，无论它们在哪。<i>（如果在战斗之外触发，改为+8！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 4
     },
     {
       "card_id": "BG36_620",
@@ -2902,7 +3490,11 @@
       ],
       "keywords": [
         "taunt"
-      ]
+      ],
+      "golden_text": "<b>嘲讽</b>。<b>战斗开始时：</b>对所有其他随从造成3点伤害，触发两次。",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 20
     },
     {
       "card_id": "BGDUO31_209",
@@ -2921,7 +3513,11 @@
       "races": [
         "Naga"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>塑造法术：</b>选择一个随从。随机获取2张该类型的不同随从牌，然后<b>传递</b>这些牌。",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 8
     },
     {
       "card_id": "BG36_245",
@@ -2940,7 +3536,11 @@
       "races": [
         "Dragon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战斗开始时：</b>施放闪亮的戒指，触发\n两次。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 10
     },
     {
       "card_id": "BG36_503",
@@ -2959,7 +3559,11 @@
       "races": [
         "Demon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>发动（2）：</b>你的恶魔各吞食酒馆中的一个随从，获得其双倍属性值。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 10
     },
     {
       "card_id": "BG32_341",
@@ -2980,7 +3584,11 @@
       ],
       "keywords": [
         "divine_shield"
-      ]
+      ],
+      "golden_text": "<b>圣盾</b>。你的酒馆法术使随从额外获得+2/+4。",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 10
     },
     {
       "card_id": "BG32_172",
@@ -3001,7 +3609,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>磁力</b>。<b>亡语：</b>\n召唤一个金色的星元自动机。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 4
     },
     {
       "card_id": "BG26_814",
@@ -3020,7 +3632,11 @@
       "races": [
         "Pirate"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>使一个海盗获得+1生命值，触发两次。<i>（在本回合中你每花费一枚铸币都会提升！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 4
     },
     {
       "card_id": "BG34_604",
@@ -3039,7 +3655,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>潜行</b>。<b>进击：</b>获得目标的双倍攻击力。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 20
     },
     {
       "card_id": "BGDUO31_208",
@@ -3058,7 +3678,11 @@
       "races": [
         "Undead"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在本局对战中，每有一个你的队伍的萨莱因铭文师死亡，便拥有+8/+8<i>（无论本随从在哪）</i>。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 8
     },
     {
       "card_id": "BG24_018",
@@ -3077,7 +3701,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "如果你输掉了上一场战斗，出售本随从可以获得10枚铸币。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 12
     },
     {
       "card_id": "BGDUO31_212",
@@ -3096,7 +3724,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的队伍<b>传递</b>后，随机从<b>烈毒</b>，<b>嘲讽</b>或<b>圣盾</b>中获得一种。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 6
     },
     {
       "card_id": "BG26_137",
@@ -3115,7 +3747,11 @@
       "races": [
         "Murloc"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "当本牌在你手牌中时，在你使用一张鱼人牌后，获得+12/+12。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 12
     },
     {
       "card_id": "BG32_842",
@@ -3136,7 +3772,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>在本局对战中，你的元素使随从额外获得+4生命值。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 2
     },
     {
       "card_id": "BG25_016",
@@ -3158,7 +3798,11 @@
       "keywords": [
         "divine_shield",
         "windfury"
-      ]
+      ],
+      "golden_text": "<b>风怒</b>，<b>圣盾</b>。<b>进击：</b>移除目标的<b>复生</b>和<b>嘲讽</b>。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 8
     },
     {
       "card_id": "BGS_123",
@@ -3177,7 +3821,11 @@
       "races": [
         "Elementals"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>随机获取2张元素牌。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 4
     },
     {
       "card_id": "BGDUO_108",
@@ -3196,7 +3844,11 @@
       "races": [
         "26"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "当你购买或<b>发现</b>本随从时，获取2张额外复制并<b>传递</b>。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 8
     },
     {
       "card_id": "BG35_341",
@@ -3215,7 +3867,11 @@
       "races": [
         "Mech"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>磁力</b>。你的酒馆法术使随从额外获得+2/+2。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 10
     },
     {
       "card_id": "BG33_319",
@@ -3234,7 +3890,11 @@
       "races": [
         "Naga"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>塑造法术：</b>随机获取2张能使随从获得属性值的酒馆法术牌。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 6
     },
     {
       "card_id": "BG36_242",
@@ -3253,7 +3913,11 @@
       "races": [
         "Dragon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>进击：</b>随机获取2张<b>多彩幼龙</b>。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 18
     },
     {
       "card_id": "BG33_822",
@@ -3272,7 +3936,11 @@
       "races": [
         "Pirate"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>进击：</b>随机获取2张<b>\n悬赏令</b>。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 12
     },
     {
       "card_id": "BG26_802",
@@ -3291,7 +3959,11 @@
       "races": [
         "Beast"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在战斗中，在你召唤一只野兽后，使其攻击力变为三倍。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 12
     },
     {
       "card_id": "BG34_500",
@@ -3311,7 +3983,11 @@
         "Demon",
         "Elementals"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的回合结束时，吞食酒馆中生命值最高的随从以获得其双倍属性值。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 10
     },
     {
       "card_id": "BGS_104",
@@ -3330,7 +4006,11 @@
       "races": [
         "Elementals"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你使用一张元素牌后，使酒馆中的元素在本局对战中获得+8/+8。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 12
     },
     {
       "card_id": "BG35_604",
@@ -3351,7 +4031,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>召唤两只金色下水道老鼠。金色下水道老鼠能召唤4/6并具有<b>嘲讽</b>的乌龟。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 12
     },
     {
       "card_id": "BGDUO_120",
@@ -3370,7 +4054,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>塑造法术：</b><b>传递</b>一个不同的非金色随从。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 12
     },
     {
       "card_id": "BG26_162",
@@ -3391,7 +4079,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>战吼，亡语：</b>\n使酒馆中的元素在本局对战中获得+8/+8，触发两次。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 8
     },
     {
       "card_id": "BG33_883",
@@ -3410,7 +4102,11 @@
       "races": [
         "Quillboar"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>进击：</b>本随从对自身使用6张永久的<b>鲜血宝石</b>。",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 10
     },
     {
       "card_id": "BG35_142",
@@ -3429,7 +4125,11 @@
       "races": [
         "Murloc"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的回合结束时，获取莫格顿大妈和莫格顿老爹各一张。",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 10
     },
     {
       "card_id": "BG31_824",
@@ -3448,7 +4148,11 @@
       "races": [
         "Pirate"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每当你花掉5枚铸币，使两个友方海盗获得+4/+5，触发两次。\n<i>（还剩5枚！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 10
     },
     {
       "card_id": "BG36_333",
@@ -3467,7 +4171,11 @@
       "races": [
         "Quillboar"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>进击：</b>召唤一个属性值等同于本随从的<b>鲜血宝石</b>两倍的魔像，并使其率先攻击目标。<i>（0/0）</i>",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 14
     },
     {
       "card_id": "BGS_012",
@@ -3488,7 +4196,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>召唤你本场战斗中最先死亡的4个机械的原始版复制。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 12
     },
     {
       "card_id": "BGDUO_121",
@@ -3507,7 +4219,11 @@
       "races": [
         "Demon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>在本局对战中，你的队伍酒馆中的随从拥有+2/+2。",
+      "golden_text_en": "",
+      "golden_attack": 18,
+      "golden_health": 12
     },
     {
       "card_id": "BGDUO_109",
@@ -3526,7 +4242,11 @@
       "races": [
         "Mech"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的回合结束时，使你的队友战队中的2个随从获得<b>圣盾</b>。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 10
     },
     {
       "card_id": "BGS_041",
@@ -3545,7 +4265,11 @@
       "races": [
         "Dragon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你触发一个<b>战吼</b>后，使你的龙获得+4/+4。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 24
     },
     {
       "card_id": "BG32_835",
@@ -3564,7 +4288,11 @@
       "races": [
         "Naga"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>塑造法术：</b>在本局对战中，你的酒馆法术使随从额外获得+2/+2。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 16
     },
     {
       "card_id": "BG_LOE_077",
@@ -3583,7 +4311,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "你的<b>战吼</b>会触发\n三次。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 8
     },
     {
       "card_id": "BG32_324",
@@ -3602,7 +4334,11 @@
       "races": [
         "Undead"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>复仇（3）：</b>获取2张宰割。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 14
     },
     {
       "card_id": "BG33_318",
@@ -3623,7 +4359,11 @@
       ],
       "keywords": [
         "venomous"
-      ]
+      ],
+      "golden_text": "<b>烈毒</b>。<b>进击：</b>使2个其他友方鱼人获得<b>烈毒</b>。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 20
     },
     {
       "card_id": "BG26_148",
@@ -3644,7 +4384,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>随机获取2张<b>磁力</b>机械牌。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 10
     },
     {
       "card_id": "BG26_523",
@@ -3663,7 +4407,11 @@
       "races": [
         "Demon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的英雄受到伤害后，使你的恶魔获得+6/+4。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 12
     },
     {
       "card_id": "BG25_354",
@@ -3682,7 +4430,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "你的<b>亡语</b>额外触发两次。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 14
     },
     {
       "card_id": "BGDUO31_205",
@@ -3701,7 +4453,11 @@
       "races": [
         "Dragon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>你的队伍的铸币上限提高（2）枚。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 4
     },
     {
       "card_id": "BG31_925",
@@ -3722,7 +4478,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>使你的纳迦获得+4/+4。<i>（在本局对战中，你每施放4个法术都会提升！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 6
     },
     {
       "card_id": "BG31_920",
@@ -3741,7 +4501,11 @@
       "races": [
         "Naga"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>塑造法术：</b>随机获取两张等级1的纳迦牌。<i>（每回合都会提升！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 10
     },
     {
       "card_id": "BG32_111",
@@ -3762,7 +4526,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>战吼，亡语：</b>获取2张乱放的茶具。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 6
     },
     {
       "card_id": "BG35_921",
@@ -3783,7 +4551,11 @@
       ],
       "keywords": [
         "divine_shield"
-      ]
+      ],
+      "golden_text": "<b>圣盾</b>。在本局对战中，你每施放一个酒馆法术，便拥有+4/+2。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 2
     },
     {
       "card_id": "BG35_602",
@@ -3802,7 +4574,11 @@
       "races": [
         "Beast"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每当你召唤野兽时，使其获得+4攻击力并永久提升此效果。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 16
     },
     {
       "card_id": "BG36_851",
@@ -3821,7 +4597,11 @@
       "races": [
         "Mech"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每当你使用一张机械牌，对其<b>磁力吸附</b>一个6/6的卫星并提升此效果。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 6
     },
     {
       "card_id": "BG32_820",
@@ -3843,7 +4623,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>战吼，亡语：</b>获取2张闪亮的戒指。",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 10
     },
     {
       "card_id": "BG32_873",
@@ -3862,7 +4646,11 @@
       "races": [
         "Demon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的英雄受到伤害后，回溯该伤害并使酒馆中的随从在本回合中获得+2/+2。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 12
     },
     {
       "card_id": "BG36_621",
@@ -3881,7 +4669,11 @@
       "races": [
         "Demon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>发动（1）：</b>使酒馆中的所有随从获得+16/+16，<b>嘲讽</b>，<b>圣盾</b>或\n<b>风怒</b>。",
+      "golden_text_en": "",
+      "golden_attack": 16,
+      "golden_health": 16
     },
     {
       "card_id": "BG35_123",
@@ -3900,7 +4692,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的回合结束时，获取你施放的上一个酒馆法术的2张复制。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 20
     },
     {
       "card_id": "BG36_853",
@@ -3919,7 +4715,11 @@
       "races": [
         "Mech"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每当你对机械施放法术，对其<b>磁力吸附</b>一个6/6的卫星，触发两次。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 12
     },
     {
       "card_id": "BG34_142",
@@ -3940,7 +4740,11 @@
       ],
       "keywords": [
         "divine_shield"
-      ]
+      ],
+      "golden_text": "<b>圣盾</b>。<b>战斗开始时：</b>获得你手牌中攻击力最高的随从牌的双倍攻击力。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 10
     },
     {
       "card_id": "BG34_858",
@@ -3959,7 +4763,11 @@
       "races": [
         "Elementals"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你花掉7枚铸币后，施放两张乘借东风。<i>（还剩7枚！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 12
     },
     {
       "card_id": "BG36_181",
@@ -3978,7 +4786,11 @@
       "races": [
         "Elementals"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "当你出售本随从时，使你的随从获得+4/+4。提升你此后投球手的效果。",
+      "golden_text_en": "",
+      "golden_attack": 14,
+      "golden_health": 14
     },
     {
       "card_id": "BG28_550",
@@ -3997,7 +4809,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b><b>发现</b>2张酒馆法术牌。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 8
     },
     {
       "card_id": "BG31_809",
@@ -4018,7 +4834,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>在本局\n对战中，你的甲虫拥有+10/+10。召唤两只2/2的甲虫。",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 10
     },
     {
       "card_id": "BG26_537",
@@ -4037,7 +4857,11 @@
       "races": [
         "Elementals"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在本局对战中，你每使用过一张元素牌，便拥有+4/+2<i>（无论本随从在哪）</i>。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 2
     },
     {
       "card_id": "BG33_821",
@@ -4058,7 +4882,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>战吼，亡语：</b>随机获取2张<b>悬赏令</b>。",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 8
     },
     {
       "card_id": "BG23_318",
@@ -4079,7 +4907,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>消灭击杀本随从的随从。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 4
     },
     {
       "card_id": "BG36_704",
@@ -4098,7 +4930,11 @@
       "races": [
         "Murloc"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每当你对一个鱼人施放法术，使你手牌中和场上的鱼人获得+6/+6。",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 14
     },
     {
       "card_id": "BG28_741",
@@ -4119,7 +4955,11 @@
       ],
       "keywords": [
         "divine_shield"
-      ]
+      ],
+      "golden_text": "<b>圣盾</b>。每当你施放一个酒馆法术时，使你具有<b>圣盾</b>的随从获得+8攻击力。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 2
     },
     {
       "card_id": "BG35_152",
@@ -4138,7 +4978,11 @@
       "races": [
         "Demon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>在本局对战中，使酒馆中等级3或以下的随从获得+6/+6。",
+      "golden_text_en": "",
+      "golden_attack": 14,
+      "golden_health": 14
     },
     {
       "card_id": "BGS_020",
@@ -4157,7 +5001,11 @@
       "races": [
         "Murloc"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>如果你控制着其他鱼人，<b>发现</b>2张鱼人牌。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 4
     },
     {
       "card_id": "BG36_510",
@@ -4176,7 +5024,11 @@
       "races": [
         "Quillboar"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每当你对本随从施放一个法术，本随从对相邻的随从各使用2张<b>鲜血宝石</b>。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 10
     },
     {
       "card_id": "BG21_004",
@@ -4197,7 +5049,11 @@
       ],
       "keywords": [
         "taunt"
-      ]
+      ],
+      "golden_text": "<b>嘲讽</b>。在你使用一张恶魔牌后，随机吞食酒馆中的一个随从，获得其双倍属性值。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 12
     },
     {
       "card_id": "BG26_ICC_901",
@@ -4216,7 +5072,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "你的回合结束效果会触发三次。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 10
     },
     {
       "card_id": "BG28_633",
@@ -4236,7 +5096,11 @@
         "Demon",
         "Quillboar"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你施放3个法术后，吞食酒馆中的一个随从，获得其双倍属性值。<i>（还剩3个！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 12
     },
     {
       "card_id": "BG23_008",
@@ -4257,7 +5121,11 @@
       ],
       "keywords": [
         "taunt"
-      ]
+      ],
+      "golden_text": "<b>嘲讽</b>，<b>塑造法术：</b>直到下个回合，使一个随从获得<b>圣盾</b>。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 12
     },
     {
       "card_id": "BG36_514",
@@ -4276,7 +5144,11 @@
       "races": [
         "Undead"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在一个友方随从<b>复生</b>后，获得<b>圣盾</b>和+14/+14。",
+      "golden_text_en": "",
+      "golden_attack": 14,
+      "golden_health": 14
     },
     {
       "card_id": "BGDUO_122",
@@ -4295,7 +5167,11 @@
       "races": [
         "Naga"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每回合一次：在你<b>传递</b>酒馆法术牌后，获取2张它的新复制。",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 10
     },
     {
       "card_id": "BG33_825",
@@ -4314,7 +5190,11 @@
       "races": [
         "Pirate"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "你的<b>悬赏令</b>会施放\n三次。",
+      "golden_text_en": "",
+      "golden_attack": 16,
+      "golden_health": 16
     },
     {
       "card_id": "BG36_731",
@@ -4335,7 +5215,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>获取4张\n理性癫狂。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 6
     },
     {
       "card_id": "BG34_633",
@@ -4356,7 +5240,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>战吼，亡语：</b>随机获取2张<b>多彩幼龙</b>。",
+      "golden_text_en": "",
+      "golden_attack": 14,
+      "golden_health": 8
     },
     {
       "card_id": "BG32_837",
@@ -4375,7 +5263,11 @@
       "races": [
         "Naga"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的回合结束时，对相邻的随从施放自然祝福，触发两次。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 18
     },
     {
       "card_id": "BG33_893",
@@ -4394,7 +5286,11 @@
       "races": [
         "Murloc"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你使用一张等级3或以下的牌后，使你的鱼人获得+4/+4。",
+      "golden_text_en": "",
+      "golden_attack": 4,
+      "golden_health": 14
     },
     {
       "card_id": "BG26_354",
@@ -4413,7 +5309,11 @@
       "races": [
         "Murloc"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战斗开始时：</b>获得你手牌中所有随从牌的双倍属性值。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 12
     },
     {
       "card_id": "BG35_342",
@@ -4434,7 +5334,11 @@
       ],
       "keywords": [
         "divine_shield"
-      ]
+      ],
+      "golden_text": "<b>圣盾</b>。在本局对战中，你每触发过一次<b>亡语</b>，便拥有+8/+4<i>（无论本随从在哪）。</i>",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 4
     },
     {
       "card_id": "BG26_152",
@@ -4453,7 +5357,11 @@
       "races": [
         "Mech"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的回合结束时，你的随从每拥有一个<b>磁力</b>效果，使其获得+8/+8。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 12
     },
     {
       "card_id": "BG36_640",
@@ -4472,7 +5380,11 @@
       "races": [
         "26"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每当你对本随从施放一个法术，本随从施放乱放的茶具，触发\n两次。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 12
     },
     {
       "card_id": "BG36_343",
@@ -4491,7 +5403,11 @@
       "races": [
         "Pirate"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>随机获取两张等级4的金色随从牌，这些金色随从牌不会获得三连奖励。",
+      "golden_text_en": "",
+      "golden_attack": 14,
+      "golden_health": 14
     },
     {
       "card_id": "BGS_018",
@@ -4512,7 +5428,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>亡语：</b>直到下个回合，你的野兽拥有+16/+16。",
+      "golden_text_en": "",
+      "golden_attack": 16,
+      "golden_health": 16
     },
     {
       "card_id": "BG35_883",
@@ -4531,7 +5451,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "你的以友方随从为目标的法术会施放\n三次。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 12
     },
     {
       "card_id": "BGDUO31_202",
@@ -4550,7 +5474,11 @@
       "races": [
         "Quillboar"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的回合结束时，本随从对你的队友的所有随从各使用2张<b>鲜血宝石</b>。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 10
     },
     {
       "card_id": "BG26_175",
@@ -4571,7 +5499,11 @@
       ],
       "keywords": [
         "divine_shield"
-      ]
+      ],
+      "golden_text": "<b>圣盾</b>。可以与任意元素三连。",
+      "golden_text_en": "",
+      "golden_attack": 16,
+      "golden_health": 16
     },
     {
       "card_id": "BG35_155",
@@ -4590,7 +5522,11 @@
       "races": [
         "Demon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你出售一个随从后，在你的下一次<b>刷新</b>中添加两个恶魔<b>饲料</b>。",
+      "golden_text_en": "",
+      "golden_attack": 16,
+      "golden_health": 16
     },
     {
       "card_id": "BG24_004",
@@ -4609,7 +5545,11 @@
       "races": [
         "Dragon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "攻击时<b>免疫</b>。",
+      "golden_text_en": "",
+      "golden_attack": 24,
+      "golden_health": 8
     },
     {
       "card_id": "BG36_344",
@@ -4628,7 +5568,11 @@
       "races": [
         "Pirate"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你<b>发现</b>一张牌后，使你的其他海盗获得+2/+2。<i>（在本局对战中你每使用过一张金色随从牌都会提升！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 8
     },
     {
       "card_id": "BG36_352",
@@ -4647,7 +5591,11 @@
       "races": [
         "Elementals"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你使用3张元素牌后，获得酒馆中生命值最高的随从的双倍属性值。<i>（还剩3张！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 24
     },
     {
       "card_id": "BG36_515",
@@ -4666,7 +5614,11 @@
       "races": [
         "Undead"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在一个友方随从<b>复生</b>后，使你最右边的亡灵获得等同于复生的随从双倍攻击力的属性值。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 16
     },
     {
       "card_id": "BG36_209",
@@ -4687,7 +5639,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "在一个友方随从攻击后，在本局对战中，你的甲虫拥有+6/+6。<b>亡语：</b>召唤两只2/2的甲虫。",
+      "golden_text_en": "",
+      "golden_attack": 14,
+      "golden_health": 16
     },
     {
       "card_id": "BG31_323",
@@ -4706,7 +5662,11 @@
       "races": [
         "Quillboar"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你使用<b>抉择</b>牌后，本随从对你的所有其他野猪人各使用2张<b>鲜血宝石</b>。",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 14
     },
     {
       "card_id": "BG25_009",
@@ -4728,7 +5688,11 @@
       "keywords": [
         "reborn",
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>复生</b>。<b>亡语：</b>召唤一个金色的永恒骑士。",
+      "golden_text_en": "",
+      "golden_attack": 16,
+      "golden_health": 2
     },
     {
       "card_id": "BG36_351",
@@ -4747,7 +5711,11 @@
       "races": [
         "Elementals"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>进击：</b>在本局对战中，你的元素使随从额外获得+2/+4。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 20
     },
     {
       "card_id": "BG36_356",
@@ -4766,7 +5734,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>发动（2）：</b>将另一个随从的属性值变为80/80。",
+      "golden_text_en": "",
+      "golden_attack": 16,
+      "golden_health": 16
     },
     {
       "card_id": "BG36_622",
@@ -4785,7 +5757,11 @@
       "races": [
         "Naga"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每当你对纳迦施放法术，使你的随从获得+6/+6。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 6
     },
     {
       "card_id": "BG32_822",
@@ -4804,7 +5780,11 @@
       "races": [
         "Dragon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战斗开始时：</b>使你的龙获得+4/+2。在你施放一个酒馆法术后永久提升此效果。",
+      "golden_text_en": "",
+      "golden_attack": 16,
+      "golden_health": 10
     },
     {
       "card_id": "BG32_846",
@@ -4823,7 +5803,11 @@
       "races": [
         "Elementals"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你使用一张\n元素牌后，使你的元素获得+4/+4，触发两次。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 10
     },
     {
       "card_id": "BG28_595",
@@ -4842,7 +5826,11 @@
       "races": [
         "Dragon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的回合结束时，随机获取4张\n酒馆法术牌。",
+      "golden_text_en": "",
+      "golden_attack": 16,
+      "golden_health": 16
     },
     {
       "card_id": "BG31_035",
@@ -4861,7 +5849,11 @@
       "races": [
         "Naga"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你使用一张纳迦牌后，获得+2/+2。<i>（在本局对战中，你每施放4个法术都会提升！）</i>4在你使用一张纳迦牌后，获得+2/+2。<i>（施放0/4个法术即可提升！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 8
     },
     {
       "card_id": "BG33_823",
@@ -4880,7 +5872,11 @@
       "races": [
         "Pirate"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你花掉9枚铸币后，随机获取两张<b>悬赏令</b>。<i>（还剩9枚！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 10
     },
     {
       "card_id": "BG36_341",
@@ -4899,7 +5895,11 @@
       "races": [
         "Quillboar"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>抉择：</b>本随从对你的所有随从各使用6张<b>鲜血宝石</b>；或者施放6次鲜血宝石弹幕。",
+      "golden_text_en": "",
+      "golden_attack": 16,
+      "golden_health": 16
     },
     {
       "card_id": "BG31_835",
@@ -4920,7 +5920,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>复仇（4）：</b>随机获取2张亡灵牌。<b>亡语：</b>从你的手牌中召唤它们，其登场仅限本场战斗。",
+      "golden_text_en": "",
+      "golden_attack": 16,
+      "golden_health": 16
     },
     {
       "card_id": "BG36_733",
@@ -4939,7 +5943,11 @@
       "races": [
         "Demon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的英雄受到4点伤害后，随机获取两张能使随从获得属性值的酒馆法术牌。<i>（还剩4点！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 10
     },
     {
       "card_id": "BG34_692",
@@ -4958,7 +5966,11 @@
       "races": [
         "Undead"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你施放一个酒馆法术后，你的亡灵在本局对战中拥有+4攻击力<i>（无论它们\n在哪）</i>。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 20
     },
     {
       "card_id": "BG36_241",
@@ -4979,7 +5991,11 @@
       ],
       "keywords": [
         "divine_shield"
-      ]
+      ],
+      "golden_text": "<b>圣盾</b>。<b>进击：</b>施放威猛龙息，触发两次。",
+      "golden_text_en": "",
+      "golden_attack": 16,
+      "golden_health": 18
     },
     {
       "card_id": "BGDUO31_211",
@@ -4998,7 +6014,11 @@
       "races": [
         "Mech"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>磁力</b>。在本局对战中，你的队伍每<b>传递</b>过一次，便拥有+2/+2<i>（无论本随从在哪）。</i>",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 2
     },
     {
       "card_id": "BG36_208",
@@ -5017,7 +6037,11 @@
       "races": [
         "Beast"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在一个友方<b>进击</b>随从攻击后，触发你最左边的<b>亡语</b>，触发两次。",
+      "golden_text_en": "",
+      "golden_attack": 20,
+      "golden_health": 22
     },
     {
       "card_id": "BG33_891",
@@ -5036,7 +6060,11 @@
       "races": [
         "Murloc"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每回合两次。在你购买一个酒馆法术后，获取一张1/1的鱼人并教会它该法术。<i>（还剩2次！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 16
     },
     {
       "card_id": "BG33_885",
@@ -5055,7 +6083,11 @@
       "races": [
         "Quillboar"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>进击：</b>在本局对战中，你的<b>鲜血宝石</b>使随从额外获得+2/+2。",
+      "golden_text_en": "",
+      "golden_attack": 6,
+      "golden_health": 20
     },
     {
       "card_id": "BGDUO33_150",
@@ -5074,7 +6106,11 @@
       "races": [
         "Demon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的队友出售一个随从后，获得该随从的属性值。<i>（每回合两次。）</i>",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 14
     },
     {
       "card_id": "BG34_322",
@@ -5093,7 +6129,11 @@
       "races": [
         "Beast"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在战斗中，在你召唤一个随从后，使其获得本随从的双倍最大属性值。<i>（每场战斗限3次。）</i>3在战斗中，在你召唤一个随从后，使其获得本随从的双倍最大属性值。<i>（还剩3次！）</i>",
+      "golden_text_en": "",
+      "golden_attack": 32,
+      "golden_health": 64
     },
     {
       "card_id": "BG34_320",
@@ -5112,7 +6152,11 @@
       "races": [
         "26"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>进击：</b>使每个类型的各一个友方随从永久获得+12/+12，触发两次。",
+      "golden_text_en": "",
+      "golden_attack": 24,
+      "golden_health": 24
     },
     {
       "card_id": "BG34_145",
@@ -5131,7 +6175,11 @@
       "races": [
         "Murloc"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你的回合结束时，使你手牌中最左边的随从牌获得本随从的双倍属性值。",
+      "golden_text_en": "",
+      "golden_attack": 14,
+      "golden_health": 26
     },
     {
       "card_id": "BG25_034",
@@ -5150,7 +6198,11 @@
       "races": [
         "Pirate"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战吼：</b>使两个等级6或以下的友方随从变为金色。",
+      "golden_text_en": "",
+      "golden_attack": 18,
+      "golden_health": 18
     },
     {
       "card_id": "BG26_149",
@@ -5169,7 +6221,11 @@
       "races": [
         "Mech"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "每当你对一个不同的随从<b>磁力吸附</b>时，还会对本随从<b>磁力吸附</b>\n两次。",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 20
     },
     {
       "card_id": "BGDUO_125",
@@ -5188,7 +6244,11 @@
       "races": [
         "无种族"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>战斗开始时：</b>变形成为你的队友生命值最高的随从的金色复制。",
+      "golden_text_en": "",
+      "golden_attack": 2,
+      "golden_health": 2
     },
     {
       "card_id": "BG27_514",
@@ -5207,7 +6267,11 @@
       "races": [
         "Naga"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>塑造法术：</b>选择酒馆中一个不同的随从，获取2张复制。",
+      "golden_text_en": "",
+      "golden_attack": 8,
+      "golden_health": 10
     },
     {
       "card_id": "BG34_950",
@@ -5226,7 +6290,11 @@
       "races": [
         "Elementals"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "在你购买一个随从后，使其获得+10/+10并使其属性值变为三倍。<i>（每回合一次。）</i>",
+      "golden_text_en": "",
+      "golden_attack": 10,
+      "golden_health": 20
     },
     {
       "card_id": "BG31_999",
@@ -5247,7 +6315,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>战斗开始时：</b>消灭相邻的随从。<b>亡语：</b>召唤被消灭随从的完全相同的复制。<i>（缝合回收者除外。）</i>",
+      "golden_text_en": "",
+      "golden_attack": 32,
+      "golden_health": 8
     },
     {
       "card_id": "BG34_319",
@@ -5268,7 +6340,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>战吼，亡语，进击：</b>随机获取两张等级6的随从牌。",
+      "golden_text_en": "",
+      "golden_attack": 12,
+      "golden_health": 12
     },
     {
       "card_id": "BG27_016",
@@ -5289,7 +6365,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>战吼，亡语：</b>在本局对战中，酒馆中的随从拥有+10/+10。",
+      "golden_text_en": "",
+      "golden_attack": 20,
+      "golden_health": 20
     },
     {
       "card_id": "BG23_017",
@@ -5310,7 +6390,11 @@
       ],
       "keywords": [
         "deathrattle"
-      ]
+      ],
+      "golden_text": "<b>战吼，亡语：</b>在本局对战中，你的<b>鲜血宝石</b>使随从额外获得+2/+2。",
+      "golden_text_en": "",
+      "golden_attack": 36,
+      "golden_health": 6
     },
     {
       "card_id": "BG27_017",
@@ -5329,7 +6413,11 @@
       "races": [
         "Dragon"
       ],
-      "keywords": []
+      "keywords": [],
+      "golden_text": "<b>进击：</b>对目标及相邻的随从造成等同于本随从攻击力的伤害。",
+      "golden_text_en": "",
+      "golden_attack": 14,
+      "golden_health": 14
     }
   ]
 }

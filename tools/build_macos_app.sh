@@ -89,7 +89,7 @@ if [[ -n "$python_app_link" ]]; then
     /usr/bin/install_name_tool -change "$python_app_link" "@executable_path/../../../../Python" "$python_app_binary"
 fi
 
-for source in bg_companion data web; do
+for source in bg_companion data web assets; do
     /usr/bin/ditto "$project_dir/$source" "$contents/Resources/App/$source"
 done
 /bin/mkdir -p "$contents/Resources/App/assets/card-images"
@@ -118,6 +118,7 @@ if missing:
     raise SystemExit("Missing bundled card images: " + ", ".join(missing[:20]))
 print(f"Bundled {len(cards) * 3} current solo card images")
 PY
+/bin/cp "$image_cache/manifest.json" "$contents/Resources/App/assets/card-images/manifest.json"
 /bin/cp "$project_dir/LICENSE" "$project_dir/THIRD_PARTY.md" "$contents/Resources/App/"
 /usr/bin/ditto "$project_dir/THIRD_PARTY_LICENSES" "$contents/Resources/App/THIRD_PARTY_LICENSES"
 

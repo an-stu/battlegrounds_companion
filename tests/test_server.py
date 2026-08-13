@@ -11,7 +11,7 @@ class CardImageCacheTest(unittest.TestCase):
     def test_image_kinds_use_hstracker_compatible_sources(self):
         self.assertIn("/tiles/", server.IMAGE_KINDS["tile"])
         self.assertIn("/bgs/latest/zhCN/256x/", server.IMAGE_KINDS["normal"])
-        self.assertEqual(server.IMAGE_KINDS["golden"], server.IMAGE_KINDS["normal"])
+        self.assertIn("/v1/256x/", server.IMAGE_KINDS["golden"])
         self.assertEqual(server.IMAGE_DOWNLOAD_LIMIT._initial_value, 3)
 
 

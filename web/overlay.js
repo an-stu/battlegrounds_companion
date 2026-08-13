@@ -13,6 +13,7 @@ let lastSimulationKey = '';
 let tooltipCardId = '';
 let tileObserver = null;
 let lastPoolKey = '';
+let cardById = new Map();
 
 const raceNames = {
   Beast:'野兽', Demon:'恶魔', Dragon:'龙', Elemental:'元素', Mech:'机械', Murloc:'鱼人',
@@ -95,9 +96,20 @@ window.setHoveredLeaderboardPlace = place => { hoveredPlace = Number(place) || 0
 function showTooltip(cardId) {
   if (!cardId || cardId === tooltipCardId) return;
   tooltipCardId = cardId;
+  const card = cardById.get(cardId) || {};
+  const shell = $('#golden-shell');
+  shell.classList.add('art');
+  shell.classList.remove('full');
   $('#normal-card').src = imageUrl(cardId, 'normal');
   $('#golden-card').src = imageUrl(cardId, 'golden');
   $('#golden-card').onerror = () => { $('#golden-card').src = imageUrl(cardId, 'normal'); };
+  $('#golden-tier').textContent = `${Number(card.tier) || '?'}本`;
+  $('#golden-name').textContent = card.name || card.name_en || cardId;
+  $('#golden-text').innerHTML = esc(card.golden_text || card.text || '').replace(/&lt;(\/?)b&gt;/g, '<$1b>').replace(/&lt;(\/?)i&gt;/g, '<$1i>').replace(/\n/g, '<br>');
+  const keywordAssets = {taunt:'taunt_premium',reborn:'reborn',deathrattle:'deathrattle',poisonous:'poisonous',venomous:'venomous',divine_shield:'divine-shield'};
+  $('#golden-keywords').innerHTML = (card.keywords || []).filter(keyword => keywordAssets[keyword]).map(keyword => `<img src="/assets/minion-frame/${keywordAssets[keyword]}.png" alt="">`).join('');
+  $('#golden-attack').textContent = Number(card.golden_attack) || (Number(card.attack) || 0) * 2;
+  $('#golden-health').textContent = Number(card.golden_health) || (Number(card.health) || 0) * 2;
   $('#card-tooltip').classList.remove('hidden');
 }
 function hideTooltip() { tooltipCardId = ''; $('#card-tooltip').classList.add('hidden'); }
@@ -113,6 +125,8 @@ window.setOverlayPointer = (x, y) => {
     else if (y > poolRect.bottom - edge) pool.scrollTop += 44;
   }
   const element = document.elementFromPoint(x, y);
+  const tierButton = element?.closest?.('[data-tier]');
+  if (tierButton?.dataset.tier) window.setPoolTier(tierButton.dataset.tier);
   const card = element?.closest?.('[data-card-id]');
   if (card?.dataset.cardId) showTooltip(card.dataset.cardId); else hideTooltip();
 };
@@ -152,7 +166,9 @@ async function loadPool(){
   $('#pool-source').title=data.source==='previous_game'?'当前局读取失败，继续显示上一局卡池':data.source==='current_game'?'直接读取本局可用种族':'尚无上一局记录，显示当前版本全局卡池';
   $('#pool-build').textContent=data.build||'—';
   if(key===lastPoolKey)return;
-  lastPoolKey=key;cardPool=data.tiers||{};renderPool();
+  lastPoolKey=key;cardPool=data.tiers||{};
+  cardById = new Map(Object.values(cardPool).flat().map(card => [card.card_id, card]));
+  renderPool();
 }
 async function refresh(){try{const response=await fetch('/api/state',{cache:'no-store'});if(!response.ok)throw new Error();renderState(await response.json());failedRequests=0;}catch(_){if(++failedRequests>=2)setSync('error','本地服务暂时未连接');}}
 loadPool().catch(()=>{$('#pool-list').innerHTML='<p class="empty">卡池加载失败</p>';});refresh();setInterval(refresh,500);setInterval(()=>loadPool().catch(()=>{}),2000);

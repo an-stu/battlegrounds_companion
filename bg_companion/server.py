@@ -4,6 +4,7 @@ import json
 import mimetypes
 import re
 import threading
+from functools import lru_cache
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -23,11 +24,27 @@ CARD_ID_RE = re.compile(r"^[A-Za-z0-9_]+$")
 IMAGE_KINDS = {
     "tile": "https://art.hearthstonejson.com/v1/tiles/{card_id}.png",
     "normal": "https://art.hearthstonejson.com/v1/bgs/latest/zhCN/256x/{card_id}.png",
-    "golden": "https://art.hearthstonejson.com/v1/bgs/latest/zhCN/256x/{card_id}.png",
+    "golden": "https://art.hearthstonejson.com/v1/256x/{card_id}.jpg",
 }
 IMAGE_DOWNLOAD_LIMIT = threading.BoundedSemaphore(3)
 IMAGE_FILE_LOCKS: dict[str, threading.Lock] = {}
 IMAGE_FILE_LOCKS_GUARD = threading.Lock()
+
+
+@lru_cache(maxsize=1)
+def image_manifest() -> dict:
+    for root in (BUNDLED_IMAGE_ROOT, IMAGE_CACHE):
+        try:
+            return json.loads((root / "manifest.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+    return {}
+
+
+def card_payload(card: dict) -> dict:
+    payload = dict(card)
+    payload["golden_image_variant"] = image_manifest().get("golden", {}).get(card.get("card_id", ""), {}).get("variant", "card")
+    return payload
 
 
 def image_file_lock(path: Path) -> threading.Lock:
@@ -89,15 +106,8 @@ class Handler(BaseHTTPRequestHandler):
                     source_card_id = card_id
                     if kind == "golden":
                         card = default_database().get(card_id) or {}
-                        source_card_id = card.get("golden_card_id") or f"{card_id}_triple"
+                        source_card_id = card.get("golden_card_id") or card_id
                     urls = [IMAGE_KINDS[kind].format(card_id=source_card_id)]
-                    if kind == "golden":
-                        urls.extend(
-                            [
-                                f"https://art.hearthstonejson.com/v1/render/latest/zhCN/256x/{source_card_id}.png",
-                                f"https://art.hearthstonejson.com/v1/256x/{source_card_id}.jpg",
-                            ]
-                        )
                     body = b""
                     for url in urls:
                         try:
@@ -138,7 +148,7 @@ class Handler(BaseHTTPRequestHandler):
                 {
                     "build": cards.build,
                     "cards": [
-                        card for card in cards.search(
+                        card_payload(card) for card in cards.search(
                             query.get("q", [""])[0],
                             int(query.get("tier", ["0"])[0] or 0),
                             query.get("race", [""])[0],
@@ -158,7 +168,7 @@ class Handler(BaseHTTPRequestHandler):
 
             tiers = {
                 str(tier): [
-                    card for card in cards.cards
+                    card_payload(card) for card in cards.cards
                     if int(card.get("tier", 0)) == tier
                     and int(card.get("duos_exclusive", 0)) <= 0
                     and available(card)
@@ -171,9 +181,14 @@ class Handler(BaseHTTPRequestHandler):
             query = parse_qs(parsed.query)
             self._card_image(query.get("card_id", [""])[0], query.get("kind", ["tile"])[0])
             return
-        relative = "index.html" if parsed.path == "/" else parsed.path.lstrip("/")
-        target = (WEB_ROOT / relative).resolve()
-        if WEB_ROOT not in target.parents and target != WEB_ROOT:
+        if parsed.path.startswith("/assets/"):
+            static_root = ROOT / "assets"
+            relative = parsed.path.removeprefix("/assets/")
+        else:
+            static_root = WEB_ROOT
+            relative = "index.html" if parsed.path == "/" else parsed.path.lstrip("/")
+        target = (static_root / relative).resolve()
+        if static_root not in target.parents and target != static_root:
             self.send_error(403)
             return
         if not target.is_file():

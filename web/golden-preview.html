@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>金色随从本地合成预览</title>
+  <link rel="stylesheet" href="/overlay.css">
+  <style>
+    body{overflow:auto;background:linear-gradient(135deg,#182336,#05080d);padding:18px;text-shadow:none}
+    .preview{display:grid;grid-template-columns:repeat(3,215px);gap:18px;width:max-content;padding:18px;border:1px solid #45546a;border-radius:12px;background:rgba(5,8,13,.9)}
+    figure{width:215px;margin:0}figcaption{height:28px;text-align:center;color:#ffd767;font-size:13px;font-weight:750}
+    .effect{min-height:65px;margin-top:5px;padding:8px;border-radius:8px;background:#15100a;color:#f4dfaf;font-size:12px;line-height:1.35}
+  </style>
+</head>
+<body>
+  <main id="preview" class="preview">正在加载…</main>
+  <script>
+    const ids=['BG31_330','BG35_814','BG20_100'];
+    const imageUrl=id=>`/api/card-image?card_id=${encodeURIComponent(id)}&kind=golden`;
+    fetch('/api/cards').then(r=>r.json()).then(data=>{
+      const byId=new Map(data.cards.map(card=>[card.card_id,card]));
+      document.querySelector('#preview').innerHTML=ids.map(id=>{
+        const card=byId.get(id);
+        return `<figure><figcaption>${card.name} · 金色</figcaption><div class="golden-shell art"><img id="golden-card" src="${imageUrl(id)}" alt=""><img class="premium-border" src="/assets/minion-frame/border_premium.png" alt=""><span class="golden-keywords"></span><img class="premium-stats" src="/assets/minion-frame/stats_premium.png" alt=""><span class="golden-tier"></span><strong class="golden-name"></strong><span class="golden-text"></span><b class="golden-stat attack">${card.golden_attack}</b><b class="golden-stat health">${card.golden_health}</b></div><div class="effect"><b>${card.golden_attack}/${card.golden_health}</b> · ${card.golden_text}</div></figure>`;
+      }).join('');
+    });
+  </script>
+</body>
+</html>

@@ -43,10 +43,24 @@ def main() -> None:
     if args.overrides:
         for item in json.loads(args.overrides.read_text(encoding="utf-8")):
             overrides.setdefault(int(item["dbf_id"]), {})[int(item["tag"])] = int(item["value"])
-    dbf_to_card_id: dict[int, str] = {}
+    dbf_entities: dict[int, dict] = {}
     for _event, entity in ET.iterparse(args.xml, events=("end",)):
         if entity.tag == "Entity":
-            dbf_to_card_id[int(entity.get("ID", "0"))] = entity.get("CardID", "")
+            tags = {tag.get("name", ""): tag for tag in entity.findall("Tag")}
+            values = {
+                name: int(tag.get("value", "0"))
+                for name, tag in tags.items()
+                if tag.get("value", "").lstrip("-").isdigit()
+            }
+            dbf_entities[int(entity.get("ID", "0"))] = {
+                "card_id": entity.get("CardID", ""),
+                "name": localized(tags.get("CARDNAME"), "zhCN"),
+                "name_en": localized(tags.get("CARDNAME"), "enUS"),
+                "text": localized(tags.get("CARDTEXT"), "zhCN"),
+                "text_en": localized(tags.get("CARDTEXT"), "enUS"),
+                "attack": values.get("ATK", 0),
+                "health": values.get("HEALTH", 0),
+            }
             entity.clear()
     cards = []
     context = ET.iterparse(args.xml, events=("end",))
@@ -65,6 +79,7 @@ def main() -> None:
             entity.clear()
             continue
         subsets = [name.removeprefix("BACON_SUBSET_").replace("_", " ").title() for name, value in values.items() if name.startswith("BACON_SUBSET_") and value]
+        golden = dbf_entities.get(values.get("BACON_TRIPLE_UPGRADE_MINION_ID", 0), {})
         cards.append(
             {
                 "card_id": entity.get("CardID", ""),
@@ -76,7 +91,11 @@ def main() -> None:
                 "attack": values.get("ATK", 0),
                 "health": values.get("HEALTH", 0),
                 "tier": values.get("TECH_LEVEL", 0),
-                "golden_card_id": dbf_to_card_id.get(values.get("BACON_TRIPLE_UPGRADE_MINION_ID", 0), ""),
+                "golden_card_id": golden.get("card_id", ""),
+                "golden_text": golden.get("text", ""),
+                "golden_text_en": golden.get("text_en", ""),
+                "golden_attack": golden.get("attack", values.get("ATK", 0) * 2),
+                "golden_health": golden.get("health", values.get("HEALTH", 0) * 2),
                 "duos_exclusive": values.get("IS_BACON_DUOS_EXCLUSIVE", 0),
                 "card_type": values.get("CARDTYPE", 4),
                 "race_id": values.get("CARDRACE", 0),
